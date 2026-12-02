@@ -1,0 +1,20 @@
+{
+  "files.encoding": "windows1251",
+  "files.eol": "\r\n",
+  "files.trimTrailingWhitespace": true,
+  "files.insertFinalNewline": true,
+  "files.associations": {
+    "*.psys": "xml",
+    "*.cfg": "xml",
+    "*.ssl": "xml"
+  },
+  "[python]": {
+    "files.encoding": "utf8",
+  },
+  "[markdown]": {
+    "files.encoding": "utf8",
+  },
+  "Lua.workspace.library": [
+    "${workspaceFolder}/.vscode/symbols.lua"
+  ]
+}

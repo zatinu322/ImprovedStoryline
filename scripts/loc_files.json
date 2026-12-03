@@ -1,0 +1,344 @@
+[
+    {
+        "path_rus": "data/if/dialogs/credits.xml",
+        "path_en": "options/english_localization/data/if/dialogs/credits.xml",
+        "type": "xml",
+        "tag_name": "Page",
+        "id": "id",
+        "text": ["text"]
+    },
+    {
+        "path_rus": "data_hd/if/dialogs_16_9/credits.xml",
+        "path_en": "options/english_localization/data/if/dialogs_16_9/credits.xml",
+        "type": "xml",
+        "tag_name": "Page",
+        "id": "id",
+        "text": ["text"]
+    },
+    {
+        "path_rus": "data/if/diz/dialogsglobal.xml",
+        "path_en": "options/english_localization/data/if/diz/dialogsglobal.xml",
+        "type": "xml",
+        "tag_name": "Reply",
+        "id": "name",
+        "text": ["text"]
+    },
+    {
+        "path_rus": "data/if/diz/levelinfo.xml",
+        "path_en": "options/english_localization/data/if/diz/levelinfo.xml",
+        "type": "xml",
+        "tag_name": "LevelInfo",
+        "id": "name",
+        "text": ["fullName"]
+    },
+    {
+        "path_rus": "data_hd/if/diz/levelinfo_hd.xml",
+        "path_en": "options/english_localization/data/if/diz/levelinfo_hd.xml",
+        "type": "xml",
+        "tag_name": "LevelInfo",
+        "id": "name",
+        "text": ["fullName"]
+    },
+    {
+        "path_rus": "data/if/diz/model_names.xml",
+        "path_en": "options/english_localization/data/if/diz/model_names.xml",
+        "type": "xml",
+        "tag_name": "Item",
+        "id": "id",
+        "text": ["value"]
+    },
+    {
+        "path_rus": "data/if/diz/questinfoglobal.xml",
+        "path_en": "options/english_localization/data/if/diz/questinfoglobal.xml",
+        "type": "xml",
+        "tag_name": "QuestInfo",
+        "id": "questName",
+        "text": ["briefDiz", "fullDiz"],
+        "child_tag_id": "name"
+    },
+    {
+        "path_rus": "data/if/strings/clansdiz.xml",
+        "path_en": "options/english_localization/data/if/strings/clansdiz.xml",
+        "type": "xml",
+        "tag_name": "string",
+        "id": "id",
+        "text": ["value"]
+    },
+    {
+        "path_rus": "data/if/strings/fadingmsgs.xml",
+        "path_en": "options/english_localization/data/if/strings/fadingmsgs.xml",
+        "type": "xml",
+        "tag_name": "string",
+        "id": "id",
+        "text": ["value"]
+    },
+    {
+        "path_rus": "data/if/strings/gamestrings.xml",
+        "path_en": "options/english_localization/data/if/strings/gamestrings.xml",
+        "type": "xml",
+        "tag_name": "string",
+        "id": "id",
+        "text": ["value"]
+    },
+    {
+        "path_rus": "data/if/strings/objectdiz.xml",
+        "path_en": "options/english_localization/data/if/strings/objectdiz.xml",
+        "type": "xml",
+        "tag_name": "string",
+        "id": "id",
+        "text": ["value"]
+    },
+    {
+        "path_rus": "data/if/strings/uibooks.xml",
+        "path_en": "options/english_localization/data/if/strings/uibooks.xml",
+        "type": "xml",
+        "tag_name": "string",
+        "id": "id",
+        "text": ["value"]
+    },
+    {
+        "path_rus": "data/if/strings/uidescription.xml",
+        "path_en": "options/english_localization/data/if/strings/uidescription.xml",
+        "type": "xml",
+        "tag_name": "string",
+        "id": "id",
+        "text": ["value"]
+    },
+    {
+        "path_rus": "data/if/strings/uihistory.xml",
+        "path_en": "options/english_localization/data/if/strings/uihistory.xml",
+        "type": "xml",
+        "tag_name": "string",
+        "id": "id",
+        "text": ["value"]
+    },
+    {
+        "path_rus": "data/maps/r1m1/object_names.xml",
+        "path_en": "options/english_localization/data/maps/r1m1/object_names.xml",
+        "type": "xml",
+        "tag_name": "Object",
+        "id": "Name",
+        "text": ["FullName"]
+    },
+    {
+        "path_rus": "data/maps/r1m2/object_names.xml",
+        "path_en": "options/english_localization/data/maps/r1m2/object_names.xml",
+        "type": "xml",
+        "tag_name": "Object",
+        "id": "Name",
+        "text": ["FullName"]
+    },
+    {
+        "path_rus": "data/maps/r1m3/object_names.xml",
+        "path_en": "options/english_localization/data/maps/r1m3/object_names.xml",
+        "type": "xml",
+        "tag_name": "Object",
+        "id": "Name",
+        "text": ["FullName"]
+    },
+    {
+        "path_rus": "data/maps/r1m4/object_names.xml",
+        "path_en": "options/english_localization/data/maps/r1m4/object_names.xml",
+        "type": "xml",
+        "tag_name": "Object",
+        "id": "Name",
+        "text": ["FullName"]
+    },
+    {
+        "path_rus": "data/maps/r1m5/object_names.xml",
+        "path_en": "options/english_localization/data/maps/r1m5/object_names.xml",
+        "type": "xml",
+        "tag_name": "Object",
+        "id": "Name",
+        "text": ["FullName"]
+    },
+    {
+        "path_rus": "data/maps/r1m6/object_names.xml",
+        "path_en": "options/english_localization/data/maps/r1m6/object_names.xml",
+        "type": "xml",
+        "tag_name": "Object",
+        "id": "Name",
+        "text": ["FullName"]
+    },
+    {
+        "path_rus": "data/maps/r1m7/object_names.xml",
+        "path_en": "options/english_localization/data/maps/r1m7/object_names.xml",
+        "type": "xml",
+        "tag_name": "Object",
+        "id": "Name",
+        "text": ["FullName"]
+    },
+    {
+        "path_rus": "data/maps/r2m1/object_names.xml",
+        "path_en": "options/english_localization/data/maps/r2m1/object_names.xml",
+        "type": "xml",
+        "tag_name": "Object",
+        "id": "Name",
+        "text": ["FullName"]
+    },
+    {
+        "path_rus": "data/maps/r2m1_bossfight/object_names.xml",
+        "path_en": "options/english_localization/data/maps/r2m1_bossfight/object_names.xml",
+        "type": "xml",
+        "tag_name": "Object",
+        "id": "Name",
+        "text": ["FullName"]
+    },
+    {
+        "path_rus": "data/maps/r2m2/object_names.xml",
+        "path_en": "options/english_localization/data/maps/r2m2/object_names.xml",
+        "type": "xml",
+        "tag_name": "Object",
+        "id": "Name",
+        "text": ["FullName"]
+    },
+    {
+        "path_rus": "data/maps/r3m1/object_names.xml",
+        "path_en": "options/english_localization/data/maps/r3m1/object_names.xml",
+        "type": "xml",
+        "tag_name": "Object",
+        "id": "Name",
+        "text": ["FullName"]
+    },
+    {
+        "path_rus": "data/maps/r3m2/object_names.xml",
+        "path_en": "options/english_localization/data/maps/r3m2/object_names.xml",
+        "type": "xml",
+        "tag_name": "Object",
+        "id": "Name",
+        "text": ["FullName"]
+    },
+    {
+        "path_rus": "data/maps/r4m1/object_names.xml",
+        "path_en": "options/english_localization/data/maps/r4m1/object_names.xml",
+        "type": "xml",
+        "tag_name": "Object",
+        "id": "Name",
+        "text": ["FullName"]
+    },
+    {
+        "path_rus": "data/maps/r4m2/object_names.xml",
+        "path_en": "options/english_localization/data/maps/r4m2/object_names.xml",
+        "type": "xml",
+        "tag_name": "Object",
+        "id": "Name",
+        "text": ["FullName"]
+    },
+    {
+        "path_rus": "data/maps/r1m1/strings.xml",
+        "path_en": "options/english_localization/data/maps/r1m1/strings.xml",
+        "type": "xml",
+        "tag_name": "string",
+        "id": "id",
+        "text": ["value"]
+    },
+    {
+        "path_rus": "data/maps/r1m2/strings.xml",
+        "path_en": "options/english_localization/data/maps/r1m2/strings.xml",
+        "type": "xml",
+        "tag_name": "string",
+        "id": "id",
+        "text": ["value"]
+    },
+    {
+        "path_rus": "data/maps/r1m3/strings.xml",
+        "path_en": "options/english_localization/data/maps/r1m3/strings.xml",
+        "type": "xml",
+        "tag_name": "string",
+        "id": "id",
+        "text": ["value"]
+    },
+    {
+        "path_rus": "data/maps/r1m4/strings.xml",
+        "path_en": "options/english_localization/data/maps/r1m4/strings.xml",
+        "type": "xml",
+        "tag_name": "string",
+        "id": "id",
+        "text": ["value"]
+    },
+    {
+        "path_rus": "data/maps/r1m5/strings.xml",
+        "path_en": "options/english_localization/data/maps/r1m5/strings.xml",
+        "type": "xml",
+        "tag_name": "string",
+        "id": "id",
+        "text": ["value"]
+    },
+    {
+        "path_rus": "data/maps/r1m6/strings.xml",
+        "path_en": "options/english_localization/data/maps/r1m6/strings.xml",
+        "type": "xml",
+        "tag_name": "string",
+        "id": "id",
+        "text": ["value"]
+    },
+    {
+        "path_rus": "data/maps/r1m7/strings.xml",
+        "path_en": "options/english_localization/data/maps/r1m7/strings.xml",
+        "type": "xml",
+        "tag_name": "string",
+        "id": "id",
+        "text": ["value"]
+    },
+    {
+        "path_rus": "data/maps/r2m1_bossfight/strings.xml",
+        "path_en": "options/english_localization/data/maps/r2m1_bossfight/strings.xml",
+        "type": "xml",
+        "tag_name": "string",
+        "id": "id",
+        "text": ["value"]
+    },
+    {
+        "path_rus": "data/maps/r2m1/strings.xml",
+        "path_en": "options/english_localization/data/maps/r2m1/strings.xml",
+        "type": "xml",
+        "tag_name": "string",
+        "id": "id",
+        "text": ["value"]
+    },
+    {
+        "path_rus": "data/maps/r2m2/strings.xml",
+        "path_en": "options/english_localization/data/maps/r2m2/strings.xml",
+        "type": "xml",
+        "tag_name": "string",
+        "id": "id",
+        "text": ["value"]
+    },
+    {
+        "path_rus": "data/maps/r3m1/strings.xml",
+        "path_en": "options/english_localization/data/maps/r3m1/strings.xml",
+        "type": "xml",
+        "tag_name": "string",
+        "id": "id",
+        "text": ["value"]
+    },
+    {
+        "path_rus": "data/maps/r3m2/strings.xml",
+        "path_en": "options/english_localization/data/maps/r3m2/strings.xml",
+        "type": "xml",
+        "tag_name": "string",
+        "id": "id",
+        "text": ["value"]
+    },
+    {
+        "path_rus": "data/maps/r4m1/strings.xml",
+        "path_en": "options/english_localization/data/maps/r4m1/strings.xml",
+        "type": "xml",
+        "tag_name": "string",
+        "id": "id",
+        "text": ["value"]
+    },
+    {
+        "path_rus": "data/maps/r4m2/strings.xml",
+        "path_en": "options/english_localization/data/maps/r4m2/strings.xml",
+        "type": "xml",
+        "tag_name": "string",
+        "id": "id",
+        "text": ["value"]
+    },
+    {
+        "path_rus": "data/scripts/localization.lua",
+        "path_en": "options/english_localization/data/scripts/localization.lua",
+        "type": "lua"
+    }
+]

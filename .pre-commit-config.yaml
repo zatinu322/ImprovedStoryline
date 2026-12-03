@@ -1,0 +1,9 @@
+repos:
+  - repo: local
+    hooks:
+      - id: validate-localisation
+        name: Validate localisation consistency.
+        entry: python scripts/validate_localisation.py
+        language: system
+        pass_filenames: false
+        always_run: true

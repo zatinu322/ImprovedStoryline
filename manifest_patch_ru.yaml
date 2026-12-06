@@ -5,15 +5,15 @@ installment: exmachina
  
 # main human readable info
 display_name: Improved Storyline [ComPatch]
-version: "1.2.1"
-build: "241222a"
+version: "2.0.0"
+build: "261208a"
 description: |
   Сюжетная модификация, главная цель которой - переосмыслить и разнообразить сюжет оригинальной игры. В этой модификации вас ждут переработанные диалоги, более полно раскрывающие персонажей и саму вселенную игры, новые сюжетные повороты, более разнообразные концовки и другие качественные улучшения истории.
 authors: pavlikrpg
  
 # optional human readable info
 logo: assets/logo.jpg
-release_date: "26.12.2024"
+release_date: "TBA"
 link: https://github.com/zatinu322/ImprovedStoryline/
 trailer_url: https://www.youtube.com/watch?v=c7kZsW94dWY
 tags: [story]
@@ -49,7 +49,7 @@ data_dirs:
 options_base_dir: options
  
 # installator compatibility
-patcher_version_requirement: "2.2.1"
+patcher_version_requirement: "4.0"
 
 # community patch requirements
 prerequisites:

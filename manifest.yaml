@@ -2,18 +2,18 @@
 name: improved_storyline_hd
 language: ru
 installment: exmachina
- 
+
 # main human readable info
 display_name: Improved Storyline [ComRemaster]
-version: "1.2.1"
-build: "241222a"
+version: "2.0.0"
+build: "261208a"
 description: |
   Сюжетная модификация, главная цель которой - переосмыслить и разнообразить сюжет оригинальной игры. В этой модификации вас ждут переработанные диалоги, более полно раскрывающие персонажей и саму вселенную игры, новые сюжетные повороты, более разнообразные концовки и другие качественные улучшения истории.
 authors: pavlikrpg
- 
+
 # optional human readable info
 logo: assets/logo.jpg
-release_date: "26.12.2024"
+release_date: "TBA"
 link: https://github.com/zatinu322/ImprovedStoryline/
 trailer_url: https://www.youtube.com/watch?v=c7kZsW94dWY
 tags: [story]
@@ -36,7 +36,7 @@ screenshots:
 
 variants: [patch]
 translations: [eng]
- 
+
 # installation configuration
 no_base_content: false
 strict_requirements: true
@@ -48,14 +48,14 @@ data_dirs:
   - data_hd
 
 options_base_dir: options
- 
+
 # installator compatibility
-patcher_version_requirement: "2.2.1"
+patcher_version_requirement: "4.0"
 
 # community patch requirements
 prerequisites:
   - name: [community_remaster]
-    versions: 
+    versions:
      - "1.14.1"
     optional_content:
      - hd_gun_models

@@ -1,7 +1,7 @@
 {
   "files.encoding": "windows1251",
   "files.eol": "\r\n",
-  "files.trimTrailingWhitespace": true,
+  "files.trimTrailingWhitespace": false,
   "files.insertFinalNewline": true,
   "files.associations": {
     "*.psys": "xml",

@@ -4131,13 +4131,25 @@
 
 	<Reply
 		name="Dlg_npc_002028"
-		text="This is where the huge abandoned concrete massif is located. Some fools call it the City of the Dead. Go there and bring me at least four of these things."
+		text="This is where the huge abandoned concrete massif is located. Some fools call it 'The City of the Dead'. Go there and bring me at least four of these things."
 		role="NPC"
 		nextReplies="Dlg_pl_002029" />
 
-	<Reply
+    <Reply
 		name="Dlg_pl_002029"
-		text="I'm leaving immediately."
+		text="Isn't the 'Ñity of the dead' the ruins located near the settlement of your servants?"
+		role="PLAYER"
+		nextReplies="Dlg_npc_003413" />
+
+	<Reply
+		name="Dlg_npc_003413"
+		text="I suppose so. I do not consider it rational to spend my processing power on a detailed analysis of local superstitions. All I know is that the aforementioned place frightens my servants no less than these ruins do."
+		role="NPC"
+		nextReplies="Dlg_pl_003414" />
+
+	<Reply
+		name="Dlg_pl_003414"
+		text="Don't worry, that sort of thing won't scare me. I'm leaving immediately."
 		role="PLAYER"
 		scriptResult="TakeQuest('r3m2_TwoMagicThing'); TActivate('trWentToFactory'); TActivate('OracleVrataClose'); GetCurNpc():SetSpokenCount(1); EndConversation()" />
 

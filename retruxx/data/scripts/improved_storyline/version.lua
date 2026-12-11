@@ -1,0 +1,8 @@
+if ISL_VERSION == nil then
+    ISL_TYPE = "HD"
+    ISL_BUILD = "261211a"
+
+    ISL_VERSION = "200-"..ISL_BUILD.."-"..ISL_TYPE
+
+    LOG("IMPROVED STORYLINE V2.0.0 "..ISL_TYPE.." BUILD "..ISL_BUILD)
+end

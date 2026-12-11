@@ -1628,52 +1628,52 @@
 		<Item 
 			id="uralCab01" 
 			file="data\models\AnimModels.xml"   
-			params = "skins: 0 1 2 4 7 8;" />
+			params = "skins: 0 1 2 4 7 8 10 13 14 15 16;" />
 
 		<Item 
 			id="uralCab02" 
 			file="data\models\AnimModels.xml"   
-			params = "skins: 0 1 2 4 7 8;" />
+			params = "skins: 0 1 2 4 7 8 10 13 14 15 16;" />
 
 		<Item 
 			id="uralCab03" 
 			file="data\models\AnimModels.xml"   
-			params = "skins: 0 1 2 4 7 8;" />
+			params = "skins: 0 1 2 4 7 8 10 13 14 15 16;" />
 
 		<Item 
 			id="uralCab04" 
 			file="data\models\AnimModels.xml"   
-			params = "skins: 0 1 2 4 7 8;" />
+			params = "skins: 0 1 2 4 7 8 10 13 14 15 16;" />
 
 		<Item 
 			id="uralCab05" 
 			file="data\models\AnimModels.xml"   
-			params = "skins: 0 1 2 4 7 8;" />
+			params = "skins: 0 1 2 4 7 8 10 13 14 15 16;" />
 
 		<Item 
 			id="uralCargo01" 
 			file="data\models\AnimModels.xml"   
-			params = "skins: 0 1 2 4 7 8;" />
+			params = "skins: 0 1 2 4 7 8 10 13 14 15 16;" />
 
 		<Item 
 			id="uralCargo02" 
 			file="data\models\AnimModels.xml"   
-			params = "skins: 0 1 2 4 7 8;" />
+			params = "skins: 0 1 2 4 7 8 10 13 14 15 16;" />
 
 		<Item 
 			id="uralCargo03" 
 			file="data\models\AnimModels.xml"   
-			params = "skins: 0 1 2 4 7 8;" />
+			params = "skins: 0 1 2 4 7 8 10 13 14 15 16;" />
 
 		<Item 
 			id="uralCargo04" 
 			file="data\models\AnimModels.xml"   
-			params = "skins: 0 1 2 4 7 8;" />
+			params = "skins: 0 1 2 4 7 8 10 13 14 15 16;" />
 
 		<Item 
 			id="uralCargo05" 
 			file="data\models\AnimModels.xml"   
-			params = "skins: 0 1 2 4 7 8;" />
+			params = "skins: 0 1 2 4 7 8 10 13 14 15 16;" />
 
 		<Item 
 			id="uralSusp01" 
@@ -2261,7 +2261,6 @@
 	<ParticlesServer />
 
 	<SoundsServer>
-
 		<Item id="S_CRASH_METAL01" />
 		<Item id="S_CRASH_METAL02" />
 		<Item id="S_CRASH_METAL03" />
@@ -2281,13 +2280,6 @@
 		<Item id="S_CRASH_WOOD06" />
 		<Item id="S_CRASH_WOOD07" />
 		<Item id="S_CRASH_WOOD08" />
-		<Item id="S_WOODVEHICLECRASH" />
-        <Item id="S_BRICKVEHICLEHIT01" />
-        <Item id="S_BRICKVEHICLEHIT02" />
-        <Item id="S_SACKVEHICLEHIT" />
-        <Item id="S_VEHICLESPARKLE" />
-        <Item id="S_VEHICLESPARKLE_SLOW" />
-        <Item id="S_VEHICLEONGROUND" />
         <Item id="S_VEHICLEONGROUND_SLOW" />
         <Item id="S_STATICSSPARKLE" />
         <Item id="S_STATICSSPARKLE_SLOW" />
@@ -2319,6 +2311,8 @@
 		<Item id="S_ENGINE_BELAZ_3_HIGH" />
 		<Item id="S_ENGINE_BELAZ_4_HIGH" />
 		<Item id="S_ENGINE_BELAZ_5_HIGH" />
+
+        <Item id="S_BELAZ_ENGINE_HIGH" />
 
 		<Item id="S_ENGINE_MIR_1_HIGH" />
 		<Item id="S_ENGINE_MIR_2_HIGH" />
@@ -2442,15 +2436,25 @@
 		<Item id="S_HORN07" />
 		<Item id="S_HORN08" />
 
-		<!-- Гром -->
+		<!-- Weather -->
 
 		<Item id="S_THUNDER" />
 		<Item id="S_RAIN" />
-		<Item id="S_SNOW" />
-
 
 		<!-- Starting -->
 
+        <Item id="S_STARTING01" />
+		<Item id="S_STARTING02" />
+		<Item id="S_STARTING03" />
+		<Item id="S_STARTING04" />
+		<Item id="S_STARTING05" />
+		<Item id="S_STARTING06" />
+		<Item id="S_STARTING07" />
+		<Item id="S_STARTING08" />
+		<Item id="S_STARTING09" />
+		<Item id="S_SOMESHOT" />
+		<Item id="S_SHELL_SMALL" />
+		<Item id="S_SHELL_MEDIUM" />
 		<Item id="S_MISSILE_FLAME" />
 		<Item id="S_HORNET_TAIL" />
 		<Item id="S_STATIC07" />
@@ -2540,7 +2544,6 @@
 		<Item id="S_MARSH" />
 		<Item id="S_MOUNT" />
 		<Item id="S_LAKE" />
-
 		<Item id="S_FOREST" />
 		<Item id="S_DESERT" />
 		<Item id="S_JUNGLE" />
@@ -2554,14 +2557,21 @@
 		<Item id="S_MAN_SCREAM1"/>
 		<Item id="S_MAN_SCREAM2"/>
 		<Item id="S_WOODVEHICLEHIT1"/>
-	      <Item id="S_WOODVEHICLEHIT2"/>
-	      <Item id="S_WOODVEHICLEHIT3"/>
-            <Item id="S_BRICKVEHICLEHIT03"/>
+	    <Item id="S_WOODVEHICLEHIT2"/>
+	    <Item id="S_WOODVEHICLEHIT3"/>
+        <Item id="S_WOODVEHICLECRASH"/>
+		<Item id="S_BRICKVEHICLEHIT01"/>
+		<Item id="S_BRICKVEHICLEHIT02"/>
+        <Item id="S_BRICKVEHICLEHIT03"/>
 
-            <Item id="S_SACKVEHICLEHIT02"/>
-            <Item id="S_TREEVEHICLECRASH"/>
+		<Item id="S_SACKVEHICLEHIT"/>
+        <Item id="S_SACKVEHICLEHIT02"/>
+        <Item id="S_TREEVEHICLECRASH"/>
+        <Item id="S_VEHICLESPARKLE"/>
+		<Item id="S_VEHICLESPARKLE_SLOW"/>
+		<Item id="S_VEHICLEONGROUND"/>
 		<Item id="S_DRIFT01"/>
-            <Item id="S_CARJUMP"/>
+        <Item id="S_CARJUMP"/>
 
 
 		<Item id="S_VEH_HIT_BULLET01"/>
@@ -2583,8 +2593,7 @@
 		<Item id="S_CAR_BURNING_SMALL"/>
 		<Item id="S_CAR_BURNING"/>
 
-            <Item id="S_ENGINE_TANK_HIGH"/>
-		<Item id="S_SHOOTING_ROBOTGUN_01"/>
+        <Item id="S_ENGINE_TANK_HIGH"/>
 
 	</SoundsServer>
 

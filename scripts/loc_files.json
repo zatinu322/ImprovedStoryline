@@ -337,8 +337,8 @@
         "text": ["value"]
     },
     {
-        "path_rus": "data/scripts/localization.lua",
-        "path_en": "options/english_localization/data/scripts/localization.lua",
+        "path_rus": "data/scripts/improved_storyline/localization.lua",
+        "path_en": "options/english_localization/data/scripts/improved_storyline/localization.lua",
         "type": "lua"
     }
 ]

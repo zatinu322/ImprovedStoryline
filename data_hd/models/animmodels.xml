@@ -7,7 +7,7 @@
 		shadowVolume="1"
 		windwavy="0"
 		file="data\models\objects\cargo.gam" -->
-		
+
 	<model
 		id="point"
 		file="data\models\ammo\plasma01.gam"
@@ -287,15 +287,6 @@
 		composite="0" />
 
 	<model
-		id="dweller_snowlisa"
-		file="data\models\objects\lisasnow.gam"
-		shadow="1"
-		shadowVolume="1"
-		windwavy="0"
-		trans="0"
-		composite="0" />
-
-	<model
 		id="dweller_felix"
 		file="data\models\objects\felix02.gam"
 		shadow="1"
@@ -440,14 +431,6 @@
 		composite="0" />
 
 	<model
-		id="mask_snowlisa"
-		file="data\models\Masks\Main\lisasnowmask.gam"
-		shadow="1"
-		windwavy="0"
-		trans="0"
-		composite="0" />
-
-	<model
 		id="mask_ben"
 		file="data\models\Masks\Main\ben01.gam"
 		shadow="1"
@@ -474,14 +457,6 @@
 	<model
 		id="mask_axel"
 		file="data\models\Masks\Main\axel01.gam"
-		shadow="1"
-		windwavy="0"
-		trans="0"
-		composite="0" />
-
-	<model
-		id="mask_thief"
-		file="data\models\Masks\Main\mask_thief.gam"
 		shadow="1"
 		windwavy="0"
 		trans="0"
@@ -530,14 +505,6 @@
 	<model
 		id="r4_man"
 		file="data\models\Masks\Region4\man\Dwellermenu4.gam"
-		shadow="1"
-		windwavy="0"
-		trans="0"
-		composite="0" />
-
-	<model
-		id="r5_man"
-		file="data\models\Masks\Region1\man\r5_man.gam"
 		shadow="1"
 		windwavy="0"
 		trans="0"
@@ -825,28 +792,12 @@
 		file="data\models\nature\region1\trees\dub1.gam" />
 
 	<model
-		id="dub1snow"
-		shadow="1"
-		trans="1"
-		windwavy="0"
-		useImpostors = "1"
-		file="data\models\nature\region1\trees\snow\dub1.gam" />
-
-	<model
 		id="dub2"
 		shadow="1"
 		trans="1"
 		windwavy="0"
 		useImpostors = "1"
 		file="data\models\nature\region1\trees\dub2.gam" />
-
-	<model
-		id="dub2snow"
-		shadow="1"
-		trans="1"
-		windwavy="0"
-		useImpostors = "1"
-		file="data\models\nature\region1\trees\snow\dub2.gam" />
 
 	<model
 		id="dub3"
@@ -857,28 +808,12 @@
 		file="data\models\nature\region1\trees\dub3.gam" />
 
 	<model
-		id="dub3snow"
-		shadow="1"
-		trans="1"
-		windwavy="0"
-		useImpostors = "1"
-		file="data\models\nature\region1\trees\snow\dub3.gam" />
-
-	<model
 		id="elka1"
 		shadow="1"
 		trans="1"
 		windwavy="0"
 		useImpostors = "1"
 		file="data\models\nature\region1\trees\elka1.gam" />
-
-	<model
-		id="elka1snow"
-		shadow="1"
-		trans="1"
-		windwavy="0"
-		useImpostors = "1"
-		file="data\models\nature\region1\trees\snow\elka1.gam" />
 
 	<model
 		id="elka2"
@@ -889,28 +824,12 @@
 		file="data\models\nature\region1\trees\elka2.gam" />
 
 	<model
-		id="elka2snow"
-		shadow="1"
-		trans="1"
-		windwavy="0"
-		useImpostors = "1"
-		file="data\models\nature\region1\trees\snow\elka2.gam" />
-
-	<model
 		id="elka3"
 		shadow="1"
 		trans="1"
 		windwavy="0"
 		useImpostors = "1"
 		file="data\models\nature\region1\trees\elka3.gam" />
-
-	<model
-		id="elka3snow"
-		shadow="1"
-		trans="1"
-		windwavy="0"
-		useImpostors = "1"
-		file="data\models\nature\region1\trees\snow\elka3.gam" />
 
 	<model
 		id="kustarnik1"
@@ -944,15 +863,7 @@
 		useImpostors = "1"
 		file="data\models\nature\region1\trees\listvenoe1.gam" />
 
-	<model
-		id="listvenoe1snow"
-		shadow="1"
-		trans="1"
-		windwavy="0"
-		useImpostors = "1"
-		file="data\models\nature\region1\trees\snow\listvenoe1.gam" />
-
-	<model
+    <model
 		id="listvenoe2"
 		shadow="1"
 		trans="1"
@@ -961,28 +872,12 @@
 		file="data\models\nature\region1\trees\listvenoe2.gam" />
 
 	<model
-		id="listvenoe2snow"
-		shadow="1"
-		trans="1"
-		windwavy="0"
-		useImpostors = "1"
-		file="data\models\nature\region1\trees\snow\listvenoe2.gam" />
-
-	<model
 		id="listvenoe3"
 		shadow="1"
 		trans="1"
 		windwavy="0"
 		useImpostors = "1"
 		file="data\models\nature\region1\trees\listvenoe3.gam" />
-
-	<model
-		id="listvenoe3snow"
-		shadow="1"
-		trans="1"
-		windwavy="0"
-		useImpostors = "1"
-		file="data\models\nature\region1\trees\snow\listvenoe3.gam" />
 
 	<model
 		id="sosna1"
@@ -6296,14 +6191,6 @@
 				restartOnAnimationChange="0" />
 		</action>
 	</model>
-
-	<model
-		id="hunterCab02_fake"
-		shadow="1"
-		shadowVolume="1"
-		windwavy="0"
-		file="data\models\vehicles\hunter\cab02.gam">
-	</model>
 <!-- Mirotvorec -->
 	<model
 		id="mirotvorecChassis"
@@ -8108,7 +7995,7 @@
 			name="DEATH2"
 			skin="8" />
 
-			<action
+		<action
 			name="RESERVED2">
 			<lp
 				id="LP_LIGHT01"
@@ -9703,7 +9590,7 @@
 		trans="0">
 		<action
 			name="DEATH1"
-			skin="8">
+			skin="16">
 			<lp
 				id="8"
 				effect_id="ET_PS_VEH_EXP_WHEEL_MED"
@@ -9713,7 +9600,7 @@
 
 		<action
 			name="DEATH2"
-			skin="8">
+			skin="16">
 			<lp
 				id="8"
 				effect_id="ET_PS_VEH_EXP_WHEEL1_MED"
@@ -9731,11 +9618,11 @@
 		trans="0">
 		<action
 			name="DEATH1"
-			skin="8" />
+			skin="16" />
 
 		<action
 			name="DEATH2"
-			skin="8" />
+			skin="16" />
 
 		<action
 			name="STAND1">
@@ -9851,11 +9738,11 @@
 		trans="0">
 		<action
 			name="DEATH1"
-			skin="8" />
+			skin="16" />
 
 		<action
 			name="DEATH2"
-			skin="8" />
+			skin="16" />
 
 		<action
 			name="STAND1">
@@ -10007,11 +9894,11 @@
 		trans="0">
 		<action
 			name="DEATH1"
-			skin="8" />
+			skin="16" />
 
 		<action
 			name="DEATH2"
-			skin="8" />
+			skin="16" />
 
 		<action
 			name="STAND1">
@@ -10327,11 +10214,11 @@
 		trans="0">
 		<action
 			name="DEATH1"
-			skin="8" />
+			skin="16" />
 
 		<action
 			name="DEATH2"
-			skin="8" />
+			skin="16" />
 
 		<action
 			name="STAND1">
@@ -10503,11 +10390,11 @@
 		trans="0">
 		<action
 			name="DEATH1"
-			skin="8" />
+			skin="16" />
 
 		<action
 			name="DEATH2"
-			skin="8" />
+			skin="16" />
 
 		<action
 			name="STAND1">
@@ -10697,11 +10584,11 @@
 		trans="0">
 		<action
 			name="DEATH1"
-			skin="8" />
+			skin="16" />
 
 		<action
 			name="DEATH2"
-			skin="8" />
+			skin="16" />
 
 		<action
 			name="MOVE2">
@@ -10731,11 +10618,11 @@
 		trans="0">
 		<action
 			name="DEATH1"
-			skin="8" />
+			skin="16" />
 
 		<action
 			name="DEATH2"
-			skin="8" />
+			skin="16" />
 
 		<action
 			name="MOVE2">
@@ -10783,11 +10670,11 @@
 		trans="0">
 		<action
 			name="DEATH1"
-			skin="8" />
+			skin="16" />
 
 		<action
 			name="DEATH2"
-			skin="8" />
+			skin="16" />
 
 		<action
 			name="MOVE2">
@@ -10817,11 +10704,11 @@
 		trans="0">
 		<action
 			name="DEATH1"
-			skin="8" />
+			skin="16" />
 
 		<action
 			name="DEATH2"
-			skin="8" />
+			skin="16" />
 
 		<action
 			name="MOVE2">
@@ -10851,11 +10738,11 @@
 		trans="0">
 		<action
 			name="DEATH1"
-			skin="8" />
+			skin="16" />
 
 		<action
 			name="DEATH2"
-			skin="8" />
+			skin="16" />
 
 		<action
 			name="MOVE2">
@@ -10879,11 +10766,11 @@
 		trans="0">
 		<action
 			name="DEATH1"
-			skin="8" />
+			skin="16" />
 
 		<action
 			name="DEATH2"
-			skin="8" />
+			skin="16" />
 	</model>
 
 	<model
@@ -10894,11 +10781,11 @@
 		trans="0">
 		<action
 			name="DEATH1"
-			skin="8" />
+			skin="16" />
 
 		<action
 			name="DEATH2"
-			skin="8" />
+			skin="16" />
 	</model>
 
 	<model
@@ -10910,7 +10797,7 @@
 		trans="0">
 		<action
 			name="DEATH1"
-			skin="8">
+			skin="16">
 			<lp
 				id="8"
 				effect_id="ET_PS_VEH_EXP_WHEEL_MED"
@@ -10920,7 +10807,7 @@
 
 		<action
 			name="DEATH2"
-			skin="8">
+			skin="16">
 			<lp
 				id="8"
 				effect_id="ET_PS_VEH_EXP_WHEEL1_MED"
@@ -10938,7 +10825,7 @@
 		trans="0">
 		<action
 			name="DEATH1"
-			skin="8">
+			skin="16">
 			<lp
 				id="8"
 				effect_id="ET_PS_VEH_EXP_WHEEL_MED"
@@ -10948,7 +10835,7 @@
 
 		<action
 			name="DEATH2"
-			skin="8">
+			skin="16">
 			<lp
 				id="8"
 				effect_id="ET_PS_VEH_EXP_WHEEL1_MED"
@@ -10966,7 +10853,7 @@
 		trans="0">
 		<action
 			name="DEATH1"
-			skin="8">
+			skin="16">
 			<lp
 				id="8"
 				effect_id="ET_PS_VEH_EXP_WHEEL_MED"
@@ -10976,7 +10863,7 @@
 
 		<action
 			name="DEATH2"
-			skin="8">
+			skin="16">
 			<lp
 				id="8"
 				effect_id="ET_PS_VEH_EXP_WHEEL1_MED"
@@ -10994,7 +10881,7 @@
 		trans="0">
 		<action
 			name="DEATH1"
-			skin="8">
+			skin="16">
 			<lp
 				id="8"
 				effect_id="ET_PS_VEH_EXP_WHEEL_MED"
@@ -11004,7 +10891,7 @@
 
 		<action
 			name="DEATH2"
-			skin="8">
+			skin="16">
 			<lp
 				id="8"
 				effect_id="ET_PS_VEH_EXP_WHEEL1_MED"
@@ -14630,58 +14517,6 @@
 		shadow="1"
 		windwavy="0"
 		trans="0" />
-
-	<model
-		id="rr_locovagon"
-		file="data\models\buildings\region1\ChME3.gam"
-		shadowVolume="1"
-		shadow="1"
-		windwavy="0"
-		trans="0">
-		<action
-			name="STAND1">
-		<lp
-			id=""
-			effect_id="ET_PS_S_LOCOMOTIVE01"
-			restartOnAnimationChange="0"
-			ImmediateRemove="0" />
-		<lp
-			id="LP_EXH01"
-			effect_id="ET_PS_BOSS1_SMOKE"
-			restartOnAnimationChange="0"
-			ImmediateRemove="0" />
-		<lp
-			id="LP_LIGHT01"
-			effect_id="ET_PS_HLIGHT"
-			restartOnAnimationChange="0"
-			ImmediateRemove="0" />
-		<lp
-			id="LP_LIGHT02"
-			effect_id="ET_PS_HLIGHT"
-			restartOnAnimationChange="0"
-			ImmediateRemove="0" />
-		<lp
-			id="LP_LIGHT03"
-			effect_id="ET_PS_HLIGHT"
-			restartOnAnimationChange="0"
-			ImmediateRemove="0" />
-		<lp
-			id="LP_LIGHT04"
-			effect_id="ET_PS_HLIGHT"
-			restartOnAnimationChange="0"
-			ImmediateRemove="0" />
-		<lp
-			id="LP_LIGHT05"
-			effect_id="ET_PS_HLIGHT"
-			restartOnAnimationChange="0"
-			ImmediateRemove="0" />
-		<lp
-			id="LP_LIGHT06"
-			effect_id="ET_PS_HLIGHT"
-			restartOnAnimationChange="0"
-			ImmediateRemove="0" />
-		</action>
-	</model>
 
 	<model
 		id="rr_column1"
@@ -18966,22 +18801,6 @@
 		composite="0" />
 
 	<model
-		id="crimson_medal"
-		file="data\models\questitems\cdmed.gam"
-		shadow="1"
-		windwavy="0"
-		trans="0"
-		composite="0" />
-
-	<model
-		id="clothes_player"
-		file="data\models\objects\shmotki.gam"
-		shadow="1"
-		windwavy="0"
-		trans="0"
-		composite="0" />
-
-	<model
 		id="quest_komp_splav"
 		file="data\models\questitems\splav.gam"
 		shadow="1"
@@ -19081,6 +18900,16 @@
 		shadow="1"
 		windwavy="0"
 		trans="0" />
+    
+    <!-- Improved Storyline -->
+    <model
+		id="dweller_snowlisa"
+		file="data\models\objects\lisasnow.gam"
+		shadow="1"
+		shadowVolume="1"
+		windwavy="0"
+		trans="0"
+		composite="0" />
 
 	<model
 		id="cerkov"
@@ -19110,7 +18939,7 @@
 		windwavy="0"
 		trans="0" />
 
-		<model
+	<model
 		id="flagshtock"
 		file="data\models\flags\flag_big.gam"
 		shadow="1"
@@ -19130,5 +18959,177 @@
 		shadow="1"
 		windwavy="0"
 		trans="0" />
+    
+    <model
+		id="dub1snow"
+		shadow="1"
+		trans="1"
+		windwavy="0"
+		useImpostors = "1"
+		file="data\models\nature\region1\trees\snow\dub1.gam" />
+    
+    <model
+		id="r5_man"
+		file="data\models\Masks\Region1\man\r5_man.gam"
+		shadow="1"
+		windwavy="0"
+		trans="0"
+		composite="0" />
+    
+    <model
+		id="mask_thief"
+		file="data\models\Masks\Main\mask_thief.gam"
+		shadow="1"
+		windwavy="0"
+		trans="0"
+		composite="0" />
+    
+    <model
+		id="mask_snowlisa"
+		file="data\models\Masks\Main\lisasnowmask.gam"
+		shadow="1"
+		windwavy="0"
+		trans="0"
+		composite="0" />
+    
+    <model
+		id="dub3snow"
+		shadow="1"
+		trans="1"
+		windwavy="0"
+		useImpostors = "1"
+		file="data\models\nature\region1\trees\snow\dub3.gam" />
+    
+    <model
+		id="dub2snow"
+		shadow="1"
+		trans="1"
+		windwavy="0"
+		useImpostors = "1"
+		file="data\models\nature\region1\trees\snow\dub2.gam" />
+    
+    <model
+		id="elka1snow"
+		shadow="1"
+		trans="1"
+		windwavy="0"
+		useImpostors = "1"
+		file="data\models\nature\region1\trees\snow\elka1.gam" />
+    
+    <model
+		id="elka2snow"
+		shadow="1"
+		trans="1"
+		windwavy="0"
+		useImpostors = "1"
+		file="data\models\nature\region1\trees\snow\elka2.gam" />
+    
+    <model
+		id="elka3snow"
+		shadow="1"
+		trans="1"
+		windwavy="0"
+		useImpostors = "1"
+		file="data\models\nature\region1\trees\snow\elka3.gam" />
+    
+    <model
+		id="listvenoe1snow"
+		shadow="1"
+		trans="1"
+		windwavy="0"
+		useImpostors = "1"
+		file="data\models\nature\region1\trees\snow\listvenoe1.gam" />
+
+    <model
+        id="listvenoe2snow"
+        shadow="1"
+        trans="1"
+        windwavy="0"
+        useImpostors = "1"
+        file="data\models\nature\region1\trees\snow\listvenoe2.gam" />
+
+    <model
+        id="listvenoe3snow"
+        shadow="1"
+        trans="1"
+        windwavy="0"
+        useImpostors = "1"
+        file="data\models\nature\region1\trees\snow\listvenoe3.gam" />
+    
+    <model
+		id="hunterCab02_fake"
+		shadow="1"
+		shadowVolume="1"
+		windwavy="0"
+		file="data\models\vehicles\hunter\cab02.gam">
+	</model>
+
+    <model
+		id="rr_locovagon"
+		file="data\models\buildings\region1\ChME3.gam"
+		shadowVolume="1"
+		shadow="1"
+		windwavy="0"
+		trans="0">
+		<action
+			name="STAND1">
+		<lp
+			id=""
+			effect_id="ET_PS_S_LOCOMOTIVE01"
+			restartOnAnimationChange="0"
+			ImmediateRemove="0" />
+		<lp
+			id="LP_EXH01"
+			effect_id="ET_PS_BOSS1_SMOKE"
+			restartOnAnimationChange="0"
+			ImmediateRemove="0" />
+		<lp
+			id="LP_LIGHT01"
+			effect_id="ET_PS_HLIGHT"
+			restartOnAnimationChange="0"
+			ImmediateRemove="0" />
+		<lp
+			id="LP_LIGHT02"
+			effect_id="ET_PS_HLIGHT"
+			restartOnAnimationChange="0"
+			ImmediateRemove="0" />
+		<lp
+			id="LP_LIGHT03"
+			effect_id="ET_PS_HLIGHT"
+			restartOnAnimationChange="0"
+			ImmediateRemove="0" />
+		<lp
+			id="LP_LIGHT04"
+			effect_id="ET_PS_HLIGHT"
+			restartOnAnimationChange="0"
+			ImmediateRemove="0" />
+		<lp
+			id="LP_LIGHT05"
+			effect_id="ET_PS_HLIGHT"
+			restartOnAnimationChange="0"
+			ImmediateRemove="0" />
+		<lp
+			id="LP_LIGHT06"
+			effect_id="ET_PS_HLIGHT"
+			restartOnAnimationChange="0"
+			ImmediateRemove="0" />
+		</action>
+	</model>
+
+    <model
+		id="crimson_medal"
+		file="data\models\questitems\cdmed.gam"
+		shadow="1"
+		windwavy="0"
+		trans="0"
+		composite="0" />
+
+	<model
+		id="clothes_player"
+		file="data\models\objects\shmotki.gam"
+		shadow="1"
+		windwavy="0"
+		trans="0"
+		composite="0" />
 
 </AnimatedModels>

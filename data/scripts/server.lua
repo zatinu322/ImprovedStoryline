@@ -10,7 +10,7 @@
 -- ----------------------------------------------------------------------------
 --  $Id: server.lua,v 1.53 2005/07/26 09:06:59 anton Exp $
 -- ----------------------------------------------------------------------------
-
+anticheat = 0
 -- include cheats.lua
 EXECUTE_SCRIPT "data\\scripts\\cheats.lua"
 
@@ -27,7 +27,8 @@ EXECUTE_SCRIPT "data\\scripts\\dialoghelpers.lua"
 -- include queststates.lua
 EXECUTE_SCRIPT "data\\scripts\\queststates.lua"
 
-anticheat = 0
+-- load improved storyline scripts
+EXECUTE_SCRIPT "data\\scripts\\improved_storyline\\main.lua"
 
 -- global object repository
 g_ObjCont = GET_GLOBAL_OBJECT "g_ObjContainer"
@@ -65,6 +66,8 @@ function InitPlayer()
 
 	if not g_Player then
  		LOG "Could not find global g_Player!!!"
+        else
+                GameFiltersUse()
 	end
 end
 
@@ -121,9 +124,7 @@ end
 function TActivate( TriggerName )
 	local trig1 = GetEntityByName(TriggerName)
 	if trig1 then 
-		trig1:Activate()
-	else
-		println("ERROR! Trigger "..TriggerName.." does not exists.")
+		trig1:Activate() 
 	end
 end
 
@@ -133,8 +134,6 @@ function TDeactivate( TriggerName )
 	local trig1 = GetEntityByName(TriggerName)
 	if trig1 then 
 		trig1:Deactivate() 
-	else
-		println("ERROR! Trigger "..TriggerName.." does not exists.")
 	end
 end
 
@@ -334,10 +333,6 @@ function StartCinematic()
 	end
 	
 	UpdateCinematic( 0 ) -- by Anton: don't touch this!
-
-	if not CorrectSkippingMode() then
-		ASSERT(0, "Error: Critical problems with StartCinematic function, probably bad installation")
-	end
 end
 
 -- Подготавливает игру к проигрыванию скриптового ролика
@@ -474,18 +469,6 @@ function QuestStatus(name)
 	return Stat
 end
 
-function SpawnArtefacts()
-	local art1 = CreateNewSgNodeObject( "artefact1", "or_artefact1", -1, -1, CVector(2753.203, 263.639, 3132.953), Quaternion(0, 0, 0, 1), 1)
-	local art2 = CreateNewSgNodeObject( "artefact2", "or_artefact2", -1, -1, CVector(2929.175, 260.962, 3046.081), Quaternion(0, 0, 0, 1), 0.35)
-	local art3 = CreateNewSgNodeObject( "mikro", "or_artefact3", -1, -1, CVector(3131.798, 260.963, 3488.884), Quaternion(0, 0, 0, 1), 1)
-	local art4 = CreateNewSgNodeObject( "rabochee_oborudovanie", "or_artefact4", -1, -1, CVector(3130.698, 260.000, 3303.874), Quaternion(0, 0, 0, 1), 1)
-end
-
-function SwitchInfectionBelong(ZoneName, Belong)
-	local zone = getObj(ZoneName)
-	if zone then zone:SetProperty("Belong", Belong) end
-end
-
 function TeamCreate(Name, Belong, CreatePos, ListOfVehicle, WalkPos, IsWares, Rotate)
 	return CreateTeam(Name, Belong, CreatePos, ListOfVehicle, WalkPos, IsWares, Rotate)
 end
@@ -527,8 +510,6 @@ function CreateTeam(Name, Belong, CreatePos, ListOfVehicle, WalkPos, IsWares, Ro
 				if mapName == "r1m2" then mapNum = 1 end
 				if mapName == "r1m3" then mapNum = 1 end
 				if mapName == "r1m4" then mapNum = 2 end
-				if mapName == "r1m5" then mapNum = 6 end
-				if mapName == "r1m6" then mapNum = 6 end
 				if mapName == "r2m1" then mapNum = 3 end
 				if mapName == "r2m2" then mapNum = 4 end
 				if mapName == "r3m1" then mapNum = 5 end
@@ -623,6 +604,24 @@ function setRot(name, rotation)
 	else
 		return nil
 	end
+end
+
+
+-- Значение Фильтров в Игровом режиме
+function GameFiltersUse()
+--			g_EnableBloom (true, 0.75, 0.25)
+
+--                      g_EnableBloom (false)
+--                      g_EnableMotionBlur (false)
+
+--                      g_EnableBloom( GetProfileBloom() )
+--                      g_EnableMotionBlur( GetProfileMotionBlur(), GetProfileMotionBlurAlpha() )
+end
+
+-- Значение Фильтров в Кинематографическом режиме
+function CinemaFiltersUse()
+--			g_EnableBloom (true, 0.75, 0.55)
+--			g_EnableMotionBlur (true, 0.25)
 end
 
 -- special function for creating vehicle
@@ -740,7 +739,7 @@ function GetItemsAmount(name)
 	   while pl:HasAmountOfItemsInRepository( name,i+1 ) == 1 do
 	   		i = i + 1
 	   end
-	   -- println( "Get result = "..tostring(i) )
+	   println( "Get result = "..tostring(i) )
 	   return i
 	end
 	return nil
@@ -758,7 +757,7 @@ function AddPlayerItems(name, count)
 		while (pl:AddItemsToRepository(name,i) == nil) and (i>=1) do
 			i = i - 1
 		end
-		-- println( "Add result = "..tostring(i))
+--		println( "Add result = "..tostring(i))
 		if 0>=i then
 			return nil
 		else
@@ -774,9 +773,9 @@ function AddPlayerItemsWithBox(name, count, boxtype, pos)
 	local WasAdd=AddPlayerItems(name, count)
 	if WasAdd==nil then WasAdd=0 end
 	if count==nil or 0>count then count=1 end
-	-- println("WasAdd = "..WasAdd.." Count = "..count)
+--	println("WasAdd = "..WasAdd.." Count = "..count)
 	if count>WasAdd then
-		-- println("count>WasAdd")
+--		println("count>WasAdd")
 		local chestID = CreateNewObject{	prototypeName = "someChest",
 											objName = "ItemsChest"..random(1000)
 								  	   }	
@@ -786,9 +785,9 @@ function AddPlayerItemsWithBox(name, count, boxtype, pos)
 			pos.z = pos.z + GetPlayerVehicle():GetSize().z + 1
 		end
 		MyChest:SetPosition(pos)
-		-- println("pos = "..pos)
+--		println("pos = "..pos)
 		for i=WasAdd+1, count do
-			-- println(" i = "..i)
+--			println(" i = "..i)
 			local itemID = CreateNewObject{	prototypeName = name,
 												objName = name..random(1000)
 									  	   }
@@ -956,8 +955,8 @@ function ShowCircleOnMinimapByName(objName, mapname, radius)
 end
 
 function PlayerDead ( ppp )
-	LOG("Player DEAD")
-	-- println("Player DEAD")
+--	LOG("Player DEAD")
+--	println("Player DEAD")
 --    local ppp, rrr = GetCameraPos()
     local pos = CVector(ppp)
 	CreateNewDummyObject("cub", "yashik", -1, 1100, pos, Quaternion(0.0, 0.0, 0.0, 1.0), 0)
@@ -970,11 +969,6 @@ function PlayerDead ( ppp )
 	pos.z = pos.z + 15
 	FlyAround(5, 0.5, 15, 10, pos, objid, 0, 0, "" ,0 )
 	StartCinematic()
-end
-
-function CheckPlayerVehicle()
-	local vehPlayer = GetPlayerVehicle()
-	if vehPlayer then vehPlayer:Remove() end
 end
 
 --helper function for generating enemies in zone player is currently in
@@ -1137,7 +1131,7 @@ function CreateBoxWithAffixGun(pos, GunPrototype, CountAffixes, ClassAffixes, Bo
 		LOG("TRIGGER ERROR: Can't create box or gun. Not positiun ot gun prototype")			
 		return nil
 	end
-
+	
 	local chestID = CreateNewObject{	prototypeName = "someChest",
 										objName = name
 							  	   }	
@@ -1160,23 +1154,20 @@ function CreateBoxWithAffixGun(pos, GunPrototype, CountAffixes, ClassAffixes, Bo
 	local afflist = {}
 
 	--if gun:IsKindOf("PlasmaBunchLauncher") then
-	if GunPrototype == "maxim01" or GunPrototype == "fagot01" or GunPrototype == "odin01" or GunPrototype == "elephant01" or GunPrototype == "hammer01" or GunPrototype == "bumblebee01" or GunPrototype == "omega01" or GunPrototype == "big_swingfire01" or GunPrototype == "hurricane01" or GunPrototype == "mrakSideGun" or GunPrototype == "hailSideGun" or GunPrototype == "marsSideGun" or GunPrototype == "zeusSideGun" or GunPrototype == "hunterSideGun" or GunPrototype == "hunterLauncher" then
+	if GunPrototype == "maxim01" or GunPrototype == "fagot01" or GunPrototype == "odin01" or GunPrototype == "elephant01" or GunPrototype == "hammer01" or GunPrototype == "bumblebee01" or GunPrototype == "omega01" or GunPrototype == "big_swingfire01" or GunPrototype == "hurricane01" or GunPrototype == "mrakSideGun" or GunPrototype == "hailSideGun" or GunPrototype == "marsSideGun" or GunPrototype == "zeusSideGun" or GunPrototype == "hunterSideGun" then
 		local damageAffixes = { "weak_gun", "deadly_gun", "destructive_gun" }
 		local i = random(1,4)
 		if i ~= 4 then
 			table.insert(afflist, damageAffixes[i])
 		end
-	elseif GunPrototype == "someTurboAccelerationPusher" then
-		MyChest:AddChild(gun)
-		return nil
 	else
 		--local afflist = GenerateRandomAffixList ( CountAffixes, ClassAffixes )
 		afflist = CreateRandomAffixesForGun ( CountAffixes )
 	end
 	if afflist ~= nil then
-    	for i=1,getn(afflist) do
+		for i=1,getn(afflist) do
 			gun:ApplyAffixByName(afflist[i])
-    	end
+		end
 	end
 	MyChest:AddChild(gun)
 end
@@ -1325,12 +1316,7 @@ function RotationPlayerByPoints(point2, point1)
 end
 
 
-function SaveAllToleranceStatus(SetStatus, NoRestore)
-	if GL_ToleranceStatus then
-		AddImportantFadingMsgId("fm_tolerance_bug")
-		println("ERROR: TOLERANCE BUG!")
-	end
-
+function SaveAllToleranceStatus(SetStatus)
 	GL_ToleranceStatus = {}
 	for i=1,100 do
 		GL_ToleranceStatus[i] = {}
@@ -1339,114 +1325,24 @@ function SaveAllToleranceStatus(SetStatus, NoRestore)
 			
 	    end
   	end
-
-  	if SetStatus then
+  	if SetStatus then 
 		for i=1,100 do
 			for j=1,100 do
 				SetTolerance(i+1000, j+1000, SetStatus)
 		    end
   		end
-	else
-		GL_ToleranceStatus = nil
-  	end
 
-	if NoRestore then
-		GL_ToleranceStatus = nil
-	end
-end
+  	end
+end                     
 
 function RestoreAllToleranceStatus()
 	if not GL_ToleranceStatus then
-		println("Error: GL_ToleranceStatus not set!")
-		return
+		println('ERROR: GL_ToleranceStatus is not defined.')
+		LOG('ERROR: GL_ToleranceStatus is not defined.')
 	end
-
 	for i=1,100 do
 		for j=1,100 do
 		   SetTolerance(i+1000, j+1000, GL_ToleranceStatus[i][j])
     	end
     end
-
-	GL_ToleranceStatus = nil
 end
-
-function DefineTheEnding()
-	local good = 1
-
-	LOG("Selecting appropriate ending...")
-
-	if QuestStatus("Zachisti3_Quest")==Q_COMPLETED then
-		LOG("Minin is safe: True")
-	else
-		LOG("Minin is safe: False")
-		good = 0
-	end
-
-	if QuestStatus("r3m1_RescueUlukCivil_TakeToSet")==Q_COMPLETED and QuestStatus("r3m1_ClearSanctuary")==Q_COMPLETED then
-		LOG("Uluk refugees: True")
-	else
-		LOG("Uluk refugees: False")
-		good = 0
-	end
-
-	if QuestStatus("FinalBattle_Quest")==Q_COMPLETED then
-		LOG("Antimilitarists: True")
-	else
-		LOG("Antimilitarists: False")
-		good = 0
-	end
-
-	if QuestStatus("DefendSowth_Quest")==Q_COMPLETED then
-		LOG("Sowth Defend: True")
-	else
-		LOG("Sowth Defend: False")
-		good = 0
-	end
-
-	if QuestStatus("PeregReturn")==Q_COMPLETED then
-		LOG("Oil Engineer: True")
-	else
-		LOG("Oil Engineer: False")
-		good = 0
-	end
-
-	if QuestStatus("CaptureKateberg_Quest")==Q_COMPLETED then
-		LOG("Liddencloud Locals: True")
-	else
-		LOG("Liddencloud Locals: False")
-		good = 0
-	end
-
-	if QuestStatus("FreeExtremistLeader_Quest5")==Q_COMPLETED then
-		LOG("Fishermen: True")
-	else
-		LOG("Fishermen: False")
-		good = 0
-	end
-
-	if QuestStatus("GoBackWithoutDobr_Quest")==Q_COMPLETED then
-		LOG("Tikhomir: True")
-	else
-		LOG("Tikhomir: False")
-		good = 0
-	end
-
-	if (GetTolerance(1100, 1003)>1.499) then
-		LOG("Adventurers Tolerance: True")
-	else
-		LOG("Adventurers Tolerance: False")
-		good = 0
-	end
-
-	if (GetTolerance(1100, 1004)>1.499) then
-		LOG("Explorers Tolerance: True")
-	else
-		LOG("Explorers Tolerance: False")
-		good = 0
-	end
-
-	return good
-end
-
--- include isl version assignment
-EXECUTE_SCRIPT "data\\scripts\\isl.lua"

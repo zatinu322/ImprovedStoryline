@@ -465,6 +465,11 @@
 		<script>
 			CompleteQuest( "r2m2_FightWithAxelInArena_Quest2" )
 
+            local vehPlayer = GetPlayerVehicle()
+            if vehPlayer then
+                vehPlayer:setGodMode(1)
+            end
+
 			TActivate("RolikBegin_AXELARENADIE2")
 				
 			TakeQuest( "r2m2_ToLisaToMonastir" )

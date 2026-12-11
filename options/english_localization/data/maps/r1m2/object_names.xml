@@ -22,7 +22,7 @@
 
 	<Object
 		Name="Esting_Bar"
-		FullName="Pub ''Happy''" />
+		FullName="Pub &quot;Happy&quot;" />
 
 	<Object
 		Name="Esting_Bar_Barman"
@@ -174,7 +174,7 @@
 
 	<Object
 		Name="TheSign_Bar"
-		FullName="Bar &quot;Crossroads&quot;" />
+		FullName="Bar &quot;Crossroad&quot;" />
 
 	<Object
 		Name="TheSign_Bar_Barman"

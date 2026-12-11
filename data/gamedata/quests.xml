@@ -1220,7 +1220,7 @@
 		CheckAll="0"
 		ConditionToGive="all complete"
 		PrecedingQuests="r4m1_KNO_ReportToKef"
-		OnTake='ShowCircleOnMinimapByName("ToR4M2");AddFadingMsgId( "fm_take_quest" )' />
+		OnTake='ShowCircleOnMinimapByName("ToR4M2")' />
 
 	<quest
 		Name="r4m1_LisaGadad"

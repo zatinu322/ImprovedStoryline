@@ -56,7 +56,7 @@
 	<string
 		id="6"
 		modelName="mask_hero"
-		value="What, I can get in right away and go wherever I want?"
+		value="So, I can get in right away and go wherever I want?"
 		sound="data\sounds\Speech\r1m1\r1m1_6_hero.ogg"
 		time="4" />
 
@@ -71,7 +71,7 @@
 	<string
 		id="8"
 		modelName="mask_hero"
-		value="Ho-oo-ray! I'll be right back! Take care, old man!"
+		value="Ho-oo-ray!!! I'll be right back! Take care, old man!"
 		sound="data\sounds\Speech\r1m1\r1m1_8_hero.ogg"
 		time="4" />
 
@@ -159,14 +159,14 @@
 		modelSkin="0"
 		modelCfg="172"
 		modelSlot="1"
-		value="BANDIT FELIX|And here's our troublemaker. My sources tell me that you've become Lisa's assistant, and she's a generous girl... For a little contribution of a thousand coins you can continue your dirty business and even count on our support."
+		value="BANDIT FELIX|And here's our troublemaker. My sources tell me that you've become Lisa's assistant, and she's a generous girl... For a little contribution of 1000 coins you can continue your dirty business and even count on our support."
 		sound="data\sounds\Speech\r1m1\r1m1_1131_felix.ogg"
 		time="19" />
 
 	<string
 		id="1132"
 		modelName="mask_hero"
-		value="What are you talking about? I don't have that much money! And who are you people anyway?"
+		value="What are you going on about? I don't have that kind of money! And who are you people anyway?"
 		sound="data\sounds\Speech\r1m1\r1m1_1132_hero.ogg"
 		time="5" />
 
@@ -176,7 +176,7 @@
 		modelSkin="0"
 		modelCfg="172"
 		modelSlot="1"
-		value="BANDIT FELIX|Then we'll have to sell your truck parts to compensate us the moral damage. Get him!"
+		value="BANDIT FELIX|Then we'll have to sell your car for parts to compensate us the moral damage. Get him!"
 		sound="data\sounds\Speech\r1m1\r1m1_1133_felix.ogg"
 		time="7" />
 
@@ -295,7 +295,7 @@
 	<string
 		id="11513"
 		modelName="mask_hero"
-		value="Lisa... I feel she had something to do with all this... All right, Felix, I will spare your life. Pack up and get the hell outta here. And you better not show up around here ever again!"
+		value="Lisa... I feel she had something to do with all this... All right, Felix, I will spare your life. Pack up and get the hell outta here. But don't you ever show up around here ever again!"
 		sound="data\sounds\Speech\r1m1\r1m1_11513_hero.ogg"
 		time="14" />
 
@@ -305,7 +305,7 @@
 		modelSkin="0"
 		modelCfg="172"
 		modelSlot="1"
-		value="BANDIT FELIX|You won. But we will meet again, and that time I will be better prepared."
+		value="BANDIT FELIX|You won. But we will meet again, and I will be better prepared then."
 		sound="data\sounds\Speech\r1m1\r1m1_11514_felix.ogg"
 		time="5" />
 

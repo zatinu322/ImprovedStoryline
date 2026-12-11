@@ -6,7 +6,7 @@
 
 	<Object
 		Name="Set_Bar"
-		FullName="Cafe ‘’Old Oak’’" />
+		FullName="Cafe &quot;Old Oak&quot;" />
 
 	<Object
 		Name="Set_Bar_Barman"
@@ -98,7 +98,7 @@
 
 	<Object
 		Name="TheRazboynik_Bar"
-		FullName="Bar ‘’Gasoline’’" />
+		FullName="Bar &quot;Gasoline&quot;" />
 
 	<Object
 		Name="TheRazboynik_Workshop"
@@ -247,10 +247,6 @@
 	<Object
 		Name="sack_dot2_kord22"
 		FullName="Pillbox" />
-
-	<Object
-		Name=""
-		FullName="" />
 
 	<Object
 		Name="urod1"

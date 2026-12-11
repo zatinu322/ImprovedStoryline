@@ -1,13 +1,12 @@
 <?xml version="1.0" encoding="windows-1251" standalone="yes" ?>
 <Servers>
 	<AnimatedModelsServer>
-
 		<Item
-			id="cargo"
+			id="point"
 			file="data\models\AnimModels.xml" />
 
 		<Item
-			id="point"
+			id="cargo"
 			file="data\models\AnimModels.xml" />
 
 		<Item
@@ -16,10 +15,6 @@
 
 		<Item
 			id="cub"
-			file="data\models\AnimModels.xml" />
-
-		<Item
-			id="BrokenCable"
 			file="data\models\AnimModels.xml" />
 
 		<Item
@@ -32,15 +27,7 @@
 			file="data\models\AnimModels.xml" />
 
 		<Item
-			id="mask_snowlisa"
-			file="data\models\AnimModels.xml" />
-
-		<Item
 			id="mask_hero"
-			file="data\models\AnimModels.xml" />
-
-		<Item
-			id="mask_father"
 			file="data\models\AnimModels.xml" />
 
 		<Item
@@ -49,14 +36,6 @@
 
 		<Item
 			id="r1_man"
-			file="data\models\AnimModels.xml" />
-
-		<Item
-			id="r5_man"
-			file="data\models\AnimModels.xml" />
-
-		<Item
-			id="r2_man"
 			file="data\models\AnimModels.xml" />
 
 		<Item
@@ -114,34 +93,6 @@
 		<Item 
 			id="dweller3" 
 			file="data\models\AnimModels.xml"/>
-
-		<Item 
-			id="dweller_homer" 
-			file="data\models\AnimModels.xml"/>
-
-		<Item 
-			id="dweller07" 
-			file="data\models\AnimModels.xml"/>
-
-		<Item 
-			id="dweller_white" 
-			file="data\models\AnimModels.xml"/>
-
-		<Item 
-			id="dweller_father" 
-			file="data\models\AnimModels.xml"/>
-
-		<Item
-			id="dweller_player"
-			file="data\models\AnimModels.xml" />
-
-		<Item
-			id="dweller_lisa"
-			file="data\models\AnimModels.xml" />
-
-		<Item
-			id="dweller_snowlisa"
-			file="data\models\AnimModels.xml" />
 
 		<!-- Segments -->
 		<Item 
@@ -251,10 +202,6 @@
 
 		<Item 
 			id="bottles" 
-			file="data\models\AnimModels.xml"/>
-
-		<Item 
-			id="ananaga_bottle" 
 			file="data\models\AnimModels.xml"/>
 
 		<Item 
@@ -1518,14 +1465,6 @@
 			id="quest_medicine_box"
 			file="data\models\AnimModels.xml" />
 
-		<Item
-			id="crimson_medal"
-			file="data\models\AnimModels.xml" />
-
-		<Item
-			id="clothes_player"
-			file="data\models\AnimModels.xml" />
-
 		<Item 	
 			id="quest_komp_splav" 
 			file="data\models\AnimModels.xml"/>
@@ -1878,10 +1817,6 @@
 
 		<Item
 			id="heavy_dot_brocken3"
-			file="data\models\AnimModels.xml" />
-
-		<Item
-			id="heavy_dot_brocken4"
 			file="data\models\AnimModels.xml" />
 
 		<Item
@@ -2256,12 +2191,77 @@
 			id="metal_plate1"
 			file="data\models\AnimModels.xml" />
 
+        <!-- Improved Storyline -->
 		<Item
 			id="heavy_dot4"
 			file="data\models\AnimModels.xml" />
 
 		<Item
 			id="flagshtock"
+			file="data\models\AnimModels.xml" />
+        
+        <Item
+			id="BrokenCable"
+			file="data\models\AnimModels.xml" />
+        
+        <Item
+			id="mask_snowlisa"
+			file="data\models\AnimModels.xml" />
+        
+        <Item
+			id="mask_father"
+			file="data\models\AnimModels.xml" />
+        
+        <Item
+			id="r5_man"
+			file="data\models\AnimModels.xml" />
+
+		<Item
+			id="r2_man"
+			file="data\models\AnimModels.xml" />
+        
+        <Item 
+			id="dweller_homer" 
+			file="data\models\AnimModels.xml"/>
+
+		<Item 
+			id="dweller07" 
+			file="data\models\AnimModels.xml"/>
+
+		<Item 
+			id="dweller_white" 
+			file="data\models\AnimModels.xml"/>
+
+		<Item 
+			id="dweller_father" 
+			file="data\models\AnimModels.xml"/>
+
+		<Item
+			id="dweller_player"
+			file="data\models\AnimModels.xml" />
+
+		<Item
+			id="dweller_lisa"
+			file="data\models\AnimModels.xml" />
+
+		<Item
+			id="dweller_snowlisa"
+			file="data\models\AnimModels.xml" />
+        
+        <Item 
+			id="ananaga_bottle" 
+			file="data\models\AnimModels.xml"/>
+        
+        <Item
+			id="crimson_medal"
+			file="data\models\AnimModels.xml" />
+
+		<Item
+			id="clothes_player"
+			file="data\models\AnimModels.xml" />
+        
+        <Item
+			id="heavy_dot_brocken4"
 			file="data\models\AnimModels.xml" />
 	</AnimatedModelsServer>
 
@@ -2274,7 +2274,6 @@
 	<ParticlesServer />
 
 	<SoundsServer>
-
 		<Item id="S_CRASH_METAL01" />
 		<Item id="S_CRASH_METAL02" />
 		<Item id="S_CRASH_METAL03" />
@@ -2294,13 +2293,6 @@
 		<Item id="S_CRASH_WOOD06" />
 		<Item id="S_CRASH_WOOD07" />
 		<Item id="S_CRASH_WOOD08" />
-		<Item id="S_WOODVEHICLECRASH" />
-        <Item id="S_BRICKVEHICLEHIT01" />
-        <Item id="S_BRICKVEHICLEHIT02" />
-        <Item id="S_SACKVEHICLEHIT" />
-        <Item id="S_VEHICLESPARKLE" />
-        <Item id="S_VEHICLESPARKLE_SLOW" />
-        <Item id="S_VEHICLEONGROUND" />
         <Item id="S_VEHICLEONGROUND_SLOW" />
         <Item id="S_STATICSSPARKLE" />
         <Item id="S_STATICSSPARKLE_SLOW" />
@@ -2332,6 +2324,9 @@
 		<Item id="S_ENGINE_BELAZ_3_HIGH" />
 		<Item id="S_ENGINE_BELAZ_4_HIGH" />
 		<Item id="S_ENGINE_BELAZ_5_HIGH" />
+
+		<Item id="S_BELAZ_ENGINE_HIGH" />
+
 
 		<Item id="S_ENGINE_MIR_1_HIGH" />
 		<Item id="S_ENGINE_MIR_2_HIGH" />
@@ -2455,14 +2450,26 @@
 		<Item id="S_HORN07" />
 		<Item id="S_HORN08" />
 
-		<!-- Гром -->
+		<!-- Weather -->
 
 		<Item id="S_THUNDER" />
 		<Item id="S_RAIN" />
 
 		<!-- Starting -->
 
-		<Item id="S_MISSILE_FLAME" />
+        <Item id="S_STARTING01" />
+		<Item id="S_STARTING02" />
+		<Item id="S_STARTING03" />
+		<Item id="S_STARTING04" />
+		<Item id="S_STARTING05" />
+		<Item id="S_STARTING06" />
+		<Item id="S_STARTING07" />
+		<Item id="S_STARTING08" />
+		<Item id="S_STARTING09" />
+		<Item id="S_SOMESHOT" />
+		<Item id="S_SHELL_SMALL" />
+		<Item id="S_SHELL_MEDIUM" />
+        <Item id="S_MISSILE_FLAME" />
 		<Item id="S_HORNET_TAIL" />
 		<Item id="S_STATIC07" />
 		<Item id="S_WATER02" />
@@ -2551,7 +2558,6 @@
 		<Item id="S_MARSH" />
 		<Item id="S_MOUNT" />
 		<Item id="S_LAKE" />
-
 		<Item id="S_FOREST" />
 		<Item id="S_DESERT" />
 		<Item id="S_JUNGLE" />
@@ -2565,15 +2571,21 @@
 		<Item id="S_MAN_SCREAM1"/>
 		<Item id="S_MAN_SCREAM2"/>
 		<Item id="S_WOODVEHICLEHIT1"/>
-	      <Item id="S_WOODVEHICLEHIT2"/>
-	      <Item id="S_WOODVEHICLEHIT3"/>
-            <Item id="S_BRICKVEHICLEHIT03"/>
+	    <Item id="S_WOODVEHICLEHIT2"/>
+	    <Item id="S_WOODVEHICLEHIT3"/>
+        <Item id="S_WOODVEHICLECRASH"/>
+		<Item id="S_BRICKVEHICLEHIT01"/>
+		<Item id="S_BRICKVEHICLEHIT02"/>
+        <Item id="S_BRICKVEHICLEHIT03"/>
 
-            <Item id="S_SACKVEHICLEHIT02"/>
-            <Item id="S_TREEVEHICLECRASH"/>
+		<Item id="S_SACKVEHICLEHIT"/>
+        <Item id="S_SACKVEHICLEHIT02"/>
+        <Item id="S_TREEVEHICLECRASH"/>
+        <Item id="S_VEHICLESPARKLE"/>
+		<Item id="S_VEHICLESPARKLE_SLOW"/>
+		<Item id="S_VEHICLEONGROUND"/>
 		<Item id="S_DRIFT01"/>
-            <Item id="S_CARJUMP"/>
-
+        <Item id="S_CARJUMP"/>
 
 		<Item id="S_VEH_HIT_BULLET01"/>
 		<Item id="S_VEH_HIT_BULLET02"/>

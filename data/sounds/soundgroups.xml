@@ -127,12 +127,6 @@
 		/>
 
 		<group
-			id		= "LOCOMOTIVE"
-			volume	= "350" 
-			minDist	= "80"
-		/>
-
-		<group
 			id		= "OIL"
 			volume	= "250" 
 			minDist	= "20"
@@ -202,6 +196,13 @@
 			id		= "BURNING_SMALL"
 			volume	= "50" 
 			minDist	= "25"
+		/>
+
+        <!-- Improved Storyline -->
+        <group
+			id		= "LOCOMOTIVE"
+			volume	= "350" 
+			minDist	= "80"
 		/>
 
 

@@ -1403,43 +1403,51 @@ $Id: Infection.xml,v 1.48 2005/11/28 07:43:57 anton Exp $
 		partOfSchwartzForGuns 			= "0.30"
 		partOfSchwartzForWares 			= "0.25" >
 		<Description 
+            NameGroup = "r5_BanditsGang_1"
 			VehiclesPrototypes	="ScoutEnemySpawn ScoutEnemySpawn"		
 			WaresPrototypes="bottle tobacco"
 			GunAffixGeneratorPrototype="townaffixGenerator"
 			PartOfSchwartz="0.35" />
 		<Description 
+            NameGroup = "r5_BanditsGang_2"
 			VehiclesPrototypes	="ScoutEnemySpawn Sml2EnemySpawn Sml3EnemySpawn" 	
 			WaresPrototypes="bottle tobacco"
 			GunAffixGeneratorPrototype="villageaffixGenerator"
 			PartOfSchwartz="0.3" />
 		<Description 
+            NameGroup = "r5_BanditsGang_3"
 			VehiclesPrototypes	="Sml1EnemySpawn Sml2EnemySpawn Sml3EnemySpawn Sml4EnemySpawn" 	
 			WaresPrototypes="bottle tobacco"
 			GunAffixGeneratorPrototype="villageaffixGenerator"
 			PartOfSchwartz="0.3" />
 		<Description 
+            NameGroup = "r5_BanditsGang_4"
 			VehiclesPrototypes	="BugForSale ScoutEnemySpawn" 	
 			WaresPrototypes="bottle tobacco"
 			GunAffixGeneratorPrototype="villageaffixGenerator"
 			PartOfSchwartz="0.3" />
 
 		<Description 
+            NameGroup = "r5_BanditsGang_5"
 			VehiclesPrototypes	="UralForSale HunterEnemySpawn ScoutEnemySpawn" 	
 			WaresPrototypes="bottle tobacco"
 			GunAffixGeneratorPrototype="villageaffixGenerator"
 			PartOfSchwartz="0.3" />
 		<Description 
+            NameGroup = "r5_BanditsGang_6"
 			VehiclesPrototypes	="UralForSale FighterEnemySpawn ScoutEnemySpawn" 	
 			WaresPrototypes="bottle tobacco"
 			GunAffixGeneratorPrototype="villageaffixGenerator"
 			PartOfSchwartz="0.3" />
 
 		<Description 
+            NameGroup = "r5_BanditsGang_7"
 			VehiclesPrototypes	="MolokovozForSale FighterEnemySpawn ScoutEnemySpawn" 	
 			WaresPrototypes="bottle tobacco"
 			GunAffixGeneratorPrototype="villageaffixGenerator"
 			PartOfSchwartz="0.3" />
 		<Description 
+            NameGroup = "r5_BanditsGang_8"
 			VehiclesPrototypes	="MolokovozForSale HunterEnemySpawn ScoutEnemySpawn" 	
 			WaresPrototypes="bottle tobacco"
 			GunAffixGeneratorPrototype="villageaffixGenerator"

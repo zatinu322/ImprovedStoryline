@@ -302,7 +302,7 @@
 			PlayCustomMusic("QuietDialogue01")
 
 			CreateNewDummyObject( "dweller_player", "hero1Dw", -1, -1, CVector(3343.495, 368.166, 3304.762), Quaternion(0.0000, -0.9610, 0.0000, -0.2760), 0)
-			CreateNewDummyObject( "dweller_father", "fatherDw", -1, -1, CVector(3342.860, 368.167, 3303.460), Quaternion(0.0000, 0.4320, 0.000, 0.9020), 2)
+			CreateNewDummyObject( "dweller_father", "fatherDw", -1, -1, CVector(3342.860, 368.167, 3303.460), Quaternion(0.0000, 0.4320, 0.000, 0.9020), 1)
 
 			getObj("fatherDw"):SetNodeAction(AT_RESERVED1) 
 			getObj("fatherDw"):SetNextForAnimation(AT_RESERVED1, AT_STAND1) 

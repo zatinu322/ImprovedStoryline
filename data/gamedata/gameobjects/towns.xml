@@ -864,7 +864,8 @@ $Id: Towns.xml,v 1.70 2005/11/24 09:45:19 anton Exp $
 			CabinsAndBasketsAffixesCount	= "2"
 
 			WeaponPriceMultiplier = "2"
-			WeaponPriceDispersion = "5">
+			WeaponPriceDispersion = "5"
+            Vehicles = "">
 			<Article
 				Prototype				= "bottle"				
 				Amount	 			= "2"
@@ -1209,7 +1210,9 @@ $Id: Towns.xml,v 1.70 2005/11/24 09:45:19 anton Exp $
 
 			IsIntersecting		= "true"
 			LookRadius		= "200"
-			IntersectionRadius	= "30">	
+			IntersectionRadius	= "30"
+            
+            Vehicles 	= "" >	
 			
 
 		</Prototype>
@@ -1553,7 +1556,9 @@ $Id: Towns.xml,v 1.70 2005/11/24 09:45:19 anton Exp $
 			CabinsAndBasketsAffixesCount	= "2"
 
 			WeaponPriceMultiplier = "2"
-			WeaponPriceDispersion = "5">
+			WeaponPriceDispersion = "5"
+            
+            Vehicles 	= "">
 		</Prototype>
 
 
@@ -1581,7 +1586,9 @@ $Id: Towns.xml,v 1.70 2005/11/24 09:45:19 anton Exp $
 			WeaponPriceMultiplier = "1.7"
 			WeaponPriceDispersion = "5"
 
-			MaxDefenders	= "0">
+			MaxDefenders	= "0"
+            
+            Vehicles 	= "">
 			
 			<Article
 				Prototype			= "potato"				

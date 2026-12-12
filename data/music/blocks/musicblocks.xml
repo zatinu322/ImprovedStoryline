@@ -68,8 +68,8 @@
 		battle	="r5_2_battle" />
 
 	<Block 
-		name	="block6"
-		driving	="block6_driving"
+		name	="block_menu"
+		driving	="mainmenu"
 		alarm	="block0_alarm"
 		battle	="block0_battle" />
 

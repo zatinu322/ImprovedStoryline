@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="windows-1251" standalone="yes" ?>
+
+<Prefabs>
+    <Node
+        _Action="Modify"
+        _ParentXPath="Node[@name='mainMenu']"
+        _SelectorKeys="name"
+        name="itemQuit"
+        org="1423.000 712.000 338.000 45.000"
+        order="0"/>
+
+    <Node
+        _Action="Modify"
+        _ParentXPath="Node[@name='mainMenu']"
+        _SelectorKeys="name"
+        name="itemCredits"
+        org="1423.000 627.000 338.000 45.000"/>
+
+    <Node
+        _Action="Modify"
+        _ParentXPath="Node[@name='mainMenu']"
+        _SelectorKeys="name"
+        name="wndMainBg1"
+        org="20.000 170.000 192.000 96.000"/>
+</Prefabs>

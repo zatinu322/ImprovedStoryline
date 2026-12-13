@@ -1,0 +1,328 @@
+<?xml version="1.0" encoding="windows-1251" standalone="yes" ?>
+
+<resource>
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="additional_stability_diz"
+        value="Улучшение топливной системы уменьшит шансы случайного возгорания в моторном отсеке. | Конструкция +50"/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="add_stability_and_speed_diz"
+        value="Система &quot;Sagitta&quot; включает в себя улучшенный редуктор, стабилизирующий работу трансмиссии. | Конструкция +75 | Скорость +20%"/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="add_torque_and_stability_diz"
+        value="Система &quot;Альбатрос&quot; состоит из технологичного впускного коллектора и эффективной выхлопной системы. | Конструкция +100 | Мощность +15%"/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="additional_fuel_tank2_add_damage_guns_diz"
+        value="Система &quot;Сато&quot; - дополнительный бак, включающий в себя сверхнадёжный топливный насос. | Конструкция +125 | Объём топливного бака +75%"/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="firewood_diz"
+        value="Дерево всегда было источником тепла как в качестве топлива, так и в качестве дешёвого строительного материала."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="quest_repair_robot2_diz"
+        value="Подключение дополнительных модулей расширит функциональность Оракула, что бы ни значили эти мудреные слова."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="quest_komp_splav_diz"
+        value="Композит необходим для изготовления устройства, которое позволит мне пересечь Пустыню Смерти."/>
+
+    <string
+        _Action="Add"
+        _SelectorKeys="id"
+        id="additional_durability3_diz"
+        value="Созданные мудрецами из таинственного сверхпрочного сплава, эти броневые листы обеспечат вашему автомобилю повышенное сопротивление всем видам повреждений. | Броня +30%"/>
+
+    <string
+        _Action="Add"
+        _SelectorKeys="id"
+        id="add_stability_and_speed2_diz"
+        value="Система &quot;Sagitta 2.0&quot; -  это усовершенствованная жителями ледяных гор обычная &quot;Sagitta&quot;. Помимо небольшого прироста надёжности трансмиссии, даёт ощутимый прирост в скорости. Отлично подойдёт водителям тяжёлых торговых грузовиков. | Конструкция +150 | Скорость +35%"/>
+
+    <string
+        _Action="Add"
+        _SelectorKeys="id"
+        id="uralCab06_diz"
+        value="Усовершенствованная жителями зимнего региона кабина &quot;Витязь&quot;. Ходят слухи, что механик Святогор начал работу над этим улучшением только потому, что не хотел ездить на Белазе. И мы не можем его за это винить."/>
+
+    <string
+        _Action="Add"
+        _SelectorKeys="id"
+        id="uralCargo06_diz"
+        value="Усовершенствованный жителями зимнего региона кузов &quot;Крейсер&quot;. Ходят слухи, что механик Святогор начал работу над этим улучшением только потому, что не хотел ездить на Белазе. И мы не можем его за это винить."/>
+
+    <string
+        _Action="Add"
+        _SelectorKeys="id"
+        id="quest_magic_thing3_diz"
+        locForm="0"
+        value="Выглядит очень технологично, но я понятия не имею, что это такое. Надеюсь, для Оракула этот предмет будет представлять хоть какую-то ценность."/>
+
+    <string
+        _Action="Add"
+        _SelectorKeys="id"
+        id="quest_magic_thing4_diz"
+        locForm="0"
+        value="Мне уже настолько осточертели поездки по этому заводу, что я просто возьму вот эту непонятную штуковину и скажу Оракулу, что думал, будто этот кусок металла представляет огромную технологическую ценность."/>
+
+    <string
+        _Action="Add"
+        _SelectorKeys="id"
+        id="quest_crimson_medal_diz"
+        locForm="0"
+        value="Эту медаль выдал мне лично Аксель за то, что я привёл Алый Рассвет к победе."/>
+
+    <string
+        _Action="Add"
+        _SelectorKeys="id"
+        id="quest_thief_package_diz"
+        locForm="0"
+        value="Коробки из схрона Сальваторе, до которых бандиты ещё не добрались. Нужно доставить их ему в качестве доказательства, что его схрон теперь свободен."/>
+
+    <string
+        _Action="Add"
+        _SelectorKeys="id"
+        id="quest_babka_package_diz"
+        locForm="0"
+        value="Посылка от Бена, которую он попросил завезти бабе Поле в Локус."/>
+
+    <string
+        _Action="Add"
+        _SelectorKeys="id"
+        id="quest_ananaga_bottle_diz"
+        locForm="0"
+        value="Потрясающая ананага, приготовленная по рецепту Петро, выдержанная по технологии Матвея и &quot;отдохнувшая&quot; на самом высоком склоне Гор Мудрецов. Однозначно лучшая ананага в современном мире."/>
+
+    <string
+        _Action="Add"
+        _SelectorKeys="id"
+        id="quest_chehly_box_diz"
+        locForm="0"
+        value="Ящик с чехлами для радиационной защиты кабины. Необходимо отдать его мастеру в Мидгарде."/>
+
+    <string
+        _Action="Add"
+        _SelectorKeys="id"
+        id="quest_bratislav_component1_diz"
+        locForm="0"
+        value="Первая деталь для таинственного агрегата Братислава, который по его же словам, ему жизненно необходим."/>
+
+    <string
+        _Action="Add"
+        _SelectorKeys="id"
+        id="quest_bratislav_component2_diz"
+        locForm="0"
+        value="Вторая деталь для таинственного агрегата Братислава, который по его же словам, ему жизненно необходим."/>
+
+    <string
+        _Action="Add"
+        _SelectorKeys="id"
+        id="quest_bratislav_component3_diz"
+        locForm="0"
+        value="Третья деталь для таинственного агрегата Братислава, который по его же словам, ему жизненно необходим."/>
+
+    <string
+        _Action="Add"
+        _SelectorKeys="id"
+        id="quest_key_for_submarine1_diz"
+        locForm="0"
+        value="Это хитроумное устройство как-то связано с перемещениями по морю. Неотличимо от оригинала - будто собирал один и тот же человек."/>
+
+    <string
+        _Action="Add"
+        _SelectorKeys="id"
+        id="quest_blokirator_diz"
+        locForm="0"
+        value="Загадочное устройство, которое должно снизить уровень излучения от &quot;Повелителя&quot;."/>
+
+    <string
+        _Action="Add"
+        _SelectorKeys="id"
+        id="quest_druid_package_diz"
+        locForm="0"
+        value="Посылка от Фиония его другу в Игнотте."/>
+
+    <string
+        _Action="Add"
+        _SelectorKeys="id"
+        id="quest_boat_digital_diz"
+        locForm="0"
+        value="Лодочные двигатели, найденные на бронированном складе под Моской. С их помощью жители Лиденклауда смогут переправить одежду и питание на корабль."/>
+
+    <string
+        _Action="Add"
+        _SelectorKeys="id"
+        id="quest_Valeriy_package_diz"
+        locForm="0"
+        value="Свёрток, который дал мне Марко из Локуса. Я должен доставить его Валерию в Яр, а Марко взамен постарается уладить мой конфликт с Бабушкой Полей."/>
+
+    <string
+        _Action="Add"
+        _SelectorKeys="id"
+        id="quest_labelle_scrap_diz"
+        locForm="0"
+        value="Последняя партия металла, добытая шахтёрами Ла Белля."/>
+
+    <string
+        _Action="Add"
+        _SelectorKeys="id"
+        id="quest_key_for_station_diz"
+        locForm="0"
+        value="Ключ, который дал мне Верховный Мудрец из Воложа. С его помощью я смогу открыть секретный тоннель, разблокировать панель управления на станции мудрецов и отправиться к месту проведения последнего испытания."/>
+
+    <string
+        _Action="Add"
+        _SelectorKeys="id"
+        id="quest_lisa_narcotik_diz"
+        locForm="0"
+        value="Лекарства для Лисы, которые, возможно, помогут ей очнуться."/>
+
+    <string
+        _Action="Add"
+        _SelectorKeys="id"
+        id="FarmerDik_P_diz"
+        locForm="0"
+        value="Очень нетактичный фермер из Южного, которого я согласился довести до Заправки."/>
+
+    <string
+        _Action="Add"
+        _SelectorKeys="id"
+        id="ArchProrab_P_diz"
+        locForm="0"
+        value="Начальник группы археологов, проводящей раскопки недалеко от Порто. Его необходимо доставить в убежище моего криминального компаньона по имени Ден."/>
+
+    <string
+        _Action="Add"
+        _SelectorKeys="id"
+        id="OilBandit_P_diz"
+        locForm="0"
+        value="Один из бандитов, захвативших Нефтяную вышку недалеко от Минина, утверждающий, что мэр заказал им это нападение. Нужно доставить его в город и допросить."/>
+
+    <string
+        _Action="Add"
+        _SelectorKeys="id"
+        id="Brigada_P_diz"
+        locForm="0"
+        value="Бригада рабочих, согласившихся работать на Нефтяной вышке Минина."/>
+
+    <string
+        _Action="Add"
+        _SelectorKeys="id"
+        id="Filimon_P_diz"
+        locForm="0"
+        value="Запойный супруг Аллушки из Перчи, которого мне нужно вернуть домой после продолжительного загула."/>
+
+    <string
+        _Action="Add"
+        _SelectorKeys="id"
+        id="ExtLeader_P_diz"
+        locForm="0"
+        value="Лидер Рыбаков Хеля, которого я вырвал из цепких лап Торговцев северного пути. Нужно доставить его на захваченный склад."/>
+
+    <string
+        _Action="Add"
+        _SelectorKeys="id"
+        id="SNGSpy_P_diz"
+        locForm="0"
+        value="Беженец из Аржана, рискнувший пойти против диктатуры Алого Рассвета. Он может предоставить нам ценную информацию, поэтому его необходимо доставить в главный штаб как можно скорее."/>
+
+    <string
+        _Action="Add"
+        _SelectorKeys="id"
+        id="ARGeneral_P_diz"
+        locForm="0"
+        value="Генерал Алого Рассвета, захваченный в плен войсками СНГ. Его срочно нужно доставить в Роторск, чтобы его там допросили."/>
+
+    <string
+        _Action="Add"
+        _SelectorKeys="id"
+        id="Heretik_P_diz"
+        locForm="0"
+        value="Еретик - человек, уже несколько лет ведущий активную борьбу с диктатурой Церкви Света в Аржане. Нужно доставить его к дому его друга."/>
+
+    <string
+        _Action="Add"
+        _SelectorKeys="id"
+        id="Lisa_P_diz"
+        locForm="0"
+        value="Мой главный компаньон в поисках отца. Изначально наши отношения не заладились, но зато сейчас мы не разлей вода."/>
+
+    <string
+        _Action="Add"
+        _SelectorKeys="id"
+        id="Rybak_P_diz"
+        locForm="0"
+        value="Уставший от жизни рыбак из Салиниома, которого нужно подбросить до Ольма."/>
+
+    <string
+        _Action="Add"
+        _SelectorKeys="id"
+        id="Vasily_P_diz"
+        locForm="0"
+        value="Наёмный рабочий из моего родного села."/>
+
+    <string
+        _Action="Add"
+        _SelectorKeys="id"
+        id="StarDod_P_diz"
+        locForm="0"
+        value="Старый археолог, которого я встретил в Минине. Кажется, занимается исследованием архитектуры Старого мира."/>
+
+    <string
+        _Action="Add"
+        _SelectorKeys="id"
+        id="KonniBlade_P_diz"
+        locForm="0"
+        value="Странная семейная пара, которая попросила меня довезти их до деревни, которой нет ни на одной карте."/>
+
+    <string
+        _Action="Add"
+        _SelectorKeys="id"
+        id="Dobroslava_P_diz"
+        locForm="0"
+        value="Дочь Всеволода из Михайловки, которую похитил какой-то странный тип. Необходимо доставить её домой к отцу."/>
+
+    <string
+        _Action="Add"
+        _SelectorKeys="id"
+        id="AivenGo_P_diz"
+        locForm="0"
+        value="Мой родной отец."/>
+
+    <string
+        _Action="Add"
+        _SelectorKeys="id"
+        id="Homer_P_diz"
+        locForm="0"
+        value="Насквозь пропитанный ананагой рыбак из Хеля, который знает много историй разной степени правдивости."/>
+
+    <string
+        _Action="Add"
+        _SelectorKeys="id"
+        id="TuzzEscapist_P_diz"
+        locForm="0"
+        value="Группа беженцев из Туза, которых я спас от отправки на фронт."/>
+
+    <string
+        _Action="Add"
+        _SelectorKeys="id"
+        id="MarezziaEscapist_P_diz"
+        locForm="0"
+        value="Группа оппозиционеров из Марецции, которых я чудом спас от репрессий Алого Рассвета."/>
+</resource>

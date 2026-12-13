@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="windows-1251" standalone="yes" ?>
+
+<resource>
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="fm_history_got"
+        value="Новая запись в дневнике."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="fm_book_got"
+        value="У вас новая книга."/>
+
+    <string
+        _Action="Add"
+        _SelectorKeys="id"
+        id="fm_key_lost"
+        value="Вы не можете воспользоваться этим переходом, так как у вас нет ключа от Морских Врат."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="fm_player_add_thing"
+        value="Вы получили предмет %1p."/>
+
+    <string
+        _Action="Add"
+        _SelectorKeys="id"
+        id="fm_player_rem_thing"
+        value="Вы отдали предмет %1p."/>
+
+    <string
+        _Action="Add"
+        _SelectorKeys="id"
+        id="fm_player_add_poput"
+        value="%1p теперь ваш попутчик."/>
+
+    <string
+        _Action="Add"
+        _SelectorKeys="id"
+        id="fm_player_add_many_poput"
+        value="%1p теперь ваши попутчики."/>
+
+    <string
+        _Action="Add"
+        _SelectorKeys="id"
+        id="fm_player_rem_poput"
+        value="%1p покинул ваш автомобиль."/>
+
+    <string
+        _Action="Add"
+        _SelectorKeys="id"
+        id="fm_player_fem_poput"
+        value="%1p покинула ваш автомобиль."/>
+
+    <string
+        _Action="Add"
+        _SelectorKeys="id"
+        id="fm_player_them_poput"
+        value="%1p покинули ваш автомобиль."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="fm_cheat_is_allowed"
+        value="@FF22FF22При тестировании игры, @FF2222FFиспользование читов может привести к ошибкам!@FFFFFFFF"/>
+
+    <string
+        _Action="Add"
+        _SelectorKeys="id"
+        id="fm_death_count_0"
+        value="До взрыва осталось %1d секунд."/>
+
+    <string
+        _Action="Add"
+        _SelectorKeys="id"
+        id="fm_death"
+        value="...АКТИВАЦИЯ ДЕТОНАТОРА..."/>
+
+    <string
+        _Action="Add"
+        _SelectorKeys="id"
+        id="fm_LaBelleEnemies"
+        value="Новые враги были замечены дальше по дороге."/>
+
+    <string
+        _Action="Add"
+        _SelectorKeys="id"
+        id="fm_LaBelleMoreEnemies1"
+        value="Ещё больше врагов было замечено дальше по дороге."/>
+
+    <string
+        _Action="Add"
+        _SelectorKeys="id"
+        id="fm_LaBelleMoreEnemies2"
+        value="Враги подбираются к деревне! Скорее туда!"/>
+
+    <string
+        _Action="Add"
+        _SelectorKeys="id"
+        id="fm_LaBelleMoreEnemies3"
+        value="Главарь этой банды Отшельников был замечен у самого Ла Белля. Не дай ему уйти!"/>
+
+    <string
+        _Action="Add"
+        _SelectorKeys="id"
+        id="fm_player_use_thing"
+        value="Вы воспользовались предметом %1p."/>
+
+    <string
+        _Action="Add"
+        _SelectorKeys="id"
+        id="fm_wrong_game_version"
+        value="@FFFF0000Вы используете сохранение от устаревшего или некорректного билда: %1p."/>
+
+    <string
+        _Action="Add"
+        _SelectorKeys="id"
+        id="fm_petro_death"
+        value="Петро погиб. Теперь вам не стоит расчитывать на награду."/>
+
+    <string
+        _Action="Add"
+        _SelectorKeys="id"
+        id="fm_mr_shlyapa_on"
+        value="Мистер Шляпа включен."/>
+
+    <string
+        _Action="Add"
+        _SelectorKeys="id"
+        id="fm_mr_shlyapa_off"
+        value="Мистер Шляпа отключен."/>
+
+    <string
+        _Action="Add"
+        _SelectorKeys="id"
+        id="fm_easy_mode_on"
+        value="Лёгкий режим активирован."/>
+
+    <string
+        _Action="Add"
+        _SelectorKeys="id"
+        id="fm_tolerance_bug"
+        value="@FFFF0000Ошибка обработки отношений с группировками.|Пожалуйста, сообщите разработчику об этом баге."/>
+</resource>

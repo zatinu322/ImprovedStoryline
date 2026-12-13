@@ -1,0 +1,732 @@
+<?xml version="1.0" encoding="windows-1251" standalone="yes" ?>
+
+<Weather>
+    <!-- Disable waves to prevent water reflection bug -->
+    <WeatherItem
+        _Action="Modify"
+        _SelectorKeys="name"
+        name="r3m2"
+        waterSpeed="0.000"
+        waterWaveHBig="0.000"
+        waterWaveSizeBig="0.000"/>
+
+    <WeatherItem
+        _Action="Modify"
+        _SelectorKeys="name"
+        name="r3m2_rain"
+        waterWaveHBig="0.000"
+        soundName="ET_S_RAIN"/>
+
+    <!-- New weather -->
+    <WeatherItem
+        _Action="Add"
+        _SelectorKeys="name"
+        name="r1m6_clear01"
+        class="WeatherFoggy"
+        skyDomeFactor="3.000"
+        waterSpeed="0.130"
+        waterWaveHBig="0.970"
+        waterWaveHSmall="1.260"
+        waterWaveSizeBig="0.390"
+        waterWaveSizeSmall="1.400"
+        waterCourseAngle="1.400"
+        waterSpecularM="12.000"
+        waterSpecularS="0.001"
+        reduceDistFactor="0.506">
+        <Sky
+            sunriseColor="128.000 128.000 134.000"
+            dayColor="178.500 181.050 178.500"
+            sunsetColor="170.850 170.850 170.850"
+            nightColor="204.000 204.000 201.450"/>
+
+        <Fog
+            sunriseColor="160.000 160.000 165.000"
+            dayColor="220.050 220.500 229.100"
+            sunsetColor="188.700 190.500 188.700"
+            nightColor="38.250 38.250 38.250"/>
+
+        <Ambient
+            sunriseColor="140.250 150.450 155.550"
+            dayColor="158.100 153.000 142.800"
+            sunsetColor="155.550 173.400 183.600"
+            nightColor="169.000 157.000 170.000"/>
+
+        <Diffuse
+            sunriseColor="221.850 181.050 114.750"
+            dayColor="173.400 175.950 178.500"
+            sunsetColor="234.600 124.950 12.750"
+            nightColor="42.500 43.100 41.800"/>
+
+        <Sun
+            sunriseColor="201.450 175.950 128.000"
+            dayColor="255.000 201.450 140.250"
+            sunsetColor="128.000 128.000 128.000"
+            nightColor="64.000 64.000 64.000"/>
+
+        <Plant
+            sunriseColor="186.950 192.650 191.250"
+            dayColor="219.300 219.300 219.300"
+            sunsetColor="196.350 196.350 196.350"
+            nightColor="140.250 137.700 137.700"/>
+
+        <Specular
+            sunriseColor="204.000 232.050 255.000"
+            dayColor="211.650 209.100 214.200"
+            sunsetColor="128.000 128.000 128.000"
+            nightColor="32.000 32.000 32.000"/>
+
+        <PostEffect
+            sunrise="wDay_r1m6"
+            day="wDay_r1m6"
+            sunset="wDay_r1m6"
+            night="wDay_r1m6"/>
+
+        <ShadowVisibility
+            sunrise="1"
+            day="1"
+            sunset="1"
+            night="0"/>
+
+        <ShadowTransparency
+            sunrise="42.000"
+            day="52.000"
+            sunset="40.000"
+            night="0.800"/>
+
+        <cloudsSpeed
+            sunrise="0.010"
+            day="0.013"
+            sunset="0.011"
+            night="0.008"/>
+
+        <WindInfo
+            windMaxVel="0.000"
+            windMinVel="0.000"
+            windChangeVelTime="100000.000"
+            windChangeDirTime="100000.000"/>
+    </WeatherItem>
+
+    <WeatherItem
+        _Action="Add"
+        _SelectorKeys="name"
+        name="r1m6_snowy"
+        class="WeatherInclement"
+        skyDomeFactor="1.000"
+        waterSpeed="0.520"
+        waterWaveHBig="1.160"
+        waterWaveHSmall="1.250"
+        waterWaveSizeBig="0.410"
+        waterWaveSizeSmall="1.920"
+        waterCourseAngle="2.270"
+        waterSpecularM="200.000"
+        waterSpecularS="0.001"
+        reduceDistFactor="0.086"
+        inclementWeatherPS="ET_PS_SNOW_WEATHER"
+        soundName="ET_S_SNOW"
+        density="10"
+        distance="0.100">
+        <Sky
+            sunriseColor="128.000 128.000 128.000"
+            dayColor="160.650 160.650 160.650"
+            sunsetColor="128.000 128.000 128.000"
+            nightColor="64.000 64.000 64.000"/>
+
+        <Fog
+            sunriseColor="128.000 128.000 128.000"
+            dayColor="193.800 193.800 191.250"
+            sunsetColor="128.000 128.000 128.000"
+            nightColor="64.000 64.000 64.000"/>
+
+        <Ambient
+            sunriseColor="128.000 128.000 128.000"
+            dayColor="191.250 188.700 188.700"
+            sunsetColor="128.000 128.000 128.000"
+            nightColor="169.000 157.000 170.000"/>
+
+        <Diffuse
+            sunriseColor="128.000 128.000 128.000"
+            dayColor="102.000 102.000 112.200"
+            sunsetColor="128.000 128.000 128.000"
+            nightColor="64.000 64.000 64.000"/>
+
+        <Sun
+            sunriseColor="128.000 128.000 128.000"
+            dayColor="255.000 255.000 255.000"
+            sunsetColor="128.000 128.000 128.000"
+            nightColor="64.000 64.000 64.000"/>
+
+        <Plant
+            sunriseColor="158.100 155.550 155.550"
+            dayColor="255.000 255.000 255.000"
+            sunsetColor="173.400 175.950 178.500"
+            nightColor="153.000 155.550 155.550"/>
+
+        <Specular
+            sunriseColor="128.000 128.000 128.000"
+            dayColor="84.150 84.150 76.500"
+            sunsetColor="128.000 128.000 128.000"
+            nightColor="64.000 64.000 64.000"/>
+
+        <PostEffect
+            sunrise="wDay_r1m6"
+            day="wDay_r1m6"
+            sunset="wDay_r1m6"
+            night="wDay_r1m6"/>
+
+        <ShadowVisibility
+            sunrise="1"
+            day="1"
+            sunset="1"
+            night="1"/>
+
+        <ShadowTransparency
+            sunrise="0.500"
+            day="0.000"
+            sunset="0.500"
+            night="0.500"/>
+
+        <cloudsSpeed
+            sunrise="0.100"
+            day="0.100"
+            sunset="0.100"
+            night="0.100"/>
+
+        <WindInfo
+            windMaxVel="0.000"
+            windMinVel="0.000"
+            windChangeVelTime="100000.000"
+            windChangeDirTime="100000.000"/>
+    </WeatherItem>
+
+    <WeatherItem
+        _Action="Add"
+        _SelectorKeys="name"
+        name="r1m7_snowy"
+        class="WeatherInclement"
+        skyDomeFactor="1.000"
+        waterSpeed="0.520"
+        waterWaveHBig="0.000"
+        waterWaveHSmall="0.000"
+        waterWaveSizeBig="1.000"
+        waterWaveSizeSmall="1.000"
+        waterCourseAngle="0.000"
+        waterSpecularM="200.000"
+        waterSpecularS="0.005"
+        reduceDistFactor="0.519"
+        inclementWeatherPS="ET_PS_SNOW_WEATHER"
+        soundName="ET_S_SNOW"
+        density="10"
+        distance="0.100">
+        <Sky
+            sunriseColor="128.000 128.000 128.000"
+            dayColor="160.650 160.650 160.650"
+            sunsetColor="128.000 128.000 128.000"
+            nightColor="64.000 64.000 64.000"/>
+
+        <Fog
+            sunriseColor="128.000 128.000 128.000"
+            dayColor="193.800 193.800 191.250"
+            sunsetColor="128.000 128.000 128.000"
+            nightColor="64.000 64.000 64.000"/>
+
+        <Ambient
+            sunriseColor="128.000 128.000 128.000"
+            dayColor="175.950 198.900 204.000"
+            sunsetColor="128.000 128.000 128.000"
+            nightColor="169.000 157.000 170.000"/>
+
+        <Diffuse
+            sunriseColor="128.000 128.000 128.000"
+            dayColor="142.800 150.450 153.000"
+            sunsetColor="128.000 128.000 128.000"
+            nightColor="64.000 64.000 64.000"/>
+
+        <Sun
+            sunriseColor="128.000 128.000 128.000"
+            dayColor="255.000 255.000 255.000"
+            sunsetColor="128.000 128.000 128.000"
+            nightColor="64.000 64.000 64.000"/>
+
+        <Plant
+            sunriseColor="170.850 173.400 173.400"
+            dayColor="211.650 209.100 209.100"
+            sunsetColor="175.950 178.500 181.050"
+            nightColor="155.550 153.000 153.000"/>
+
+        <Specular
+            sunriseColor="128.000 128.000 128.000"
+            dayColor="0.000 0.000 0.000"
+            sunsetColor="128.000 128.000 128.000"
+            nightColor="64.000 64.000 64.000"/>
+
+        <PostEffect
+            sunrise="w_Snowy_r1m7"
+            day="w_Snowy_r1m7"
+            sunset="w_Snowy_r1m7"
+            night="w_Snowy_r1m7"/>
+
+        <ShadowVisibility
+            sunrise="1"
+            day="1"
+            sunset="1"
+            night="1"/>
+
+        <ShadowTransparency
+            sunrise="0.500"
+            day="61.000"
+            sunset="0.500"
+            night="0.500"/>
+
+        <cloudsSpeed
+            sunrise="0.100"
+            day="0.100"
+            sunset="0.100"
+            night="0.100"/>
+
+        <WindInfo
+            windMaxVel="0.000"
+            windMinVel="0.000"
+            windChangeVelTime="100000.000"
+            windChangeDirTime="100000.000"/>
+    </WeatherItem>
+
+    <WeatherItem
+        _Action="Add"
+        _SelectorKeys="name"
+        name="r1m5_clear02"
+        class="WeatherClear"
+        skyDomeFactor="2.000"
+        waterSpeed="0.170"
+        waterWaveHBig="0.000"
+        waterWaveHSmall="1.000"
+        waterWaveSizeBig="0.000"
+        waterWaveSizeSmall="3.000"
+        waterCourseAngle="3.140"
+        waterSpecularM="200.000"
+        waterSpecularS="0.000">
+        <Sky
+            sunriseColor="33.150 114.750 204.000"
+            dayColor="15.300 119.850 175.950"
+            sunsetColor="0.000 122.400 175.950"
+            nightColor="64.000 64.000 64.000"/>
+
+        <Fog
+            sunriseColor="188.700 188.700 191.250"
+            dayColor="204.000 209.100 211.650"
+            sunsetColor="201.450 201.450 201.450"
+            nightColor="64.000 64.000 64.000"/>
+
+        <Ambient
+            sunriseColor="128.000 128.000 128.000"
+            dayColor="181.050 181.050 183.600"
+            sunsetColor="128.000 128.000 128.000"
+            nightColor="169.000 157.000 170.000"/>
+
+        <Diffuse
+            sunriseColor="128.000 128.000 128.000"
+            dayColor="40.800 43.350 40.800"
+            sunsetColor="128.000 128.000 128.000"
+            nightColor="64.000 64.000 64.000"/>
+
+        <Sun
+            sunriseColor="128.000 128.000 128.000"
+            dayColor="255.000 255.000 255.000"
+            sunsetColor="128.000 128.000 128.000"
+            nightColor="64.000 64.000 64.000"/>
+
+        <Plant
+            sunriseColor="255.000 255.000 255.000"
+            dayColor="255.000 255.000 255.000"
+            sunsetColor="255.000 255.000 255.000"
+            nightColor="145.350 145.350 153.000"/>
+
+        <Specular
+            sunriseColor="128.000 128.000 128.000"
+            dayColor="128.000 128.000 128.000"
+            sunsetColor="128.000 128.000 128.000"
+            nightColor="64.000 64.000 64.000"/>
+
+        <PostEffect
+            sunrise="wRiseClear_r1m5"
+            day="wRiseClear_r1m5"
+            sunset="wDay_r1m1"
+            night="wDay_r1m1"/>
+
+        <ShadowVisibility
+            sunrise="1"
+            day="1"
+            sunset="1"
+            night="1"/>
+
+        <ShadowTransparency
+            sunrise="56.000"
+            day="61.000"
+            sunset="51.000"
+            night="0.500"/>
+
+        <cloudsSpeed
+            sunrise="0.039"
+            day="0.100"
+            sunset="0.100"
+            night="0.013"/>
+
+        <WindInfo
+            windMaxVel="0.000"
+            windMinVel="0.000"
+            windChangeVelTime="100000.000"
+            windChangeDirTime="100000.000"/>
+    </WeatherItem>
+
+    <WeatherItem
+        _Action="Add"
+        _SelectorKeys="name"
+        name="r1m5_snowy"
+        class="WeatherInclement"
+        skyDomeFactor="1.340"
+        waterSpeed="0.250"
+        waterWaveHBig="0.000"
+        waterWaveHSmall="0.890"
+        waterWaveSizeBig="0.010"
+        waterWaveSizeSmall="3.000"
+        waterCourseAngle="0.000"
+        waterSpecularM="200.000"
+        waterSpecularS="0.000"
+        reduceDistFactor="0.679"
+        inclementWeatherPS="ET_PS_SNOW_WEATHER_R1M5"
+        soundName="ET_S_SNOW"
+        density="5"
+        distance="0.100">
+        <Sky
+            sunriseColor="140.250 140.250 140.250"
+            dayColor="160.650 160.650 160.650"
+            sunsetColor="128.000 128.000 128.000"
+            nightColor="64.000 64.000 64.000"/>
+
+        <Fog
+            sunriseColor="128.000 128.000 128.000"
+            dayColor="153.000 153.000 160.650"
+            sunsetColor="128.000 128.000 128.000"
+            nightColor="64.000 64.000 64.000"/>
+
+        <Ambient
+            sunriseColor="128.000 128.000 128.000"
+            dayColor="183.600 183.600 181.050"
+            sunsetColor="128.000 128.000 128.000"
+            nightColor="169.000 157.000 170.000"/>
+
+        <Diffuse
+            sunriseColor="128.000 128.000 128.000"
+            dayColor="35.700 33.150 33.150"
+            sunsetColor="128.000 128.000 128.000"
+            nightColor="64.000 64.000 64.000"/>
+
+        <Sun
+            sunriseColor="128.000 128.000 128.000"
+            dayColor="255.000 255.000 255.000"
+            sunsetColor="128.000 128.000 128.000"
+            nightColor="64.000 64.000 64.000"/>
+
+        <Plant
+            sunriseColor="255.000 255.000 255.000"
+            dayColor="255.000 255.000 255.000"
+            sunsetColor="255.000 255.000 255.000"
+            nightColor="142.800 140.250 142.800"/>
+
+        <Specular
+            sunriseColor="128.000 128.000 128.000"
+            dayColor="140.250 140.250 137.700"
+            sunsetColor="128.000 128.000 128.000"
+            nightColor="64.000 64.000 64.000"/>
+
+        <PostEffect
+            sunrise="wRise_r1m5"
+            day="wRise_r1m5"
+            sunset="wRise_r1m5"
+            night="wRise_r1m5"/>
+
+        <ShadowVisibility
+            sunrise="0"
+            day="0"
+            sunset="0"
+            night="0"/>
+
+        <ShadowTransparency
+            sunrise="52.000"
+            day="62.000"
+            sunset="50.000"
+            night="0.000"/>
+
+        <cloudsSpeed
+            sunrise="0.025"
+            day="0.100"
+            sunset="0.100"
+            night="-0.025"/>
+
+        <WindInfo
+            windMaxVel="0.000"
+            windMinVel="0.000"
+            windChangeVelTime="100000.000"
+            windChangeDirTime="100000.000"/>
+    </WeatherItem>
+
+    <WeatherItem
+        _Action="Add"
+        _SelectorKeys="name"
+        name="r1m8_clear01"
+        class="WeatherClear"
+        skyDomeFactor="2.000"
+        waterSpeed="0.520"
+        waterWaveHBig="0.000"
+        waterWaveHSmall="0.000"
+        waterWaveSizeBig="1.000"
+        waterWaveSizeSmall="1.000"
+        waterCourseAngle="0.000"
+        waterSpecularM="200.000"
+        waterSpecularS="0.005">
+        <Sky
+            sunriseColor="255.000 128.000 40.800"
+            dayColor="255.000 130.050 40.800"
+            sunsetColor="255.000 128.000 25.500"
+            nightColor="0.000 0.000 0.000"/>
+
+        <Fog
+            sunriseColor="255.000 128.000 51.000"
+            dayColor="255.000 173.400 114.750"
+            sunsetColor="255.000 128.000 43.350"
+            nightColor="0.000 0.000 0.000"/>
+
+        <Ambient
+            sunriseColor="128.000 128.000 128.000"
+            dayColor="255.000 255.000 255.000"
+            sunsetColor="128.000 128.000 128.000"
+            nightColor="64.000 64.000 64.000"/>
+
+        <Diffuse
+            sunriseColor="128.000 128.000 128.000"
+            dayColor="255.000 255.000 255.000"
+            sunsetColor="128.000 128.000 128.000"
+            nightColor="64.000 64.000 64.000"/>
+
+        <Sun
+            sunriseColor="128.000 128.000 128.000"
+            dayColor="255.000 255.000 255.000"
+            sunsetColor="128.000 128.000 128.000"
+            nightColor="64.000 64.000 64.000"/>
+
+        <Plant
+            sunriseColor="128.000 128.000 128.000"
+            dayColor="255.000 255.000 255.000"
+            sunsetColor="128.000 128.000 128.000"
+            nightColor="64.000 64.000 64.000"/>
+
+        <Specular
+            sunriseColor="128.000 128.000 128.000"
+            dayColor="255.000 255.000 255.000"
+            sunsetColor="128.000 128.000 128.000"
+            nightColor="64.000 64.000 64.000"/>
+
+        <PostEffect
+            sunrise="wDay_r1m1"
+            day="wDay_r1m1"
+            sunset="wDay_r1m1"
+            night="wDay_r1m1"/>
+
+        <ShadowVisibility
+            sunrise="1"
+            day="1"
+            sunset="1"
+            night="1"/>
+
+        <ShadowTransparency
+            sunrise="0.500"
+            day="0.500"
+            sunset="0.500"
+            night="0.500"/>
+
+        <cloudsSpeed
+            sunrise="0.013"
+            day="0.025"
+            sunset="0.013"
+            night="0.063"/>
+
+        <WindInfo
+            windMaxVel="0.000"
+            windMinVel="0.000"
+            windChangeVelTime="100000.000"
+            windChangeDirTime="100000.000"/>
+    </WeatherItem>
+
+    <WeatherItem
+        _Action="Add"
+        _SelectorKeys="name"
+        name="r1m8_clear02"
+        class="WeatherClear"
+        skyDomeFactor="2.000"
+        waterSpeed="0.520"
+        waterWaveHBig="0.000"
+        waterWaveHSmall="0.000"
+        waterWaveSizeBig="1.000"
+        waterWaveSizeSmall="1.000"
+        waterCourseAngle="0.000"
+        waterSpecularM="200.000"
+        waterSpecularS="0.005">
+        <Sky
+            sunriseColor="145.350 0.000 0.000"
+            dayColor="160.650 0.000 0.000"
+            sunsetColor="128.000 128.000 128.000"
+            nightColor="64.000 64.000 64.000"/>
+
+        <Fog
+            sunriseColor="255.000 0.000 0.000"
+            dayColor="255.000 0.000 0.000"
+            sunsetColor="128.000 128.000 128.000"
+            nightColor="64.000 64.000 64.000"/>
+
+        <Ambient
+            sunriseColor="128.000 128.000 128.000"
+            dayColor="255.000 255.000 255.000"
+            sunsetColor="128.000 128.000 128.000"
+            nightColor="64.000 64.000 64.000"/>
+
+        <Diffuse
+            sunriseColor="128.000 128.000 128.000"
+            dayColor="255.000 255.000 255.000"
+            sunsetColor="128.000 128.000 128.000"
+            nightColor="64.000 64.000 64.000"/>
+
+        <Sun
+            sunriseColor="128.000 128.000 128.000"
+            dayColor="255.000 255.000 255.000"
+            sunsetColor="128.000 128.000 128.000"
+            nightColor="64.000 64.000 64.000"/>
+
+        <Plant
+            sunriseColor="128.000 128.000 128.000"
+            dayColor="255.000 255.000 255.000"
+            sunsetColor="128.000 128.000 128.000"
+            nightColor="64.000 64.000 64.000"/>
+
+        <Specular
+            sunriseColor="128.000 128.000 128.000"
+            dayColor="255.000 255.000 255.000"
+            sunsetColor="128.000 128.000 128.000"
+            nightColor="64.000 64.000 64.000"/>
+
+        <PostEffect
+            sunrise="wDay_r1m1"
+            day="wDay_r1m1"
+            sunset="NoEffect"
+            night="NoEffect"/>
+
+        <ShadowVisibility
+            sunrise="1"
+            day="1"
+            sunset="1"
+            night="1"/>
+
+        <ShadowTransparency
+            sunrise="0.500"
+            day="0.500"
+            sunset="0.500"
+            night="0.500"/>
+
+        <cloudsSpeed
+            sunrise="0.800"
+            day="0.800"
+            sunset="0.100"
+            night="0.100"/>
+
+        <WindInfo
+            windMaxVel="0.000"
+            windMinVel="0.000"
+            windChangeVelTime="100000.000"
+            windChangeDirTime="100000.000"/>
+    </WeatherItem>
+
+    <WeatherItem
+        _Action="Add"
+        _SelectorKeys="name"
+        name="r1m8_clear03"
+        class="WeatherClear"
+        skyDomeFactor="2.000"
+        waterSpeed="0.520"
+        waterWaveHBig="0.000"
+        waterWaveHSmall="0.000"
+        waterWaveSizeBig="0.500"
+        waterWaveSizeSmall="1.000"
+        waterCourseAngle="0.000"
+        waterSpecularM="200.000"
+        waterSpecularS="0.005">
+        <Sky
+            sunriseColor="0.000 119.850 0.000"
+            dayColor="0.000 117.300 0.000"
+            sunsetColor="128.000 128.000 128.000"
+            nightColor="64.000 64.000 64.000"/>
+
+        <Fog
+            sunriseColor="0.000 122.400 0.000"
+            dayColor="0.000 255.000 0.000"
+            sunsetColor="128.000 128.000 128.000"
+            nightColor="64.000 64.000 64.000"/>
+
+        <Ambient
+            sunriseColor="128.000 128.000 128.000"
+            dayColor="255.000 255.000 255.000"
+            sunsetColor="128.000 128.000 128.000"
+            nightColor="64.000 64.000 64.000"/>
+
+        <Diffuse
+            sunriseColor="128.000 128.000 128.000"
+            dayColor="255.000 255.000 255.000"
+            sunsetColor="128.000 128.000 128.000"
+            nightColor="64.000 64.000 64.000"/>
+
+        <Sun
+            sunriseColor="128.000 128.000 128.000"
+            dayColor="255.000 255.000 255.000"
+            sunsetColor="128.000 128.000 128.000"
+            nightColor="64.000 64.000 64.000"/>
+
+        <Plant
+            sunriseColor="128.000 128.000 128.000"
+            dayColor="255.000 255.000 255.000"
+            sunsetColor="128.000 128.000 128.000"
+            nightColor="64.000 64.000 64.000"/>
+
+        <Specular
+            sunriseColor="128.000 128.000 128.000"
+            dayColor="255.000 255.000 255.000"
+            sunsetColor="128.000 128.000 128.000"
+            nightColor="64.000 64.000 64.000"/>
+
+        <PostEffect
+            sunrise="wDay_r1m1"
+            day="wDay_r1m1"
+            sunset="NoEffect"
+            night="wDay_r1m1"/>
+
+        <ShadowVisibility
+            sunrise="1"
+            day="1"
+            sunset="1"
+            night="1"/>
+
+        <ShadowTransparency
+            sunrise="0.500"
+            day="0.500"
+            sunset="0.500"
+            night="0.500"/>
+
+        <cloudsSpeed
+            sunrise="-0.800"
+            day="-0.800"
+            sunset="0.100"
+            night="0.100"/>
+
+        <WindInfo
+            windMaxVel="0.000"
+            windMinVel="0.000"
+            windChangeVelTime="100000.000"
+            windChangeDirTime="100000.000"/>
+    </WeatherItem>
+</Weather>

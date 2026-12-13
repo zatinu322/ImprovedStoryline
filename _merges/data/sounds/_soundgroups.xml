@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="windows-1251" standalone="yes" ?>
+
+<SoundGroups>
+    <group
+        _Action="Add"
+        _ParentXPath="group[@id='SOUND3D']"
+        _SelectorKeys="id"
+        id="LOCOMOTIVE"
+        volume="350"
+        minDist="80"/>
+</SoundGroups>

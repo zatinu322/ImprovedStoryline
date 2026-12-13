@@ -1,0 +1,300 @@
+<?xml version="1.0" encoding="windows-1251" standalone="yes" ?>
+
+<Prototypes>
+    <Prototype
+        _Action="Modify"
+        _ParentXPath="Folder[@Name='StaticAutoGuns']"
+        _SelectorKeys="Name"
+        Name="staticAutoGun01"
+        MaxHealth="9000"/>
+
+    <Prototype
+        _Action="Modify"
+        _ParentXPath="Folder[@Name='StaticAutoGuns']"
+        _SelectorKeys="Name"
+        Name="staticAutoGun02"
+        MaxHealth="9000"/>
+
+    <Prototype
+        _Action="Add"
+        _ParentXPath="Folder[@Name='StaticAutoGuns']"
+        _SelectorKeys="Name"
+        Name="staticAutoGun02_spec"
+        Class="StaticAutoGun"
+        LookRadius="180"
+        MaxHealth="3500"
+        DestroyedModel="brick_dots_brocken1"
+        IntersectionRadius="4">
+        <MainPartDescription
+            id="DOT"
+            partResourceType="STATIC_AUTO_GUN_DOT">
+            <PartDescription
+                id="CANNON"
+                partResourceType="SMALL_GUN"
+                lpName="LP_CANNON01"/>
+        </MainPartDescription>
+
+        <Parts>
+            <Part
+                id="DOT"
+                Prototype="brick_dot1"/>
+
+            <Part
+                id="CANNON"
+                Prototype="rainmetal01"/>
+        </Parts>
+    </Prototype>
+
+    <Prototype
+        _Action="Modify"
+        _ParentXPath="Folder[@Name='StaticAutoGuns']"
+        _SelectorKeys="Name"
+        Name="staticAutoGun03"
+        MaxHealth="9000"/>
+
+    <Prototype
+        _Action="Add"
+        _ParentXPath="Folder[@Name='StaticAutoGuns']"
+        _SelectorKeys="Name"
+        Name="staticAutoGun03_spec"
+        Class="StaticAutoGun"
+        LookRadius="180"
+        MaxHealth="3000"
+        DestroyedModel="heavy_dot_brocken1"
+        IntersectionRadius="4">
+        <MainPartDescription
+            id="DOT"
+            partResourceType="STATIC_AUTO_GUN_DOT">
+            <PartDescription
+                id="CANNON"
+                partResourceType="SMALL_GUN"
+                lpName="LP_CANNON01"/>
+        </MainPartDescription>
+
+        <Parts>
+            <Part
+                id="DOT"
+                Prototype="heavy_dot1"/>
+
+            <Part
+                id="CANNON"
+                Prototype="vulcan01"/>
+        </Parts>
+    </Prototype>
+
+    <Prototype
+        _Action="Modify"
+        _ParentXPath="Folder[@Name='StaticAutoGuns']"
+        _SelectorKeys="Name"
+        Name="staticAutoGun04"
+        MaxHealth="9000"/>
+
+    <Prototype
+        _Action="Add"
+        _ParentXPath="Folder[@Name='StaticAutoGuns']"
+        _SelectorKeys="Name"
+        Name="staticAutoGun04_spec"
+        Class="StaticAutoGun"
+        LookRadius="180"
+        MaxHealth="3000"
+        DestroyedModel="heavy_dot_brocken4"
+        IntersectionRadius="3.5">
+        <MainPartDescription
+            id="DOT"
+            partResourceType="STATIC_AUTO_GUN_DOT">
+            <PartDescription
+                id="CANNON"
+                partResourceType="SMALL_GUN"
+                lpName="LP_CANNON01"/>
+        </MainPartDescription>
+
+        <Parts>
+            <Part
+                id="DOT"
+                Prototype="heavy_dot4"/>
+
+            <Part
+                id="CANNON"
+                Prototype="vulcan01"/>
+        </Parts>
+    </Prototype>
+
+    <Prototype
+        _Action="Modify"
+        _ParentXPath="Folder[@Name='StaticAutoGuns']"
+        _SelectorKeys="Name"
+        Name="staticAutoGun06"
+        MaxHealth="9000"/>
+
+    <Prototype
+        _Action="Modify"
+        _ParentXPath="Folder[@Name='StaticAutoGuns']"
+        _SelectorKeys="Name"
+        Name="staticAutoGun07"
+        MaxHealth="300"/>
+
+    <Prototype
+        _Action="Modify"
+        _ParentXPath="Folder[@Name='StaticAutoGuns']"
+        _SelectorKeys="Name"
+        Name="staticAutoGun08"
+        MaxHealth="225"/>
+
+    <Prototype
+        _Action="Modify"
+        _ParentXPath="Folder[@Name='StaticAutoGuns']"
+        _SelectorKeys="Name"
+        Name="heavy_dot1_vulcan"
+        MaxHealth="9000"/>
+
+    <Prototype
+        _Action="Modify"
+        _ParentXPath="Folder[@Name='StaticAutoGuns']"
+        _SelectorKeys="Name"
+        Name="heavy_dot2_vulcan"
+        MaxHealth="9000"/>
+
+    <Prototype
+        _Action="Modify"
+        _ParentXPath="Folder[@Name='StaticAutoGuns']"
+        _SelectorKeys="Name"
+        Name="heavy_dot2_vector"
+        MaxHealth="9000"/>
+
+    <Prototype
+        _Action="Modify"
+        _ParentXPath="Folder[@Name='StaticAutoGuns']"
+        _SelectorKeys="Name"
+        Name="heavy_dot3_vulcan"
+        MaxHealth="9000"/>
+
+    <Prototype
+        _Action="Modify"
+        _ParentXPath="Folder[@Name='StaticAutoGuns']"
+        _SelectorKeys="Name"
+        Name="heavy_dot3_rainmetal"
+        MaxHealth="9000"/>
+
+    <Prototype
+        _Action="Modify"
+        _ParentXPath="Folder[@Name='StaticAutoGuns']"
+        _SelectorKeys="Name"
+        Name="heavy_dot4_vulcan"
+        MaxHealth="9000"/>
+
+    <Prototype
+        _Action="Modify"
+        _ParentXPath="Folder[@Name='StaticAutoGuns']"
+        _SelectorKeys="Name"
+        Name="heavy_dot4_octopus"
+        MaxHealth="9000"/>
+
+    <Prototype
+        _Action="Add"
+        _ParentXPath="Folder[@Name='StaticAutoGuns']"
+        _SelectorKeys="Name"
+        Name="heavy_dot4_octopus_spec"
+        Class="StaticAutoGun"
+        LookRadius="180"
+        MaxHealth="3500"
+        DestroyedModel="heavy_dot_brocken4"
+        IntersectionRadius="3.5">
+        <MainPartDescription
+            id="DOT"
+            partResourceType="STATIC_AUTO_GUN_DOT">
+            <PartDescription
+                id="CANNON"
+                partResourceType="SMALL_GUN"
+                lpName="LP_CANNON01"/>
+        </MainPartDescription>
+
+        <Parts>
+            <Part
+                id="DOT"
+                Prototype="heavy_dot4"/>
+
+            <Part
+                id="CANNON"
+                Prototype="octopus01"/>
+        </Parts>
+    </Prototype>
+
+    <Prototype
+        _Action="Modify"
+        _ParentXPath="Folder[@Name='StaticAutoGuns']"
+        _SelectorKeys="Name"
+        Name="heavy_dot4_rapier"
+        MaxHealth="9000"/>
+
+    <Prototype
+        _Action="Modify"
+        _ParentXPath="Folder[@Name='StaticAutoGuns']"
+        _SelectorKeys="Name"
+        Name="heavy_dot4_big_hunterLauncher"
+        MaxHealth="9000"/>
+
+    <Prototype
+        _Action="Modify"
+        _ParentXPath="Folder[@Name='StaticAutoGuns']"
+        _SelectorKeys="Name"
+        Name="heavy_dot4_big_hurricane"
+        MaxHealth="9000"/>
+
+    <Prototype
+        _Action="Modify"
+        _ParentXPath="Folder[@Name='StaticAutoGuns']"
+        _SelectorKeys="Name"
+        Name="heavy_dot4_big_rainmetal"
+        MaxHealth="9000"/>
+
+    <Prototype
+        _Action="Add"
+        _ParentXPath="Folder[@Name='StaticAutoGuns']"
+        _SelectorKeys="Name"
+        Name="bandit_base_defense_2"
+        Class="StaticAutoGun"
+        LookRadius="240"
+        MaxHealth="1500"
+        DestroyedModel="brick_dots_brocken1"
+        IntersectionRadius="4">
+        <MainPartDescription
+            id="DOT"
+            partResourceType="STATIC_AUTO_GUN_DOT">
+            <PartDescription
+                id="CANNON"
+                partResourceType="SMALL_GUN"
+                lpName="LP_CANNON01"/>
+        </MainPartDescription>
+
+        <Parts>
+            <Part
+                id="DOT"
+                Prototype="brick_dot1"/>
+
+            <Part
+                id="CANNON"
+                Prototype="rainmetal01"/>
+        </Parts>
+    </Prototype>
+
+    <Prototype
+        _Action="Modify"
+        _ParentXPath="Folder[@Name='StaticAutoGuns']"
+        _SelectorKeys="Name"
+        Name="sack_dot1_vulcan"
+        MaxHealth="4000"/>
+
+    <Prototype
+        _Action="Modify"
+        _ParentXPath="Folder[@Name='StaticAutoGuns']"
+        _SelectorKeys="Name"
+        Name="sack_dot2_vulcan"
+        MaxHealth="4000"/>
+
+    <Prototype
+        _Action="Modify"
+        _ParentXPath="Folder[@Name='StaticAutoGuns']"
+        _SelectorKeys="Name"
+        Name="sack_dot2_kord"
+        MaxHealth="650"/>
+</Prototypes>

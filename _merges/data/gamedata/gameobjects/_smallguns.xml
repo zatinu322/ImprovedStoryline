@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="windows-1251" standalone="yes" ?>
+
+<Prototypes>
+    <!-- Community Remaster balance changes -->
+    <Prototype
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="maxim01"
+        Price="26600"/>
+
+    <Prototype
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="fagot01"
+        Price="25500"/>
+
+    <!-- Improved Storyline -->
+    <Prototype
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="someTurboAccelerationPusher"
+        ShellsPoolSize="51"/>
+
+    <Prototype
+        _Action="Add"
+        _SelectorKeys="Name"
+        Name="flagshtock01"
+        Class="TurboAccelerationPusher"
+        ModelFile="flagshtock_small"
+        ResourceType="TANK_GUN"
+        NodeScale="1 1 1"
+        Mass="1.0"
+        ApplyAffixes="false"
+        BulletPrototype="turbo"
+        ExplosionType="MACHINEGUN"
+        FiringEffect="none"
+        Damage="0"
+        FiringRate="10"
+        GroupingAngle="1.0"
+        FiringRange="0"
+        RecoilForce="2"
+        CanBeUsedInAutogenerating="0"
+        VisibleInEncyclopedia="false"
+        Price="1"
+        ChargeSize="1"
+        RechargingTime="10"
+        Durability="20"
+        ShellsPoolSize="1"
+        WithShellsPoolLimit="true"
+        AccelerationValue="1"
+        AccelerationTime="0.1"
+        FiringType="Turbo"/>
+</Prototypes>

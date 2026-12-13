@@ -1,0 +1,228 @@
+<?xml version="1.0" encoding="windows-1251" standalone="yes" ?>
+
+<Prefabs>
+    <Node
+        _Action="Add"
+        _SelectorKeys="name"
+        name="ET_PS_S_LOCOMOTIVE01"
+        class="SgNode">
+        <Node
+            name="Sound3"
+            class="SgSoundSourceNode"
+            id="S_LOCOMOTIVE01"
+            looped="1"/>
+    </Node>
+
+    <Node
+        _Action="Add"
+        _ParentXPath="Node[@name='ET_PS_SNOW_WEATHER']"
+        _SelectorKeys="name"
+        name="Object33"
+        class="SgParticlesNode"
+        id="PS_SNOW_WEATHER"
+        psNumEmitterMesh="-1"/>
+
+    <Node
+        _Action="Add"
+        _ParentXPath="Node[@name='ET_PS_SNOW_WEATHER']"
+        _SelectorKeys="name"
+        name="Object34"
+        class="SgParticlesNode"
+        id="PS_SNOW_WEATHER"
+        psNumEmitterMesh="-1"/>
+
+    <Node
+        _Action="Add"
+        _ParentXPath="Node[@name='ET_PS_SNOW_WEATHER']"
+        _SelectorKeys="name"
+        name="Object35"
+        class="SgParticlesNode"
+        id="PS_SNOW_WEATHER"
+        psNumEmitterMesh="-1"/>
+
+    <Node
+        _Action="Add"
+        _ParentXPath="Node[@name='ET_PS_SNOW_WEATHER']"
+        _SelectorKeys="name"
+        name="Object36"
+        class="SgParticlesNode"
+        id="PS_SNOW_WEATHER"
+        psNumEmitterMesh="-1"/>
+
+    <Node
+        _Action="Add"
+        _ParentXPath="Node[@name='ET_PS_SNOW_WEATHER']"
+        _SelectorKeys="name"
+        name="Object37"
+        class="SgParticlesNode"
+        id="PS_SNOW_WEATHER"
+        psNumEmitterMesh="-1"/>
+
+    <Node
+        _Action="Add"
+        _ParentXPath="Node[@name='ET_PS_SNOW_WEATHER']"
+        _SelectorKeys="name"
+        name="Object38"
+        class="SgParticlesNode"
+        id="PS_SNOW_WEATHER"
+        psNumEmitterMesh="-1"/>
+
+    <Node
+        _Action="Add"
+        _ParentXPath="Node[@name='ET_PS_SNOW_WEATHER']"
+        _SelectorKeys="name"
+        name="Object39"
+        class="SgParticlesNode"
+        id="PS_SNOW_WEATHER"
+        psNumEmitterMesh="-1"/>
+
+    <Node
+        _Action="Add"
+        _ParentXPath="Node[@name='ET_PS_SNOW_WEATHER']"
+        _SelectorKeys="name"
+        name="Object40"
+        class="SgParticlesNode"
+        id="PS_SNOW_WEATHER"
+        psNumEmitterMesh="-1"/>
+
+    <Node
+        _Action="Add"
+        _ParentXPath="Node[@name='ET_PS_SNOW_WEATHER']"
+        _SelectorKeys="name"
+        name="Object41"
+        class="SgParticlesNode"
+        id="PS_SNOW_WEATHER"
+        psNumEmitterMesh="-1"/>
+
+    <Node
+        _Action="Add"
+        _ParentXPath="Node[@name='ET_PS_SNOW_WEATHER']"
+        _SelectorKeys="name"
+        name="Object42"
+        class="SgParticlesNode"
+        id="PS_SNOW_WEATHER"
+        psNumEmitterMesh="-1"/>
+
+    <Node
+        _Action="Add"
+        _ParentXPath="Node[@name='ET_PS_SNOW_WEATHER']"
+        _SelectorKeys="name"
+        name="Object43"
+        class="SgParticlesNode"
+        id="PS_SNOW_WEATHER"
+        psNumEmitterMesh="-1"/>
+
+    <Node
+        _Action="Add"
+        _ParentXPath="Node[@name='ET_PS_SNOW_WEATHER']"
+        _SelectorKeys="name"
+        name="Object44"
+        class="SgParticlesNode"
+        id="PS_SNOW_WEATHER"
+        psNumEmitterMesh="-1"/>
+
+    <Node
+        _Action="Add"
+        _ParentXPath="Node[@name='ET_PS_SNOW_WEATHER']"
+        _SelectorKeys="name"
+        name="Object45"
+        class="SgParticlesNode"
+        id="PS_SNOW_WEATHER"
+        psNumEmitterMesh="-1"/>
+
+    <Node
+        _Action="Add"
+        _SelectorKeys="name"
+        name="ET_PS_SNOW_WEATHER_R1M5"
+        class="SgNode">
+        <Node
+            name="Object2"
+            class="SgParticlesNode"
+            id="PS_SNOW_WEATHER_R1M5"
+            psNumEmitterMesh="-1"/>
+
+        <Node
+            name="Object21"
+            class="SgParticlesNode"
+            id="PS_SNOW_WEATHER_R1M5"
+            psNumEmitterMesh="-1"/>
+
+        <Node
+            name="Object22"
+            class="SgParticlesNode"
+            id="PS_SNOW_WEATHER_R1M5"
+            psNumEmitterMesh="-1"/>
+
+        <Node
+            name="Object23"
+            class="SgParticlesNode"
+            id="PS_SNOW_WEATHER_R1M5"
+            psNumEmitterMesh="-1"/>
+
+        <Node
+            name="Object24"
+            class="SgParticlesNode"
+            id="PS_SNOW_WEATHER_R1M5"
+            psNumEmitterMesh="-1"/>
+
+        <Node
+            name="Object25"
+            class="SgParticlesNode"
+            id="PS_SNOW_WEATHER_R1M5"
+            psNumEmitterMesh="-1"/>
+
+        <Node
+            name="Object26"
+            class="SgParticlesNode"
+            id="PS_SNOW_WEATHER_R1M5"
+            psNumEmitterMesh="-1"/>
+
+        <Node
+            name="Object27"
+            class="SgParticlesNode"
+            id="PS_SNOW_WEATHER_R1M5"
+            psNumEmitterMesh="-1"/>
+
+        <Node
+            name="Object28"
+            class="SgParticlesNode"
+            id="PS_SNOW_WEATHER_R1M5"
+            psNumEmitterMesh="-1"/>
+
+        <Node
+            name="Object29"
+            class="SgParticlesNode"
+            id="PS_SNOW_WEATHER_R1M5"
+            psNumEmitterMesh="-1"/>
+
+        <Node
+            name="Object30"
+            class="SgParticlesNode"
+            id="PS_SNOW_WEATHER_R1M5"
+            psNumEmitterMesh="-1"/>
+
+        <Node
+            name="Object31"
+            class="SgParticlesNode"
+            id="PS_SNOW_WEATHER_R1M5"
+            psNumEmitterMesh="-1"/>
+
+        <Node
+            name="Object32"
+            class="SgParticlesNode"
+            id="PS_SNOW_WEATHER_R1M5"
+            psNumEmitterMesh="-1"/>
+    </Node>
+
+    <Node
+        _Action="Add"
+        _SelectorKeys="name"
+        name="ET_S_SNOW"
+        class="SgNode">
+        <Node
+            name="noise"
+            class="SgSoundSourceNode"
+            id="S_SNOW"
+            looped="1"/>
+    </Node>
+</Prefabs>

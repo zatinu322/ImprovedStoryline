@@ -1,0 +1,722 @@
+<?xml version="1.0" encoding="windows-1251" standalone="yes" ?>
+
+<Prototypes>
+    <Object
+        _Action="Add"
+        _ParentXPath="Folder[@Name='BigTowns']/Prototype[@Name='gunMirgradGenerator']"
+        _SelectorKeys="PrototypeName"
+        PrototypeName="rainmetal01"/>
+
+    <Object
+        _Action="Add"
+        _ParentXPath="Folder[@Name='BigTowns']/Prototype[@Name='gunMirgradGenerator']"
+        _SelectorKeys="PrototypeName"
+        PrototypeName="elephant01"/>
+
+    <Object
+        _Action="Add"
+        _ParentXPath="Folder[@Name='BigTowns']/Prototype[@Name='gunMirgradGenerator']"
+        _SelectorKeys="PrototypeName"
+        PrototypeName="omega01"/>
+
+    <Object
+        _Action="Add"
+        _ParentXPath="Folder[@Name='BigTowns']/Prototype[@Name='gunMirgradGenerator']"
+        _SelectorKeys="PrototypeName"
+        PrototypeName="cyclops01"/>
+
+    <Object
+        _Action="Add"
+        _ParentXPath="Folder[@Name='BigTowns']/Prototype[@Name='gunMirgradGenerator']"
+        _SelectorKeys="PrototypeName"
+        PrototypeName="engineOilPusher"/>
+
+    <Object
+        _Action="Add"
+        _ParentXPath="Folder[@Name='BigTowns']/Prototype[@Name='gunMirgradGenerator']"
+        _SelectorKeys="PrototypeName"
+        PrototypeName="nailsPusher"/>
+
+    <Object
+        _Action="Add"
+        _ParentXPath="Folder[@Name='BigTowns']/Prototype[@Name='gunMirgradGenerator']"
+        _SelectorKeys="PrototypeName"
+        PrototypeName="Smoke"/>
+
+    <Prototype
+        _Action="Add"
+        _ParentXPath="Folder[@Name='BigTowns']"
+        _SelectorKeys="Name"
+        Name="TownMoska"
+        Class="Town"
+        ModelFile="minin"
+        NodeScale="1 1 1"
+        MusicName="military_town1"
+        GateModelFile="big_gate01"
+        NumCollisionLayersBelowVehicle="1"
+        IsIntersecting="true"
+        LookRadius="200"
+        IntersectionRadius="30"
+        GunGenerator="gunMirgradGenerator"
+        DesiredGunsInWorkshop="20"
+        GunAffixGenerator="cityaffixGenerator"
+        GunAffixesCount="1"
+        CabinsAndBasketsAffixGenerator="citytruxaffixGenerator"
+        CabinsAndBasketsAffixesCount="2"
+        WeaponPriceMultiplier="0.8"
+        WeaponPriceDispersion="15">
+        <Article
+            Prototype="tobacco"
+            Amount="12"
+            ExternalPriceCoefficient="0.62"
+            PriceDynamic="1"
+            Export="TRUE"
+            Import="FALSE"
+            MinCount="0"
+            MaxCount="40"
+            RegenerationPeriod="300"/>
+    </Prototype>
+
+    <Prototype
+        _Action="Modify"
+        _ParentXPath="Folder[@Name='BigTowns']"
+        _SelectorKeys="Name"
+        Name="TownMidgard"
+        Vehicles="Molokovoz"/>
+
+    <Prototype
+        _Action="Modify"
+        _ParentXPath="Folder[@Name='BigTowns']"
+        _SelectorKeys="Name"
+        Name="TownOlme"
+        Vehicles="Ural"/>
+
+    <Prototype
+        _Action="Modify"
+        _ParentXPath="Folder[@Name='BigTowns']"
+        _SelectorKeys="Name"
+        Name="TownPesht"
+        Vehicles="Molokovoz"/>
+
+    <Prototype
+        _Action="Modify"
+        _ParentXPath="Folder[@Name='BigTowns']"
+        _SelectorKeys="Name"
+        Name="TownAsgard"
+        Vehicles="Molokovoz"/>
+
+    <Prototype
+        _Action="Modify"
+        _ParentXPath="Folder[@Name='BigTowns']"
+        _SelectorKeys="Name"
+        Name="TownMinin"
+        Vehicles="Molokovoz"/>
+    
+    <Prototype
+        _Action="Modify"
+        _ParentXPath="Folder[@Name='BigTowns']"
+        _SelectorKeys="Name"
+        Name="TownBaseInRock"
+        Vehicles=""/>
+
+    <Prototype
+        _Action="Modify"
+        _ParentXPath="Folder[@Name='BigTowns']"
+        _SelectorKeys="Name"
+        Name="TownSel"
+        Vehicles="Ural"/>
+
+    <Prototype
+        _Action="Modify"
+        _ParentXPath="Folder[@Name='BigTowns']"
+        _SelectorKeys="Name"
+        Name="TownGelvetcia"
+        Vehicles="Belaz"/>
+
+    <Prototype
+        _Action="Modify"
+        _ParentXPath="Folder[@Name='BigTowns']"
+        _SelectorKeys="Name"
+        Name="TownTuzz"
+        Vehicles="Ural"/>
+
+    <Prototype
+        _Action="Modify"
+        _ParentXPath="Folder[@Name='BigTowns']"
+        _SelectorKeys="Name"
+        Name="TownMarezzia"
+        GateModelFile="gate_monastyr"
+        Vehicles="Ural"/>
+
+    <Prototype
+        _Action="Modify"
+        _ParentXPath="Folder[@Name='BigTowns']"
+        _SelectorKeys="Name"
+        Name="TownToskana"
+        Vehicles="Ural"/>
+
+    <Prototype
+        _Action="Modify"
+        _ParentXPath="Folder[@Name='BigTowns']"
+        _SelectorKeys="Name"
+        Name="TownZeon"
+        Vehicles="Belaz"/>
+
+    <Prototype
+        _Action="Modify"
+        _ParentXPath="Folder[@Name='BigTowns']"
+        _SelectorKeys="Name"
+        Name="TownMonastery"
+        GateModelFile="gadad_gate"/>
+
+    <Prototype
+        _Action="Modify"
+        _ParentXPath="Folder[@Name='BigTowns']"
+        _SelectorKeys="Name"
+        Name="TownUluk"
+        Vehicles="Ural"/>
+
+    <Prototype
+        _Action="Modify"
+        _ParentXPath="Folder[@Name='BigTowns']"
+        _SelectorKeys="Name"
+        Name="TownFist"
+        Vehicles="Ural"/>
+
+    <Prototype
+        _Action="Modify"
+        _ParentXPath="Folder[@Name='BigTowns']"
+        _SelectorKeys="Name"
+        Name="TownSet"
+        Vehicles="Ural"/>
+
+    <Prototype
+        _Action="Modify"
+        _ParentXPath="Folder[@Name='BigTowns']"
+        _SelectorKeys="Name"
+        Name="TownKef"
+        Vehicles="Mirotvorec"/>
+
+    <Prototype
+        _Action="Modify"
+        _ParentXPath="Folder[@Name='BigTowns']"
+        _SelectorKeys="Name"
+        Name="TownGadad"
+        Vehicles="Mirotvorec"/>
+
+    <Prototype
+        _Action="Modify"
+        _ParentXPath="Folder[@Name='BigTowns']"
+        _SelectorKeys="Name"
+        Name="TownKazif"
+        Vehicles="Mirotvorec"/>
+    
+    <Prototype
+        _Action="Modify"
+        _ParentXPath="Folder[@Name='BigTowns']"
+        _SelectorKeys="Name"
+        Name="CrazyBase"
+        Vehicles=""/>
+    
+    <Prototype
+        _Action="Modify"
+        _ParentXPath="Folder[@Name='BigTowns']"
+        _SelectorKeys="Name"
+        Name="r1m1_GloohoeVillage"
+        Vehicles=""/>
+
+    <Prototype
+        _Action="Add"
+        _ParentXPath="Folder[@Name='Villages']"
+        _SelectorKeys="Name"
+        Name="r1m5_LaBelle"
+        Class="Town"
+        ModelFile="point"
+        NodeScale="1 1 1"
+        MusicName="LaBelleTown"
+        GunGenerator="gunPeshtGenerator"
+        DesiredGunsInWorkshop="7"
+        GunAffixGenerator="townaffixGenerator"
+        GunAffixesCount="1"
+        CabinsAndBasketsAffixGenerator="towntruxaffixGenerator"
+        CabinsAndBasketsAffixesCount="2"
+        WeaponPriceMultiplier="2"
+        WeaponPriceDispersion="5"
+        MaxDefenders="0"
+        Vehicles="Scout"/>
+
+    <Prototype
+        _Action="Add"
+        _ParentXPath="Folder[@Name='Villages']"
+        _SelectorKeys="Name"
+        Name="r1m6_MudrecStation"
+        Class="Town"
+        ModelFile="ruin_town_hose_1"
+        NodeScale="1 1 1"
+        MusicName="agriculruar_town1"
+        GunGenerator="gunHornetGenerator"
+        DesiredGunsInWorkshop="5"
+        GunAffixGenerator="villageaffixGenerator"
+        GunAffixesCount="1"
+        CabinsAndBasketsAffixGenerator="villagetruxaffixGenerator"
+        CabinsAndBasketsAffixesCount="2"
+        WeaponPriceMultiplier="2"
+        WeaponPriceDispersion="5"
+        MaxDefenders="0"
+        Vehicles="Scout">
+        <Article
+            Prototype="potato"
+            Amount="4"
+            ExternalPriceCoefficient="0.7"
+            Import="FALSE"
+            Export="TRUE"
+            PriceDynamic="1"
+            MinCount="0"
+            MaxCount="14"
+            RegenerationPeriod="300"/>
+
+        <Article
+            Prototype="firewood"
+            Amount="0"
+            ExternalPriceCoefficient="1.3"
+            PriceDynamic="1"
+            Import="TRUE"
+            Export="FALSE"
+            MinCount="0"
+            MaxCount="14"
+            RegenerationPeriod="300"/>
+    </Prototype>
+
+    <Prototype
+        _Action="Add"
+        _ParentXPath="Folder[@Name='Villages']"
+        _SelectorKeys="Name"
+        Name="r1m6_DreenorVillage"
+        Class="Town"
+        ModelFile="point"
+        NodeScale="1 1 1"
+        MusicName="bar"
+        GunGenerator="gunPeshtGenerator"
+        DesiredGunsInWorkshop="7"
+        GunAffixGenerator="villageaffixGenerator"
+        GunAffixesCount="1"
+        CabinsAndBasketsAffixGenerator="villagetruxaffixGenerator"
+        CabinsAndBasketsAffixesCount="2"
+        WeaponPriceMultiplier="2.3"
+        WeaponPriceDispersion="5"
+        MaxDefenders="0">
+        <Article
+            Prototype="bottle"
+            Amount="24"
+            ExternalPriceCoefficient="0.9"
+            PriceDynamic="1"
+            Export="TRUE"
+            Import="FALSE"
+            MinCount="0"
+            MaxCount="120"
+            RegenerationPeriod="300"/>
+    </Prototype>
+
+    <Prototype
+        _Action="Add"
+        _ParentXPath="Folder[@Name='Villages']"
+        _SelectorKeys="Name"
+        Name="r1m6_Kateberg"
+        Class="Town"
+        ModelFile="minin"
+        NodeScale="1 1 1"
+        GateModelFile="big_gate01"
+        MusicName="military_town1"
+        GunGenerator="gunMirgradGenerator"
+        DesiredGunsInWorkshop="20"
+        GunAffixGenerator="cityaffixGenerator"
+        GunAffixesCount="1"
+        CabinsAndBasketsAffixGenerator="citytruxaffixGenerator"
+        CabinsAndBasketsAffixesCount="2"
+        WeaponPriceMultiplier="0.8"
+        WeaponPriceDispersion="15"
+        MaxDefenders="0">
+        <Article
+            Prototype="tobacco"
+            Amount="14"
+            ExternalPriceCoefficient="0.9"
+            PriceDynamic="1"
+            Export="TRUE"
+            Import="FALSE"
+            MinCount="0"
+            MaxCount="120"
+            RegenerationPeriod="300"/>
+    </Prototype>
+
+    <Prototype
+        _Action="Modify"
+        _ParentXPath="Folder[@Name='Villages']"
+        _SelectorKeys="Name"
+        Name="r3_OracleDefVil"
+        Vehicles="Ural"/>
+
+    <Prototype
+        _Action="Modify"
+        _ParentXPath="Folder[@Name='Villages']"
+        _SelectorKeys="Name"
+        Name="r3_RazboinikVillage"
+        Vehicles="Molokovoz"/>
+
+    <Prototype
+        _Action="Modify"
+        _ParentXPath="Folder[@Name='Villages']"
+        _SelectorKeys="Name"
+        Name="r4_Aliham"
+        Vehicles="Ural"/>
+
+    <Prototype
+        _Action="Modify"
+        _ParentXPath="Folder[@Name='Villages']"
+        _SelectorKeys="Name"
+        Name="r4_Zuhel"
+        Vehicles="Ural"/>
+
+    <Prototype
+        _Action="Modify"
+        _ParentXPath="Folder[@Name='Villages']"
+        _SelectorKeys="Name"
+        Name="r4_OilCity"
+        Vehicles="Ural"/>
+    
+    <Prototype
+        _Action="Modify"
+        _ParentXPath="Folder[@Name='Villages']"
+        _SelectorKeys="Name"
+        Name="r4_Scientific"
+        Vehicles=""/>
+
+    <Prototype
+        _Action="Modify"
+        _ParentXPath="Folder[@Name='Villages']"
+        _SelectorKeys="Name"
+        Name="r3_AloneDruid"
+        MusicName="bar"
+        Vehicles=""/>
+
+    <Prototype
+        _Action="Add"
+        _ParentXPath="Folder[@Name='Villages']"
+        _SelectorKeys="Name"
+        Name="r3_NearOracul"
+        Class="Town"
+        ModelFile="r3_druids_mech_house5"
+        NodeScale="1 1 1"
+        MusicName="bar"
+        GateModelFile=""
+        IsIntersecting="true"
+        LookRadius="200"
+        IntersectionRadius="50"
+        Vehicles="Ural"/>
+
+    <Prototype
+        _Action="Modify"
+        _ParentXPath="Folder[@Name='Villages']"
+        _SelectorKeys="Name"
+        Name="r3_FarVillage"
+        Vehicles="Molokovoz"/>
+
+    <Prototype
+        _Action="Modify"
+        _ParentXPath="Folder[@Name='Villages']"
+        _SelectorKeys="Name"
+        Name="PetrolStationTown"/>
+
+    <Prototype
+        _Action="Add"
+        _ParentXPath="Folder[@Name='Villages']"
+        _SelectorKeys="Name"
+        Name="PetrolStationTown_NoSt"
+        Class="Town"
+        ModelFile="point"
+        NodeScale="1 1 1"
+        GateModelFile=""
+        IsIntersecting="true"
+        LookRadius="200"
+        IntersectionRadius="25"/>
+
+    <Prototype
+        _Action="Add"
+        _ParentXPath="Folder[@Name='Villages']"
+        _SelectorKeys="Name"
+        Name="TownOldCibilla"
+        Class="Town"
+        ModelFile="point"
+        NodeScale="1 1 1"
+        MusicName="military_town1"
+        GateModelFile=""
+        IsIntersecting="true"
+        LookRadius="200"
+        IntersectionRadius="30"
+        GunGenerator="guncityGenerator"
+        DesiredGunsInWorkshop="15"
+        GunAffixGenerator="cityaffixGenerator"
+        GunAffixesCount="1"
+        CabinsAndBasketsAffixGenerator="towntruxaffixGenerator"
+        CabinsAndBasketsAffixesCount="2"
+        WeaponPriceMultiplier="2"
+        WeaponPriceDispersion="5"
+        Vehicles="Belaz">
+        <Article
+            Prototype="oil"
+            Amount="24"
+            ExternalPriceCoefficient="1.15"
+            PriceDynamic="1"
+            Export="FALSE"
+            Import="TRUE"
+            MinCount="0"
+            MaxCount="140"
+            RegenerationPeriod="300"/>
+
+        <Article
+            Prototype="scrap_metal"
+            Amount="24"
+            ExternalPriceCoefficient="0.82"
+            PriceDynamic="1"
+            Export="TRUE"
+            Import="FALSE"
+            MinCount="0"
+            MaxCount="32"
+            RegenerationPeriod="300"/>
+    </Prototype>
+
+    <Prototype
+        _Action="Add"
+        _ParentXPath="Folder[@Name='Villages']"
+        _SelectorKeys="Name"
+        Name="r1m1_Sosnovka"
+        Class="Town"
+        ModelFile="point"
+        NodeScale="1 1 1"
+        MusicName="agriculruar_town1"
+        GunGenerator="gunHornetGenerator"
+        DesiredGunsInWorkshop="6"
+        GunAffixGenerator="villageaffixGenerator"
+        GunAffixesCount="1"
+        CabinsAndBasketsAffixGenerator="villagetruxaffixGenerator"
+        CabinsAndBasketsAffixesCount="2"
+        WeaponPriceMultiplier="2"
+        WeaponPriceDispersion="5"
+        MaxDefenders="0"
+        Vehicles="Scout">
+        <Article
+            Prototype="firewood"
+            Amount="10"
+            ExternalPriceCoefficient="0.6"
+            Import="FALSE"
+            Export="TRUE"
+            PriceDynamic="1"
+            MinCount="0"
+            MaxCount="45"
+            RegenerationPeriod="250"/>
+
+        <Article
+            Prototype="potato"
+            Amount="0"
+            ExternalPriceCoefficient="1.3"
+            PriceDynamic="1"
+            Import="TRUE"
+            Export="FALSE"
+            MinCount="0"
+            MaxCount="60"
+            RegenerationPeriod="300"/>
+    </Prototype>
+
+    <Prototype
+        _Action="Add"
+        _ParentXPath="Folder[@Name='Villages']"
+        _SelectorKeys="Name"
+        Name="r1m1_Lukoil"
+        Class="Town"
+        ModelFile="point"
+        NodeScale="1 1 1"
+        MusicName="trade_town1"
+        GunGenerator="gunHornetGenerator"
+        DesiredGunsInWorkshop="6"
+        GunAffixGenerator="villageaffixGenerator"
+        GunAffixesCount="1"
+        CabinsAndBasketsAffixGenerator="villagetruxaffixGenerator"
+        CabinsAndBasketsAffixesCount="1"
+        WeaponPriceMultiplier="3"
+        WeaponPriceDispersion="5"
+        MaxDefenders="0"
+        Vehicles="Hunter">
+        <Article
+            Prototype="oil"
+            Amount="1"
+            ExternalPriceCoefficient="0.7"
+            Import="FALSE"
+            Export="TRUE"
+            PriceDynamic="1"
+            MinCount="0"
+            MaxCount="1"
+            RegenerationPeriod="400"/>
+
+        <Article
+            Prototype="potato"
+            Amount="0"
+            ExternalPriceCoefficient="1.3"
+            PriceDynamic="1"
+            Import="TRUE"
+            Export="FALSE"
+            MinCount="0"
+            MaxCount="60"
+            RegenerationPeriod="300"/>
+    </Prototype>
+
+    <Prototype
+        _Action="Add"
+        _ParentXPath="Folder[@Name='Villages']"
+        _SelectorKeys="Name"
+        Name="r1m1_Svalka"
+        Class="Town"
+        ModelFile="point"
+        NodeScale="1 1 1"
+        MusicName="trade_town1"
+        GunGenerator="gunHornetGenerator"
+        DesiredGunsInWorkshop="6"
+        GunAffixGenerator="villageaffixGenerator"
+        GunAffixesCount="1"
+        CabinsAndBasketsAffixGenerator="villagetruxaffixGenerator"
+        CabinsAndBasketsAffixesCount="1"
+        WeaponPriceMultiplier="1"
+        WeaponPriceDispersion="5"
+        MaxDefenders="0"
+        Vehicles="Hunter">
+        <Article
+            Prototype="oil"
+            Amount="0"
+            ExternalPriceCoefficient="1.3"
+            PriceDynamic="1"
+            Import="TRUE"
+            Export="FALSE"
+            MinCount="0"
+            MaxCount="60"
+            RegenerationPeriod="300"/>
+    </Prototype>
+
+    <Prototype
+        _Action="Add"
+        _ParentXPath="Folder[@Name='Villages']"
+        _SelectorKeys="Name"
+        Name="r1m1_Ruin"
+        Class="Town"
+        ModelFile="point"
+        NodeScale="1 1 1"
+        MusicName="trade_town1"
+        GunGenerator="gunTownSouthGenerator"
+        DesiredGunsInWorkshop="6"
+        GunAffixGenerator="townaffixGenerator"
+        GunAffixesCount="1"
+        CabinsAndBasketsAffixGenerator="citytruxaffixGenerator"
+        CabinsAndBasketsAffixesCount="2"
+        WeaponPriceMultiplier="2"
+        WeaponPriceDispersion="5"
+        MaxDefenders="0"
+        Vehicles="Hunter">
+        <Article
+            Prototype="firewood"
+            Amount="0"
+            ExternalPriceCoefficient="1.4"
+            PriceDynamic="1"
+            Import="TRUE"
+            Export="FALSE"
+            MinCount="0"
+            MaxCount="60"
+            RegenerationPeriod="300"/>
+    </Prototype>
+
+    <Prototype
+        _Action="Add"
+        _ParentXPath="Folder[@Name='Villages']"
+        _SelectorKeys="Name"
+        Name="r1m1_Kolhoz"
+        Class="Town"
+        ModelFile="point"
+        NodeScale="1 1 1"
+        MusicName="agriculruar_town1"
+        GunGenerator="gunTownSouthGenerator"
+        DesiredGunsInWorkshop="6"
+        GunAffixGenerator="townaffixGenerator"
+        GunAffixesCount="1"
+        CabinsAndBasketsAffixGenerator="citytruxaffixGenerator"
+        CabinsAndBasketsAffixesCount="2"
+        WeaponPriceMultiplier="2"
+        WeaponPriceDispersion="5"
+        MaxDefenders="0"
+        Vehicles="Hunter">
+        <Article
+            Prototype="potato"
+            Amount="20"
+            ExternalPriceCoefficient="0.5"
+            Import="FALSE"
+            Export="TRUE"
+            PriceDynamic="1"
+            MinCount="0"
+            MaxCount="50"
+            RegenerationPeriod="250"/>
+
+        <Article
+            Prototype="oil"
+            Amount="0"
+            ExternalPriceCoefficient="1.5"
+            PriceDynamic="1"
+            Import="TRUE"
+            Export="FALSE"
+            MinCount="0"
+            MaxCount="60"
+            RegenerationPeriod="300"/>
+    </Prototype>
+
+    <Prototype
+        _Action="Add"
+        _ParentXPath="Folder[@Name='Villages']"
+        _SelectorKeys="Name"
+        Name="r3m2_OracleComplex"
+        Class="Town"
+        ModelFile="point"
+        NodeScale="1 1 1"
+        GateModelFile=""
+        IsIntersecting="true"
+        LookRadius="200"
+        IntersectionRadius="25"/>
+
+    <Prototype
+        _Action="Add"
+        _ParentXPath="Folder[@Name='Villages']"
+        _SelectorKeys="Name"
+        Name="r1m3_Circus"
+        Class="Town"
+        ModelFile="point"
+        NodeScale="1 1 1"
+        GateModelFile=""
+        IsIntersecting="true"
+        LookRadius="200"
+        IntersectionRadius="25"/>
+    
+    <Prototype
+        _Action="Modify"
+        _ParentXPath="Folder[@Name='Villages']"
+        _SelectorKeys="Name"
+        Name="r4_Buhara"
+        ModelFile="point"
+        Vehicles=""/>
+
+    <Prototype
+        _Action="Add"
+        _ParentXPath="Folder[@Name='Villages']"
+        _SelectorKeys="Name"
+        Name="r5_Malinovka"
+        Class="Town"
+        ModelFile="point"
+        NodeScale="1 1 1"
+        MusicName="bar"
+        GateModelFile=""
+        IsIntersecting="true"
+        LookRadius="200"
+        IntersectionRadius="50"/>
+</Prototypes>

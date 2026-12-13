@@ -1,0 +1,287 @@
+<?xml version="1.0" encoding="windows-1251" standalone="yes" ?>
+
+<AnimatedModels>
+    <model
+        _Action="Add"
+        _SelectorKeys="id"
+        id="mask_snowlisa"
+        file="data\models\Masks\Main\lisasnowmask.gam"
+        shadow="1"
+        windwavy="0"
+        trans="0"
+        composite="0"/>
+
+    <model
+        _Action="Add"
+        _SelectorKeys="id"
+        id="cerkov"
+        file="data\models\buildings\region1\cemetery\cerkov.gam"
+        shadow="0"
+        windwavy="0"
+        trans="0"/>
+
+    <model
+        _Action="Add"
+        _SelectorKeys="id"
+        id="end_screen"
+        file="data\models\buildings\region1\ekran\end_screen.gam"
+        shadow="0"
+        windwavy="0"
+        trans="0"/>
+
+    <model
+        _Action="Add"
+        _SelectorKeys="id"
+        id="ananaga_bottle"
+        file="data\models\goods\bottle.gam"
+        shadow="1"
+        windwavy="0"
+        trans="0"/>
+
+    <model
+        _Action="Add"
+        _SelectorKeys="id"
+        id="dweller_homer"
+        file="data\models\objects\dweller_Homer.gam"
+        shadow="1"
+        windwavy="0"
+        trans="0"/>
+
+    <model
+        _Action="Add"
+        _SelectorKeys="id"
+        id="flagshtock"
+        file="data\models\flags\flag_big.gam"
+        shadow="1"
+        windwavy="0"
+        trans="0"/>
+
+    <model
+        _Action="Add"
+        _SelectorKeys="id"
+        id="flagshtock_small"
+        file="data\models\flags\flag_small.gam"
+        shadow="1"
+        windwavy="0"
+        trans="0"/>
+
+    <model
+        _Action="Add"
+        _SelectorKeys="id"
+        id="flagshtock_smallGun"
+        file="data\models\ammo\plasma01.gam"
+        shadow="1"
+        windwavy="0"
+        trans="0"/>
+
+    <model
+        _Action="Add"
+        _SelectorKeys="id"
+        id="crimson_medal"
+        file="data\models\questitems\cdmed.gam"
+        shadow="1"
+        windwavy="0"
+        trans="0"
+        composite="0"/>
+
+    <model
+        _Action="Add"
+        _SelectorKeys="id"
+        id="clothes_player"
+        file="data\models\objects\shmotki.gam"
+        shadow="1"
+        windwavy="0"
+        trans="0"
+        composite="0"/>
+
+    <model
+        _Action="Add"
+        _SelectorKeys="id"
+        id="dub1snow"
+        shadow="1"
+        trans="1"
+        windwavy="0"
+        useImpostors="1"
+        file="data\models\nature\region1\trees\snow\dub1.gam"/>
+
+    <model
+        _Action="Add"
+        _SelectorKeys="id"
+        id="dub2snow"
+        shadow="1"
+        trans="1"
+        windwavy="0"
+        useImpostors="1"
+        file="data\models\nature\region1\trees\snow\dub2.gam"/>
+
+    <model
+        _Action="Add"
+        _SelectorKeys="id"
+        id="dub3snow"
+        shadow="1"
+        trans="1"
+        windwavy="0"
+        useImpostors="1"
+        file="data\models\nature\region1\trees\snow\dub3.gam"/>
+
+    <model
+        _Action="Add"
+        _SelectorKeys="id"
+        id="elka1snow"
+        shadow="1"
+        trans="1"
+        windwavy="0"
+        useImpostors="1"
+        file="data\models\nature\region1\trees\snow\elka1.gam"/>
+
+    <model
+        _Action="Add"
+        _SelectorKeys="id"
+        id="elka2snow"
+        shadow="1"
+        trans="1"
+        windwavy="0"
+        useImpostors="1"
+        file="data\models\nature\region1\trees\snow\elka2.gam"/>
+
+    <model
+        _Action="Add"
+        _SelectorKeys="id"
+        id="elka3snow"
+        shadow="1"
+        trans="1"
+        windwavy="0"
+        useImpostors="1"
+        file="data\models\nature\region1\trees\snow\elka3.gam"/>
+
+    <model
+        _Action="Add"
+        _SelectorKeys="id"
+        id="listvenoe1snow"
+        shadow="1"
+        trans="1"
+        windwavy="0"
+        useImpostors="1"
+        file="data\models\nature\region1\trees\snow\listvenoe1.gam"/>
+
+    <model
+        _Action="Add"
+        _SelectorKeys="id"
+        id="listvenoe2snow"
+        shadow="1"
+        trans="1"
+        windwavy="0"
+        useImpostors="1"
+        file="data\models\nature\region1\trees\snow\listvenoe2.gam"/>
+
+    <model
+        _Action="Add"
+        _SelectorKeys="id"
+        id="listvenoe3snow"
+        shadow="1"
+        trans="1"
+        windwavy="0"
+        useImpostors="1"
+        file="data\models\nature\region1\trees\snow\listvenoe3.gam"/>
+
+    <model
+        _Action="Add"
+        _SelectorKeys="id"
+        id="hunterCab02_fake"
+        shadow="1"
+        shadowVolume="1"
+        windwavy="0"
+        file="data\models\vehicles\hunter\cab02.gam"/>
+
+    <model
+        _Action="Add"
+        _SelectorKeys="id"
+        id="rr_locovagon"
+        file="data\models\buildings\region1\ChME3.gam"
+        shadowVolume="1"
+        shadow="1"
+        windwavy="0"
+        trans="0">
+        <action
+            name="STAND1">
+            <lp
+                id=""
+                effect_id="ET_PS_S_LOCOMOTIVE01"
+                restartOnAnimationChange="0"
+                ImmediateRemove="0"/>
+
+            <lp
+                id="LP_EXH01"
+                effect_id="ET_PS_BOSS1_SMOKE"
+                restartOnAnimationChange="0"
+                ImmediateRemove="0"/>
+
+            <lp
+                id="LP_LIGHT01"
+                effect_id="ET_PS_HLIGHT"
+                restartOnAnimationChange="0"
+                ImmediateRemove="0"/>
+
+            <lp
+                id="LP_LIGHT02"
+                effect_id="ET_PS_HLIGHT"
+                restartOnAnimationChange="0"
+                ImmediateRemove="0"/>
+
+            <lp
+                id="LP_LIGHT03"
+                effect_id="ET_PS_HLIGHT"
+                restartOnAnimationChange="0"
+                ImmediateRemove="0"/>
+
+            <lp
+                id="LP_LIGHT04"
+                effect_id="ET_PS_HLIGHT"
+                restartOnAnimationChange="0"
+                ImmediateRemove="0"/>
+
+            <lp
+                id="LP_LIGHT05"
+                effect_id="ET_PS_HLIGHT"
+                restartOnAnimationChange="0"
+                ImmediateRemove="0"/>
+
+            <lp
+                id="LP_LIGHT06"
+                effect_id="ET_PS_HLIGHT"
+                restartOnAnimationChange="0"
+                ImmediateRemove="0"/>
+        </action>
+    </model>
+
+    <model
+        _Action="Add"
+        _SelectorKeys="id"
+        id="dweller_snowlisa"
+        file="data\models\objects\lisasnow.gam"
+        shadow="1"
+        shadowVolume="1"
+        windwavy="0"
+        trans="0"
+        composite="0"/>
+
+    <model
+        _Action="Add"
+        _SelectorKeys="id"
+        id="mask_thief"
+        file="data\models\Masks\Main\mask_thief.gam"
+        shadow="1"
+        windwavy="0"
+        trans="0"
+        composite="0"/>
+
+    <model
+        _Action="Add"
+        _SelectorKeys="id"
+        id="r5_man"
+        file="data\models\Masks\Region1\man\r5_man.gam"
+        shadow="1"
+        windwavy="0"
+        trans="0"
+        composite="0"/>
+</AnimatedModels>

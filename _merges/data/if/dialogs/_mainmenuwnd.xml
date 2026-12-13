@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="windows-1251" standalone="yes" ?>
+
+<Prefabs>
+    <Node
+        _Action="Modify"
+        _ParentXPath="Node[@name='mainMenu']"
+        _SelectorKeys="name"
+        name="itemQuit"
+        org="717.000 506.000 240.000 32.000"
+        order="1"
+        btnImage="data\if\ico\Mainmenu\mm_button_1.dds"
+        btnImageDown="data\if\ico\Mainmenu\mm_button_2.dds"
+        btnImageIn="data\if\ico\Mainmenu\mm_button_1b.dds"/>
+
+    <Node
+        _Action="Modify"
+        _ParentXPath="Node[@name='mainMenu']"
+        _SelectorKeys="name"
+        name="itemCredits"
+        org="717.000 446.000 240.000 32.000"/>
+
+    <Node
+        _Action="Add"
+        _ParentXPath="Node[@name='mainMenu']"
+        _SelectorKeys="name"
+        name="wndMainBg1"
+        class="Wnd"
+        org="5.000 130.000 128.000 64.000"
+        style="768"
+        order="4"
+        id="0"
+        caption=""
+        tip=""
+        backimage="data\if\ico\MainMenu\ISlogo.dds"
+        paneName="defaultWnd"
+        scrollPaneName="Scroll1"
+        paneFlags="0"
+        wrap="2"
+        format="1"
+        font="1"
+        clientEdges="0.000 0.000 0.000 0.000"
+        wndColor="00000000"
+        textColor="fffed11b"
+        textColorDisabled="ff8f8f8f">
+        <Animations/>
+    </Node>
+</Prefabs>

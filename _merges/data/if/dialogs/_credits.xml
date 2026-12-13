@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="windows-1251" standalone="yes" ?>
+
+<Credits>
+    <Page
+        _Action="Modify"
+        _ParentXPath="Pages"
+        _SelectorKeys="id"
+        id="1"
+        text="Компания|«Targem Games»"
+        fontSize="30"/>
+
+    <Page
+        _Action="Modify"
+        _ParentXPath="Pages"
+        _SelectorKeys="id"
+        id="14"
+        text="Разработка интерфейсов||Михаил|«Rai» Матвиенко"/>
+
+    <Page
+        _Action="Add"
+        _ParentXPath="Pages"
+        _SelectorKeys="id"
+        id="14_1"
+        text="Спецэффекты||Алексей|«Hal» Лобанов"
+        modelName="r3_man"
+        modelSkin="1"
+        modelCfg="2300"
+        showTime="3"
+        fontSize="20"/>
+
+    <Page
+        _Action="Modify"
+        _ParentXPath="Pages"
+        _SelectorKeys="id"
+        id="19"
+        text="Также принимали участие на разных этапах:||Константин Сохарев - программирование|Святослав Паташников - руководство|Алексей Андрущенко - веб-дизайн"/>
+
+    <Page
+        _Action="Modify"
+        _ParentXPath="Pages"
+        _SelectorKeys="id"
+        id="20"
+        fontSize="30"/>
+
+    <Page
+        _Action="Add"
+        _ParentXPath="Pages"
+        _SelectorKeys="id"
+        id="71"
+        text="Improved Storyline"
+        modelName="r2_man"
+        modelSkin="0"
+        modelCfg="294"
+        showTime="5"
+        fontSize="30"/>
+
+    <Page
+        _Action="Add"
+        _ParentXPath="Pages"
+        _SelectorKeys="id"
+        id="72"
+        text="Заимствования из модов:| |Booster Mod - карты, текстуры, иконки|Kraycity - импортирован полностью|Steel Dawn - иконки"
+        modelName="r2_man"
+        modelSkin="0"
+        modelCfg="182"
+        showTime="5"
+        fontSize="20"/>
+
+    <Page
+        _Action="Add"
+        _ParentXPath="Pages"
+        _SelectorKeys="id"
+        id="73"
+        text="Музыкальные композиции:| |Nick Perito - The Green Leaves of Summer|Akira Yamaoka - Promise (Acoustic)|Lee Jackson - Dukelinka|Jeff Russo - Fargo Theme|Godless – Don’t Forget The Girls of La Belle|Цифеi - Футуро|Цифеi - Прощай, Атлантис|Цифеi - Праздник жизни|Цифеi - Когда возвращаются близкие"
+        modelName="r2_man"
+        modelSkin="2"
+        modelCfg="368"
+        showTime="5"
+        fontSize="14"/>
+
+    <Page
+        _Action="Add"
+        _ParentXPath="Pages"
+        _SelectorKeys="id"
+        id="74"
+        text="Отдельное спасибо:| |Lynne за модель локомотива| |Suslo Red, Traygen за модель медали АР| |Varisane, Traygen за многочисленные текстовые правки| |OverLine за зимние лайтмепы| |А также всем тестировщикам, багрепортерам и тем, кто просто помог советом|@00FFFFFFghghg|"
+        modelName="r2_man"
+        modelSkin="1"
+        modelCfg="140"
+        showTime="5"
+        fontSize="12"/>
+
+    <Page
+        _Action="Add"
+        _ParentXPath="Pages"
+        _SelectorKeys="id"
+        id="75"
+        text="Спасибо за игру!"
+        modelName="r3_man"
+        modelSkin="1"
+        modelCfg="1529"
+        showTime="5"
+        fontSize="30"/>
+</Credits>

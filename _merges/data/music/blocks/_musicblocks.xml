@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="windows-1251" standalone="yes" ?>
+
+<MusicBlocks>
+    <Block
+        _Action="Add"
+        _SelectorKeys="name"
+        name="r5"
+        driving="shlyapalinka"
+        alarm="block0_alarm"
+        battle="block0_battle"/>
+
+    <Block
+        _Action="Add"
+        _SelectorKeys="name"
+        name="r5_2"
+        driving="r5_2_driving"
+        alarm="r5_2_alarm"
+        battle="r5_2_battle"/>
+</MusicBlocks>

@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="windows-1251" standalone="yes" ?>
+
+<icons>
+    <Item
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="additional_durability3"
+        file="data\if\ico_hd\InventoryDlg\Gadgets\sml_gadget1_v3.dds"/>
+
+    <Item
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="add_stability_and_speed2"
+        file="data\if\ico_hd\InventoryDlg\Gadgets\sml_gadget4_v4.dds"/>
+
+    <Item
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="Belong_1035"
+        file1="data\if\ico_hd\clans\vagabonds02.dds"/>
+
+    <Item
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="Belong_1061"
+        file1="data\if\ico_hd\clans\militarists02.dds"/>
+
+    <Item
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="Belong_1080"
+        file1="data\if\ico_hd\clans\refuelers02.dds"/>
+
+    <Item
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="Belong_1082"
+        file1="data\if\ico_hd\clans\druids02.dds"/>
+
+    <Item
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="Belong_1083"
+        file1="data\if\ico_hd\clans\antimilitarists02.dds"/>
+
+    <Item
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="Belong_1084"
+        file1="data\if\ico_hd\clans\fishermen02.dds"/>
+
+    <Item
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="Belong_1085"
+        file1="data\if\ico_hd\clans\fishermen02.dds"/>
+
+    <Item
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="Belong_1088"
+        file1="data\if\ico_hd\clans\trappers02.dds"/>
+
+    <Item
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="Belong_1089"
+        file1="data\if\ico_hd\clans\bounty_hunters02.dds"/>
+
+    <Item
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="Belong_1090"
+        file1="data\if\ico_hd\clans\beer02.dds"/>
+
+    <Item
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="Belong_1091"
+        file1="data\if\ico_hd\clans\bounty_hunters02.dds"/>
+
+    <Item
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="Belong_1092"
+        file1="data\if\ico_hd\clans\hermits02.dds"/>
+</icons>

@@ -1,0 +1,299 @@
+<?xml version="1.0" encoding="windows-1251" standalone="yes" ?>
+
+<Prototypes>
+    <Prototype
+        _Action="Add"
+        _SelectorKeys="Name"
+        Name="quest_crimson_medal"
+        Class="QuestItem"
+        ModelFile="crimson_medal"
+        ResourceType="QUEST_MEDICINE_BOX"/>
+
+    <Prototype
+        _Action="Add"
+        _SelectorKeys="Name"
+        Name="quest_chehly_box"
+        Class="QuestItem"
+        ModelFile="parsel"
+        ResourceType="QUEST_CHEHLY_BOX"/>
+
+    <Prototype
+        _Action="Add"
+        _SelectorKeys="Name"
+        Name="quest_key_for_submarine1"
+        Class="QuestItem"
+        ModelFile="quest_key_for_submarine"
+        ResourceType="QUEST_KEY_FOR_SUBMARINE"/>
+
+    <Prototype
+        _Action="Add"
+        _SelectorKeys="Name"
+        Name="quest_magic_thing3"
+        Class="QuestItem"
+        ModelFile="mikro"
+        ResourceType="QUEST_MAGIC_THING3"/>
+
+    <Prototype
+        _Action="Add"
+        _SelectorKeys="Name"
+        Name="quest_magic_thing4"
+        Class="QuestItem"
+        ModelFile="rabochee_oborudovanie"
+        ResourceType="QUEST_MAGIC_THING4"/>
+
+    <Prototype
+        _Action="Add"
+        _SelectorKeys="Name"
+        Name="FarmerDik_P"
+        Class="QuestItem"
+        ModelFile="dweller2"
+        ResourceType="POPYT4IK"/>
+
+    <Prototype
+        _Action="Add"
+        _SelectorKeys="Name"
+        Name="ArchProrab_P"
+        Class="QuestItem"
+        ModelFile="dweller3"
+        ResourceType="POPYT4IK"/>
+
+    <Prototype
+        _Action="Add"
+        _SelectorKeys="Name"
+        Name="OilBandit_P"
+        Class="QuestItem"
+        ModelFile="dweller2"
+        ResourceType="POPYT4IK"/>
+
+    <Prototype
+        _Action="Add"
+        _SelectorKeys="Name"
+        Name="Brigada_P"
+        Class="QuestItem"
+        ModelFile="dweller_white"
+        ResourceType="POPYT4IK"/>
+
+    <Prototype
+        _Action="Add"
+        _SelectorKeys="Name"
+        Name="Filimon_P"
+        Class="QuestItem"
+        ModelFile="dweller3"
+        ResourceType="POPYT4IK"/>
+
+    <Prototype
+        _Action="Add"
+        _SelectorKeys="Name"
+        Name="ExtLeader_P"
+        Class="QuestItem"
+        ModelFile="dweller_white"
+        ResourceType="POPYT4IK"/>
+
+    <Prototype
+        _Action="Add"
+        _SelectorKeys="Name"
+        Name="SNGSpy_P"
+        Class="QuestItem"
+        ModelFile="dweller2"
+        ResourceType="POPYT4IK"/>
+
+    <Prototype
+        _Action="Add"
+        _SelectorKeys="Name"
+        Name="ARGeneral_P"
+        Class="QuestItem"
+        ModelFile="dweller3"
+        ResourceType="POPYT4IK"/>
+
+    <Prototype
+        _Action="Add"
+        _SelectorKeys="Name"
+        Name="Heretik_P"
+        Class="QuestItem"
+        ModelFile="dweller"
+        ResourceType="POPYT4IK"/>
+
+    <Prototype
+        _Action="Add"
+        _SelectorKeys="Name"
+        Name="Lisa_P"
+        Class="QuestItem"
+        ModelFile="dweller_lisa"
+        ResourceType="POPYT4IK"/>
+
+    <Prototype
+        _Action="Add"
+        _SelectorKeys="Name"
+        Name="Rybak_P"
+        Class="QuestItem"
+        ModelFile="dweller2"
+        ResourceType="POPYT4IK"/>
+
+    <Prototype
+        _Action="Add"
+        _SelectorKeys="Name"
+        Name="Vasily_P"
+        Class="QuestItem"
+        ModelFile="dweller2"
+        ResourceType="POPYT4IK"/>
+
+    <Prototype
+        _Action="Add"
+        _SelectorKeys="Name"
+        Name="StarDod_P"
+        Class="QuestItem"
+        ModelFile="dweller3"
+        ResourceType="POPYT4IK"/>
+
+    <Prototype
+        _Action="Add"
+        _SelectorKeys="Name"
+        Name="KonniBlade_P"
+        Class="QuestItem"
+        ModelFile="dweller2"
+        ResourceType="POPYT4IK"/>
+
+    <Prototype
+        _Action="Add"
+        _SelectorKeys="Name"
+        Name="quest_blokirator"
+        Class="QuestItem"
+        ModelFile="mikro"
+        ResourceType="QUEST_MAGIC_THING3"/>
+
+    <Prototype
+        _Action="Add"
+        _SelectorKeys="Name"
+        Name="quest_druid_package"
+        Class="QuestItem"
+        ModelFile="parsel"
+        ResourceType="QUEST_POTATO"/>
+
+    <Prototype
+        _Action="Add"
+        _SelectorKeys="Name"
+        Name="quest_Valeriy_package"
+        Class="QuestItem"
+        ModelFile="parsel"
+        ResourceType="QUEST_POTATO"/>
+
+    <Prototype
+        _Action="Add"
+        _SelectorKeys="Name"
+        Name="quest_boat_digital"
+        Class="QuestItem"
+        ModelFile="segments_big_01"
+        ResourceType="QUEST_OLD_DIGITAL"/>
+
+    <Prototype
+        _Action="Add"
+        _SelectorKeys="Name"
+        Name="quest_thief_package"
+        Class="QuestItem"
+        ModelFile="parsel"
+        ResourceType="QUEST_POTATO"/>
+
+    <Prototype
+        _Action="Add"
+        _SelectorKeys="Name"
+        Name="quest_labelle_scrap"
+        Class="QuestItem"
+        ModelFile="lom"
+        ResourceType="QUEST_LABELLE_SCRAP"/>
+
+    <Prototype
+        _Action="Add"
+        _SelectorKeys="Name"
+        Name="Dobroslava_P"
+        Class="QuestItem"
+        ModelFile="dweller_white"
+        ResourceType="POPYT4IK"/>
+
+    <Prototype
+        _Action="Add"
+        _SelectorKeys="Name"
+        Name="quest_key_for_station"
+        Class="QuestItem"
+        ModelFile="quest_key_for_tunnel"
+        ResourceType="QUEST_KEY_FOR_TUNNEL"/>
+
+    <Prototype
+        _Action="Add"
+        _SelectorKeys="Name"
+        Name="AivenGo_P"
+        Class="QuestItem"
+        ModelFile="dweller_father"
+        ResourceType="POPYT4IK"/>
+
+    <Prototype
+        _Action="Add"
+        _SelectorKeys="Name"
+        Name="quest_lisa_narcotik"
+        Class="QuestItem"
+        ModelFile="quest_drags"
+        ResourceType="QUEST_MAFIA_NARCOTIK"/>
+
+    <Prototype
+        _Action="Add"
+        _SelectorKeys="Name"
+        Name="Homer_P"
+        Class="QuestItem"
+        ModelFile="dweller_homer"
+        ResourceType="POPYT4IK"/>
+
+    <Prototype
+        _Action="Add"
+        _SelectorKeys="Name"
+        Name="quest_babka_package"
+        Class="QuestItem"
+        ModelFile="parsel"
+        ResourceType="QUEST_POTATO"/>
+
+    <Prototype
+        _Action="Add"
+        _SelectorKeys="Name"
+        Name="quest_ananaga_bottle"
+        Class="QuestItem"
+        ModelFile="ananaga_bottle"
+        ResourceType="QUEST_POTATO"/>
+
+    <Prototype
+        _Action="Add"
+        _SelectorKeys="Name"
+        Name="quest_bratislav_component1"
+        Class="QuestItem"
+        ModelFile="gadget_03"
+        ResourceType="QUEST_POTATO"/>
+
+    <Prototype
+        _Action="Add"
+        _SelectorKeys="Name"
+        Name="quest_bratislav_component2"
+        Class="QuestItem"
+        ModelFile="gadget_07"
+        ResourceType="QUEST_POTATO"/>
+
+    <Prototype
+        _Action="Add"
+        _SelectorKeys="Name"
+        Name="quest_bratislav_component3"
+        Class="QuestItem"
+        ModelFile="gadget_04"
+        ResourceType="QUEST_POTATO"/>
+
+    <Prototype
+        _Action="Add"
+        _SelectorKeys="Name"
+        Name="TuzzEscapist_P"
+        Class="QuestItem"
+        ModelFile="dweller_white"
+        ResourceType="POPYT4IK"/>
+
+    <Prototype
+        _Action="Add"
+        _SelectorKeys="Name"
+        Name="MarezziaEscapist_P"
+        Class="QuestItem"
+        ModelFile="dweller_white"
+        ResourceType="POPYT4IK"/>
+</Prototypes>

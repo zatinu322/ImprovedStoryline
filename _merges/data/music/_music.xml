@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="windows-1251" standalone="yes" ?>
+
+<Music>
+    <model
+        _Action="Add"
+        _SelectorKeys="id"
+        id="LaBelleTown"
+        file="data\music\towns\LaBelle.ogg"/>
+
+    <model
+        _Action="Add"
+        _SelectorKeys="id"
+        id="shlyapalinka"
+        file="data\music\blocks\Region1\5\shlyapalinka.ogg"/>
+
+    <model
+        _Action="Add"
+        _SelectorKeys="id"
+        id="r5_2_driving"
+        file="data\music\blocks\region5\2\driving52.ogg"/>
+
+    <model
+        _Action="Add"
+        _SelectorKeys="id"
+        id="r5_2_alarm"
+        file="data\music\blocks\region5\2\alarm52.ogg"/>
+
+    <model
+        _Action="Add"
+        _SelectorKeys="id"
+        id="r5_2_battle"
+        file="data\music\blocks\region5\2\battle52.ogg"/>
+
+    <model
+        _Action="Add"
+        _SelectorKeys="id"
+        id="IntenseDialogue05"
+        file="data\music\cinematics\IntenseDialogue05.ogg"/>
+
+    <model
+        _Action="Add"
+        _SelectorKeys="id"
+        id="QuietDialogue05"
+        file="data\music\cinematics\quietdialogue5.ogg"/>
+
+    <model
+        _Action="Add"
+        _SelectorKeys="id"
+        id="foreverandone"
+        file="data\music\cinematics\foreverandone.ogg"/>
+
+    <model
+        _Action="Add"
+        _SelectorKeys="id"
+        id="greenleaves"
+        file="data\music\cinematics\greenleaves.ogg"/>
+
+    <model
+        _Action="Add"
+        _SelectorKeys="id"
+        id="nochnoi"
+        file="data\music\cinematics\nochnoi.ogg"/>
+
+    <model
+        _Action="Add"
+        _SelectorKeys="id"
+        id="Promise"
+        file="data\music\cinematics\promise.ogg"/>
+
+    <model
+        _Action="Add"
+        _SelectorKeys="id"
+        id="Tiamat"
+        file="data\music\cinematics\Tiamat.ogg"/>
+
+    <model
+        _Action="Add"
+        _SelectorKeys="id"
+        id="ToastTo"
+        file="data\music\cinematics\ToastTo.ogg"/>
+
+    <model
+        _Action="Add"
+        _SelectorKeys="id"
+        id="PromiseGuitar"
+        file="data\music\cinematics\PromiseGuitar.ogg"/>
+
+    <model
+        _Action="Add"
+        _SelectorKeys="id"
+        id="Region5Intro"
+        file="data\music\cinematics\region5.ogg"/>
+
+    <model
+        _Action="Add"
+        _SelectorKeys="id"
+        id="SpecEndSong"
+        file="data\music\cinematics\SpecEndSong.ogg"/>
+
+    <model
+        _Action="Add"
+        _SelectorKeys="id"
+        id="Silentium"
+        file="data\music\cinematics\Silentium.ogg"/>
+
+    <model
+        _Action="Add"
+        _SelectorKeys="id"
+        id="Cemetery1"
+        file="data\music\cinematics\cemetery1.ogg"/>
+</Music>

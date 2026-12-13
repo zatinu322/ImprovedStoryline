@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="windows-1251" standalone="yes" ?>
+
+<Prefabs>
+    <Node
+        _Action="Modify"
+        _ParentXPath="Node[@name='GlobalMapWnd']"
+        _SelectorKeys="name"
+        name="r1m6_ico"
+        org="1176.000 458.000 96.000 96.000"
+        order="10"/>
+
+    <Node
+        _Action="Modify"
+        _ParentXPath="Node[@name='GlobalMapWnd']"
+        _SelectorKeys="name"
+        name="r1m5_ico"
+        org="1320.000 608.000 96.000 96.000"
+        order="10"/>
+</Prefabs>

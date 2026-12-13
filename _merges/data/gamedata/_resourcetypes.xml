@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="windows-1251" standalone="yes" ?>
+
+<ResourceTypes>
+    <Type
+        _Action="Add"
+        _ParentXPath="Type[@Name='QUEST_ITEM']"
+        _SelectorKeys="Name"
+        Name="QUEST_CHEHLY_BOX"/>
+
+    <Type
+        _Action="Add"
+        _ParentXPath="Type[@Name='QUEST_ITEM']"
+        _SelectorKeys="Name"
+        Name="QUEST_MAGIC_THING3"/>
+
+    <Type
+        _Action="Add"
+        _ParentXPath="Type[@Name='QUEST_ITEM']"
+        _SelectorKeys="Name"
+        Name="QUEST_MAGIC_THING4"/>
+
+    <Type
+        _Action="Add"
+        _ParentXPath="Type[@Name='QUEST_ITEM']"
+        _SelectorKeys="Name"
+        Name="POPYT4IK"/>
+
+    <Type
+        _Action="Add"
+        _ParentXPath="Type[@Name='QUEST_ITEM']"
+        _SelectorKeys="Name"
+        Name="QUEST_LABELLE_SCRAP"/>
+</ResourceTypes>

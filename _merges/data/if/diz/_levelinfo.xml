@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="windows-1251" standalone="yes" ?>
+
+<LevelInfoResource>
+    <LevelInfo
+        _Action="Modify"
+        _SelectorKeys="name"
+        name="mainmenu"
+        splashes="data\if\ico\Splashes\mainmenu.dds"/>
+
+    <LevelInfo
+        _Action="Modify"
+        _SelectorKeys="name"
+        name="r1m4"
+        musicBlocks="r1_4"/>
+
+    <LevelInfo
+        _Action="Add"
+        _SelectorKeys="name"
+        name="r1m5"
+        file="data\maps\r1m5.ssl"
+        fullName="Горы Мудрецов"
+        diz0=""
+        diz1=""
+        north="0 0 1"
+        image0="data\if\map\r1m5.dds"
+        image1="data\if\ico\GlobalMap\r1m5.dds"
+        splashes="data\if\ico\Splashes\r1m5.dds"
+        musicBlocks="r5_2"/>
+
+    <LevelInfo
+        _Action="Add"
+        _SelectorKeys="name"
+        name="r1m6"
+        file="data\maps\r1m6.ssl"
+        fullName="Лиденклауд"
+        diz0=""
+        diz1=""
+        north="0 0 1"
+        image0="data\if\map\r1m6.dds"
+        image1="data\if\ico\GlobalMap\r1m6.dds"
+        splashes="data\if\ico\Splashes\r1m6.dds"
+        musicBlocks="r5_2"/>
+
+    <LevelInfo
+        _Action="Add"
+        _SelectorKeys="name"
+        name="r1m7"
+        file="data\maps\r1m7.ssl"
+        fullName="Лабиринт Мудрецов"
+        diz0=""
+        diz1=""
+        north="0 0 1"
+        image0="data\if\map\r1m7.dds"
+        image1="data\if\ico\GlobalMap\r1m6.dds"
+        splashes="data\if\ico\Splashes\r1m7.dds"
+        musicBlocks="r5_2"/>
+
+    <LevelInfo
+        _Action="Add"
+        _SelectorKeys="name"
+        name="r2m1_bossfight"
+        file="data\maps\r2m1_bossfight.ssl"
+        fullName="Либриум"
+        diz0=""
+        diz1=""
+        north="0 0 1"
+        image0="data\if\map\r2m1.dds"
+        image1="data\if\ico\GlobalMap\r2m1.dds"
+        splashes="data\if\ico\Splashes\paris.dds"
+        musicBlocks="r2_1 r2_2"/>
+</LevelInfoResource>

@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="windows-1251" standalone="yes" ?>
+
+<Prototypes>
+    <!-- Community Remaster balance changes -->
+    <Prototype
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="firing_range_guns"
+        ModelFile="gadget_02"/>
+
+    <Prototype
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="additional_stability"
+        Modifications="CHASSIS MaxHealth += 50"/>
+
+    <Prototype
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="add_stability_and_speed"
+        Modifications="CHASSIS MaxHealth += 75; CABIN MaxSpeed 20"/>
+
+    <Prototype
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="add_torque_and_stability"
+        Modifications="CABIN MaxTorque 15; CHASSIS MaxHealth += 100"/>
+
+    <Prototype
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="additional_fuel_tank2_add_damage_guns"
+        Modifications="CHASSIS MaxFuel 75; CHASSIS MaxHealth += 125"/>
+
+    <!-- Improved Storyline -->
+    <Prototype
+        _Action="Add"
+        _SelectorKeys="Name"
+        Name="additional_durability3"
+        Class="Gadget"
+        ResourceType="GADGET_COMMON"
+        Price="99000"
+        Modifications="CABIN MaxDurability 30; BASKET MaxDurability 30"
+        ModelFile="gadget_05"
+        SkinNum="1"/>
+
+    <Prototype
+        _Action="Add"
+        _SelectorKeys="Name"
+        Name="add_stability_and_speed2"
+        Class="Gadget"
+        ResourceType="GADGET_COMMON"
+        Price="160720"
+        Modifications="CHASSIS MaxHealth += 150; CABIN MaxSpeed 35"
+        ModelFile="gadget_08"
+        SkinNum="2"/>
+</Prototypes>

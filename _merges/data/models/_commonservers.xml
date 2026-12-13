@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="windows-1251" standalone="yes" ?>
+
+<Servers>
+    <Item
+        _Action="Add"
+        _ParentXPath="ParticlesServer"
+        _SelectorKeys="id"
+        id="PS_SNOW_WEATHER_R1M5"
+        file="data\Effects\Other\snow_wheather_r1m5.psys"/>
+
+    <Item
+        _Action="Add"
+        _ParentXPath="MusicServer"
+        _SelectorKeys="id"
+        id="LaBelleTown"/>
+
+    <Item
+        _Action="Add"
+        _ParentXPath="MusicServer"
+        _SelectorKeys="id"
+        id="shlyapalinka"/>
+
+    <Item
+        _Action="Add"
+        _ParentXPath="MusicServer"
+        _SelectorKeys="id"
+        id="r5_2_driving"/>
+
+    <Item
+        _Action="Add"
+        _ParentXPath="MusicServer"
+        _SelectorKeys="id"
+        id="r5_2_alarm"/>
+
+    <Item
+        _Action="Add"
+        _ParentXPath="MusicServer"
+        _SelectorKeys="id"
+        id="r5_2_battle"/>
+
+    <Item
+        _Action="Add"
+        _ParentXPath="MusicServer"
+        _SelectorKeys="id"
+        id="IntenseDialogue05"/>
+
+    <Item
+        _Action="Add"
+        _ParentXPath="MusicServer"
+        _SelectorKeys="id"
+        id="foreverandone"/>
+
+    <Item
+        _Action="Add"
+        _ParentXPath="MusicServer"
+        _SelectorKeys="id"
+        id="greenleaves"/>
+
+    <Item
+        _Action="Add"
+        _ParentXPath="MusicServer"
+        _SelectorKeys="id"
+        id="nochnoi"/>
+
+    <Item
+        _Action="Add"
+        _ParentXPath="MusicServer"
+        _SelectorKeys="id"
+        id="Promise"/>
+
+    <Item
+        _Action="Add"
+        _ParentXPath="MusicServer"
+        _SelectorKeys="id"
+        id="Tiamat"/>
+
+    <Item
+        _Action="Add"
+        _ParentXPath="MusicServer"
+        _SelectorKeys="id"
+        id="ToastTo"/>
+
+    <Item
+        _Action="Add"
+        _ParentXPath="MusicServer"
+        _SelectorKeys="id"
+        id="PromiseGuitar"/>
+
+    <Item
+        _Action="Add"
+        _ParentXPath="MusicServer"
+        _SelectorKeys="id"
+        id="Region5Intro"/>
+
+    <Item
+        _Action="Add"
+        _ParentXPath="MusicServer"
+        _SelectorKeys="id"
+        id="QuietDialogue05"/>
+
+    <Item
+        _Action="Add"
+        _ParentXPath="MusicServer"
+        _SelectorKeys="id"
+        id="SpecEndSong"/>
+
+    <Item
+        _Action="Add"
+        _ParentXPath="MusicServer"
+        _SelectorKeys="id"
+        id="Silentium"/>
+
+    <Item
+        _Action="Add"
+        _ParentXPath="MusicServer"
+        _SelectorKeys="id"
+        id="Cemetery1"/>
+</Servers>

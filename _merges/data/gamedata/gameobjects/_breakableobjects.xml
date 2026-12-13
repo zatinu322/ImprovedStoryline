@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="windows-1251" standalone="yes" ?>
+
+<Prototypes>
+    <Prototype
+        _Action="Add"
+        _SelectorKeys="Name"
+        Name="Breakable_Dub1snow"
+        Class="BreakableObject"
+        EffectType="WOOD"
+        DestroyEffectType="CRASHTREE"
+        ModelFile="dub1snow"
+        CriticalHitEnergy="5000"
+        Size="1 24.5 1"
+        Destroyable="0"
+        Mass="300"
+        BreakEffect="ET_PS_BREAKTREE"
+        IntersectionRadius="1.4"/>
+
+    <Prototype
+        _Action="Add"
+        _SelectorKeys="Name"
+        Name="Breakable_Dub2snow"
+        Class="BreakableObject"
+        EffectType="WOOD"
+        DestroyEffectType="CRASHTREE"
+        ModelFile="dub2snow"
+        CriticalHitEnergy="5000"
+        Size="1 34.3 1"
+        Destroyable="0"
+        Mass="300"
+        BreakEffect="ET_PS_BREAKTREE"
+        IntersectionRadius="1.4"/>
+
+    <Prototype
+        _Action="Add"
+        _SelectorKeys="Name"
+        Name="Breakable_Dub3snow"
+        Class="BreakableObject"
+        EffectType="WOOD"
+        DestroyEffectType="CRASHTREE"
+        ModelFile="dub3snow"
+        CriticalHitEnergy="5000"
+        Size="1 28.7 1"
+        Destroyable="0"
+        Mass="300"
+        BreakEffect="ET_PS_BREAKTREE"
+        IntersectionRadius="1.4"/>
+
+    <Prototype
+        _Action="Add"
+        _SelectorKeys="Name"
+        Name="Breakable_Elka1snow"
+        Class="BreakableObject"
+        EffectType="WOOD"
+        DestroyEffectType="CRASHTREE"
+        ModelFile="elka1snow"
+        CriticalHitEnergy="5000"
+        Size=".5 27.4 .5"
+        Destroyable="0"
+        Mass="300"
+        BreakEffect="ET_PS_BREAKTREE"
+        IntersectionRadius="0.7"/>
+
+    <Prototype
+        _Action="Add"
+        _SelectorKeys="Name"
+        Name="Breakable_Elka2snow"
+        Class="BreakableObject"
+        EffectType="WOOD"
+        DestroyEffectType="CRASHTREE"
+        ModelFile="elka2snow"
+        CriticalHitEnergy="5000"
+        Size="1 35.8 2.5"
+        Destroyable="0"
+        Mass="300"
+        BreakEffect="ET_PS_BREAKTREE"
+        IntersectionRadius="2.1"/>
+
+    <Prototype
+        _Action="Add"
+        _SelectorKeys="Name"
+        Name="Breakable_Elka3snow"
+        Class="BreakableObject"
+        EffectType="WOOD"
+        DestroyEffectType="CRASHTREE"
+        ModelFile="elka3snow"
+        CriticalHitEnergy="5000"
+        Size="2 24.5 2"
+        Destroyable="0"
+        Mass="300"
+        BreakEffect="ET_PS_BREAKTREE"
+        IntersectionRadius="3.3"/>
+
+    <Prototype
+        _Action="Add"
+        _SelectorKeys="Name"
+        Name="Breakable_Listvenoe2snow"
+        Class="BreakableObject"
+        EffectType="WOOD"
+        DestroyEffectType="CRASHTREE"
+        ModelFile="listvenoe2snow"
+        CriticalHitEnergy="8000"
+        Size="1 22.1 1"
+        Destroyable="0"
+        Mass="300"
+        BreakEffect="ET_PS_BREAKTREE"
+        IntersectionRadius="2.4"/>
+
+    <Prototype
+        _Action="Add"
+        _SelectorKeys="Name"
+        Name="Breakable_Listvenoe3snow"
+        Class="BreakableObject"
+        EffectType="WOOD"
+        DestroyEffectType="CRASHTREE"
+        ModelFile="listvenoe3snow"
+        CriticalHitEnergy="8000"
+        Size="2 18 1"
+        Destroyable="0"
+        Mass="300"
+        BreakEffect="ET_PS_BREAKTREE"
+        IntersectionRadius="3.0"/>
+</Prototypes>

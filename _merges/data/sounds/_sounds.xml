@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="windows-1251" standalone="yes" ?>
+
+<sounds>
+    <model
+        _Action="Add"
+        _SelectorKeys="id"
+        id="S_SNOW"
+        file="data\sounds\weather\snow_ambient.ogg"
+        group="WEATHER"/>
+
+    <model
+        _Action="Add"
+        _SelectorKeys="id"
+        id="S_LOCOMOTIVE01"
+        file="data\sounds\cinematicsound\locomotive.wav"
+        group="LOCOMOTIVE"/>
+</sounds>

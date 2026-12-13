@@ -1,0 +1,238 @@
+<?xml version="1.0" encoding="windows-1251" standalone="yes" ?>
+
+<Servers>
+    <Item
+        _Action="Modify"
+        _ParentXPath="AnimatedModelsServer"
+        _SelectorKeys="id"
+        id="sml1Cab01"
+        params="skins: 0 1 2 4 7 8 10 13 14 15 16;"/>
+
+    <Item
+        _Action="Modify"
+        _ParentXPath="AnimatedModelsServer"
+        _SelectorKeys="id"
+        id="sml2Cab01"
+        params="skins: 0 1 2 4 7 8 10 13 14 15 16;"/>
+
+    <Item
+        _Action="Modify"
+        _ParentXPath="AnimatedModelsServer"
+        _SelectorKeys="id"
+        id="sml2Cab01_formula"
+        params="skins: 0 1 2 4 7 8 10 13 14 15 16;"/>
+
+    <Item
+        _Action="Modify"
+        _ParentXPath="AnimatedModelsServer"
+        _SelectorKeys="id"
+        id="sml3Cab01"
+        params="skins: 0 1 2 4 7 8 10 13 14 15 16;"/>
+
+    <Item
+        _Action="Modify"
+        _ParentXPath="AnimatedModelsServer"
+        _SelectorKeys="id"
+        id="bugCab01"
+        params="skins: 0 1 2 4 7 8 10 13 14 15 16;"/>
+
+    <Item
+        _Action="Modify"
+        _ParentXPath="AnimatedModelsServer"
+        _SelectorKeys="id"
+        id="bugCab02"
+        params="skins: 0 1 2 4 7 8 10 13 14 15 16;"/>
+
+    <Item
+        _Action="Modify"
+        _ParentXPath="AnimatedModelsServer"
+        _SelectorKeys="id"
+        id="bugCab03"
+        params="skins: 0 1 2 4 7 8 10 13 14 15 16;"/>
+
+    <Item
+        _Action="Modify"
+        _ParentXPath="AnimatedModelsServer"
+        _SelectorKeys="id"
+        id="bugCargo01"
+        params="skins: 0 1 2 4 7 8 10 13 14 15 16;"/>
+
+    <Item
+        _Action="Modify"
+        _ParentXPath="AnimatedModelsServer"
+        _SelectorKeys="id"
+        id="bugCargo02"
+        params="skins: 0 1 2 4 7 8 10 13 14 15 16;"/>
+
+    <Item
+        _Action="Modify"
+        _ParentXPath="AnimatedModelsServer"
+        _SelectorKeys="id"
+        id="bugCargo03"
+        params="skins: 0 1 2 4 7 8 10 13 14 15 16;"/>
+
+    <Item
+        _Action="Modify"
+        _ParentXPath="AnimatedModelsServer"
+        _SelectorKeys="id"
+        id="uralCab01"
+        params="skins: 0 1 2 4 7 8 10 13 14 15 16;"/>
+
+    <Item
+        _Action="Modify"
+        _ParentXPath="AnimatedModelsServer"
+        _SelectorKeys="id"
+        id="uralCab02"
+        params="skins: 0 1 2 4 7 8 10 13 14 15 16;"/>
+
+    <Item
+        _Action="Modify"
+        _ParentXPath="AnimatedModelsServer"
+        _SelectorKeys="id"
+        id="uralCab03"
+        params="skins: 0 1 2 4 7 8 10 13 14 15 16;"/>
+
+    <Item
+        _Action="Modify"
+        _ParentXPath="AnimatedModelsServer"
+        _SelectorKeys="id"
+        id="uralCab04"
+        params="skins: 0 1 2 4 7 8 10 13 14 15 16;"/>
+
+    <Item
+        _Action="Modify"
+        _ParentXPath="AnimatedModelsServer"
+        _SelectorKeys="id"
+        id="uralCab05"
+        params="skins: 0 1 2 4 7 8 10 13 14 15 16;"/>
+
+    <Item
+        _Action="Modify"
+        _ParentXPath="AnimatedModelsServer"
+        _SelectorKeys="id"
+        id="uralCargo01"
+        params="skins: 0 1 2 4 7 8 10 13 14 15 16;"/>
+
+    <Item
+        _Action="Modify"
+        _ParentXPath="AnimatedModelsServer"
+        _SelectorKeys="id"
+        id="uralCargo02"
+        params="skins: 0 1 2 4 7 8 10 13 14 15 16;"/>
+
+    <Item
+        _Action="Modify"
+        _ParentXPath="AnimatedModelsServer"
+        _SelectorKeys="id"
+        id="uralCargo03"
+        params="skins: 0 1 2 4 7 8 10 13 14 15 16;"/>
+
+    <Item
+        _Action="Modify"
+        _ParentXPath="AnimatedModelsServer"
+        _SelectorKeys="id"
+        id="uralCargo04"
+        params="skins: 0 1 2 4 7 8 10 13 14 15 16;"/>
+
+    <Item
+        _Action="Modify"
+        _ParentXPath="AnimatedModelsServer"
+        _SelectorKeys="id"
+        id="uralCargo05"
+        params="skins: 0 1 2 4 7 8 10 13 14 15 16;"/>
+
+    <Item
+        _Action="Modify"
+        _ParentXPath="AnimatedModelsServer"
+        _SelectorKeys="id"
+        id="molokovozCab01"
+        params="skins: 0 1 2 4 7 8 10 13 14 15 16;"/>
+
+    <Item
+        _Action="Modify"
+        _ParentXPath="AnimatedModelsServer"
+        _SelectorKeys="id"
+        id="molokovozCab02"
+        params="skins: 0 1 2 4 7 8 10 13 14 15 16;"/>
+
+    <Item
+        _Action="Modify"
+        _ParentXPath="AnimatedModelsServer"
+        _SelectorKeys="id"
+        id="molokovozCab03"
+        params="skins: 0 1 2 4 7 8 10 13 14 15 16;"/>
+
+    <Item
+        _Action="Modify"
+        _ParentXPath="AnimatedModelsServer"
+        _SelectorKeys="id"
+        id="molokovozCargo01"
+        params="skins: 0 1 2 4 7 8 10 13 14 15 16;"/>
+
+    <Item
+        _Action="Modify"
+        _ParentXPath="AnimatedModelsServer"
+        _SelectorKeys="id"
+        id="molokovozCargo02"
+        params="skins: 0 1 2 4 7 8 10 13 14 15 16;"/>
+
+    <Item
+        _Action="Modify"
+        _ParentXPath="AnimatedModelsServer"
+        _SelectorKeys="id"
+        id="molokovozCargo03"
+        params="skins: 0 1 2 4 7 8 10 13 14 15 16;"/>
+
+    <Item
+        _Action="Modify"
+        _ParentXPath="AnimatedModelsServer"
+        _SelectorKeys="id"
+        id="molokovozCargo04"
+        params="skins: 0 1 2 4 7 8 10 13 14 15 16;"/>
+
+    <Item
+        _Action="Add"
+        _ParentXPath="AnimatedModelsServer"
+        _SelectorKeys="id"
+        id="molokovozSus_f_r"
+        file="data\models\AnimModels.xml"/>
+
+    <Item
+        _Action="Add"
+        _ParentXPath="AnimatedModelsServer"
+        _SelectorKeys="id"
+        id="molokovozSus_f_l"
+        file="data\models\AnimModels.xml"/>
+
+    <Item
+        _Action="Add"
+        _ParentXPath="AnimatedModelsServer"
+        _SelectorKeys="id"
+        id="molokovozSus_r_r"
+        file="data\models\AnimModels.xml"/>
+
+    <Item
+        _Action="Add"
+        _ParentXPath="AnimatedModelsServer"
+        _SelectorKeys="id"
+        id="molokovozSus_r_l"
+        file="data\models\AnimModels.xml"/>
+
+    <Item
+        _Action="Remove"
+        _ParentXPath="AnimatedModelsServer"
+        _SelectorKeys="id"
+        id="molokovozSusp01l"/>
+
+    <Item
+        _Action="Remove"
+        _ParentXPath="AnimatedModelsServer"
+        _SelectorKeys="id"
+        id="molokovozSusp01r"/>
+
+    <Item
+        _Action="Remove"
+        _ParentXPath="AnimatedModelsServer"
+        _SelectorKeys="id"
+        id="molokovozSusp02"/>
+</Servers>

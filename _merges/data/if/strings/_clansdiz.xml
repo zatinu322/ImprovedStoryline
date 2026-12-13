@@ -1,0 +1,321 @@
+<?xml version="1.0" encoding="windows-1251" standalone="yes" ?>
+
+<resource>
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="Belong_1005_diz"
+        value="Кочевой клан мародёров и убийц. Подолгу не задерживаются на одном месте и постоянно перемещаются по миру небольшими группами, устраивая засады и сжигая мелкие деревни."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="Belong_1010"
+        value="Торговцы Северного Пути"/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="Belong_1023_diz"
+        value="Коренные жители Вахата, которые пытаются восстановить то, что разрушила долгая война. Но почему-то им никак не удается завершить начатое…"/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="Belong_1030_diz"
+        value="Таинственная раса пришельцев из далёкого космоса, чей летательный аппарат был сбит силами обороны Земли. Их мотивы и цели остаются неизвестными и поныне."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="Belong_1080"
+        value="Заправщики"/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="Belong_1080_abb"
+        value="Заправщик"/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="Belong_1080_diz"
+        value="Никто и никогда не нападает на заправщиков: ни бандиты, ни воинственные группировки, ни свободные исследователи. Это главное правило. А взамен заправщики хранят нейтралитет и обслуживают каждого, вне зависимости от его принадлежности и поступков."/>
+
+    <string
+        _Action="Add"
+        _SelectorKeys="id"
+        id="Belong_1083"
+        value="Антимилитаристы"/>
+
+    <string
+        _Action="Add"
+        _SelectorKeys="id"
+        id="Belong_1083_abb"
+        value="АМ"/>
+
+    <string
+        _Action="Add"
+        _SelectorKeys="id"
+        id="Belong_1083_diz"
+        value="Граждане СНГ, которые хотят прекратить войну с АР с минимальными жертвами."/>
+
+    <string
+        _Action="Add"
+        _SelectorKeys="id"
+        id="Belong_1088"
+        value="Обитатели Лиденклауда"/>
+
+    <string
+        _Action="Add"
+        _SelectorKeys="id"
+        id="Belong_1088_abb"
+        value="ОЛ"/>
+
+    <string
+        _Action="Add"
+        _SelectorKeys="id"
+        id="Belong_1088_diz"
+        value="Люди, живущие в Лиденклауде. В последнее время ведут борьбу за выживание с Адептами Красного Факела."/>
+
+    <string
+        _Action="Add"
+        _SelectorKeys="id"
+        id="Belong_1089"
+        value="Адепты Красного Факела"/>
+
+    <string
+        _Action="Add"
+        _SelectorKeys="id"
+        id="Belong_1089_abb"
+        value="АКФ"/>
+
+    <string
+        _Action="Add"
+        _SelectorKeys="id"
+        id="Belong_1089_diz"
+        value="Таинственные наёмники, прибывшие из ледяной мглы с одной лишь целью - уничтожить местных жителей Лиденклауда. Их цели и мотивация неизвестны."/>
+
+    <string
+        _Action="Add"
+        _SelectorKeys="id"
+        id="Belong_1090"
+        value="Мудрецы"/>
+
+    <string
+        _Action="Add"
+        _SelectorKeys="id"
+        id="Belong_1090_abb"
+        value="Мудрец"/>
+
+    <string
+        _Action="Add"
+        _SelectorKeys="id"
+        id="Belong_1090_diz"
+        value="Жители холодных и заснеженных гор, обладающие тайными знаниями, которыми делятся только с самым ограниченным кругом людей. Для того, чтобы завоевать их доверие, придётся попотеть."/>
+
+    <string
+        _Action="Add"
+        _SelectorKeys="id"
+        id="Belong_1092"
+        value="Отшельники"/>
+
+    <string
+        _Action="Add"
+        _SelectorKeys="id"
+        id="Belong_1092_abb"
+        value="Отшельник"/>
+
+    <string
+        _Action="Add"
+        _SelectorKeys="id"
+        id="Belong_1092_diz"
+        value="Таинственный культ, нападающий на мирных жителей в Горах Мудрецов."/>
+
+    <string
+        _Action="Add"
+        _SelectorKeys="id"
+        id="Belong_1031"
+        value="Альфаран"/>
+
+    <string
+        _Action="Add"
+        _SelectorKeys="id"
+        id="Belong_1031_abb"
+        value="Альфа"/>
+
+    <string
+        _Action="Add"
+        _SelectorKeys="id"
+        id="Belong_1032"
+        value="Археологи"/>
+
+    <string
+        _Action="Add"
+        _SelectorKeys="id"
+        id="Belong_1032_abb"
+        value="Археолог"/>
+
+    <string
+        _Action="Add"
+        _SelectorKeys="id"
+        id="Belong_1033"
+        value="Инженер-нефтегонщик"/>
+
+    <string
+        _Action="Add"
+        _SelectorKeys="id"
+        id="Belong_1033_abb"
+        value="ПЖ"/>
+
+    <string
+        _Action="Add"
+        _SelectorKeys="id"
+        id="Belong_1034"
+        value="Жрец Улука"/>
+
+    <string
+        _Action="Add"
+        _SelectorKeys="id"
+        id="Belong_1034_abb"
+        value="ДЖ"/>
+
+    <string
+        _Action="Add"
+        _SelectorKeys="id"
+        id="Belong_1035"
+        value="Южный"/>
+
+    <string
+        _Action="Add"
+        _SelectorKeys="id"
+        id="Belong_1035_abb"
+        value="Бродяга"/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="Belong_1044"
+        value="Бригада"/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="Belong_1044_abb"
+        value="Бригада"/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="Belong_1045"
+        value="Мэр Минина"/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="Belong_1046"
+        value="Незнакомец из тоннеля"/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="Belong_1047"
+        value="Нефтяная вышка"/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="Belong_1048"
+        value="Алый Рассвет"/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="Belong_1049"
+        value="Оракул"/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="Belong_1051"
+        value="Машины революционеров"/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="Belong_1063"
+        value="Город Хайдаут"/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="Belong_1064"
+        value="Беженцы из Улука"/>
+
+    <string
+        _Action="Add"
+        _SelectorKeys="id"
+        id="Belong_1084"
+        value="Рыбацкий склад"/>
+
+    <string
+        _Action="Add"
+        _SelectorKeys="id"
+        id="Belong_1084_abb"
+        value="Рыбак"/>
+
+    <string
+        _Action="Add"
+        _SelectorKeys="id"
+        id="Belong_1085"
+        value="Рыбацкие деревни"/>
+
+    <string
+        _Action="Add"
+        _SelectorKeys="id"
+        id="Belong_1085_abb"
+        value="Рыбак"/>
+
+    <string
+        _Action="Add"
+        _SelectorKeys="id"
+        id="Belong_1091"
+        value="Город Кейтберг"/>
+
+    <string
+        _Action="Add"
+        _SelectorKeys="id"
+        id="Belong_1091_abb"
+        value="АКФ"/>
+
+    <string
+        _Action="Add"
+        _SelectorKeys="id"
+        id="Belong_1093"
+        value="Тихомир"/>
+
+    <string
+        _Action="Add"
+        _SelectorKeys="id"
+        id="Belong_1093_abb"
+        value="Отшельник"/>
+
+    <string
+        _Action="Add"
+        _SelectorKeys="id"
+        id="Belong_1094"
+        value="Сектант"/>
+
+    <string
+        _Action="Add"
+        _SelectorKeys="id"
+        id="Belong_1094_abb"
+        value="АМ"/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="Belong_1024_diz"
+        value="Коренные жители Вахата."/>
+</resource>

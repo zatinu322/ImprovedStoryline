@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="windows-1251" standalone="yes" ?>
+
+<LevelInfoResource>
+    <LevelInfo
+        _Action="Modify"
+        _SelectorKeys="name"
+        name="mainmenu"
+        splashes="data\if\ico_hd\Splashes\mainmenu.dds"/>
+
+    <LevelInfo
+        _Action="Modify"
+        _SelectorKeys="name"
+        name="r1m5"
+        splashes="data\if\ico_hd\Splashes\r1m5.dds"/>
+
+    <LevelInfo
+        _Action="Modify"
+        _SelectorKeys="name"
+        name="r1m6"
+        splashes="data\if\ico_hd\Splashes\r1m6.dds"/>
+
+    <LevelInfo
+        _Action="Modify"
+        _SelectorKeys="name"
+        name="r1m7"
+        splashes="data\if\ico_hd\Splashes\r1m7.dds"/>
+
+    <LevelInfo
+        _Action="Modify"
+        _SelectorKeys="name"
+        name="r2m1_bossfight"
+        splashes="data\if\ico_hd\Splashes\paris.dds"/>
+</LevelInfoResource>

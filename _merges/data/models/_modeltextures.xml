@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="windows-1251" standalone="yes" ?>
+
+<Textures>
+    <file
+        _Action="Add"
+        _SelectorKeys="name"
+        name="ChME3_TEX.dds"
+        path="data\models\buildings\region1\ChME3_TEX.dds"/>
+
+    <file
+        _Action="Add"
+        _SelectorKeys="name"
+        name="seedbad_tomato_snow.dds"
+        path="data\models\textures\nature\region1\seedbad_tomato_snow.dds"/>
+</Textures>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="windows-1251" standalone="yes" ?>
+
+<Prefabs>
+    <Node
+        _Action="Modify"
+        _ParentXPath="Node[@name='wndPlayerMoney']"
+        _SelectorKeys="name"
+        name="wndValue"
+        textColor="FFA0A0A0"/>
+</Prefabs>

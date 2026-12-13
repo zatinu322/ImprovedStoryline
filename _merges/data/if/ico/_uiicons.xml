@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="windows-1251" standalone="yes" ?>
+
+<GuiResourceInfo>
+    <Item
+        _Action="Add"
+        _SelectorKeys="file"
+        file="data\maps\r2m1_bossfight\icons.xml"
+        loadType="AT_LEVEL_START"
+        level="r2m1_bossfight"/>
+
+    <Item
+        _Action="Add"
+        _SelectorKeys="file"
+        file="data\maps\r1m5\icons.xml"
+        loadType="AT_LEVEL_START"
+        level="r1m5"/>
+
+    <Item
+        _Action="Add"
+        _SelectorKeys="file"
+        file="data\maps\r1m6\icons.xml"
+        loadType="AT_LEVEL_START"
+        level="r1m6"/>
+
+    <Item
+        _Action="Add"
+        _SelectorKeys="file"
+        file="data\maps\r1m7\icons.xml"
+        loadType="AT_LEVEL_START"
+        level="r1m7"/>
+</GuiResourceInfo>

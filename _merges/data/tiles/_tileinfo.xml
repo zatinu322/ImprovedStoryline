@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="windows-1251" standalone="yes" ?>
+
+<TileSetName>
+    <type
+        _Action="Add"
+        _ParentXPath="LandTypes[@name='Типы почвы']"
+        _SelectorKeys="name"
+        name="snow_ground1"
+        passmask="0"
+        alphaset="mask"
+        priority="9">
+        <tile
+            file="region1\snow_ground1.dds"/>
+    </type>
+
+    <type
+        _Action="Add"
+        _ParentXPath="LandTypes[@name='Типы почвы']"
+        _SelectorKeys="name"
+        name="snow_ground2"
+        passmask="0"
+        alphaset="mask"
+        priority="9">
+        <tile
+            file="region1\snow_ground2.dds"/>
+    </type>
+
+    <type
+        _Action="Add"
+        _ParentXPath="LandTypes[@name='Типы почвы']"
+        _SelectorKeys="name"
+        name="snow_crag1"
+        passmask="0"
+        alphaset="mask"
+        priority="9">
+        <tile
+            file="region1\snow_crag1.dds"/>
+    </type>
+</TileSetName>

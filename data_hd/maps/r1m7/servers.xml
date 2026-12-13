@@ -1738,6 +1738,7 @@
 
 		<Item id="S_THUNDER" />
 		<Item id="S_RAIN" />
+        <Item id="S_SNOW" />
 
 		<!-- Starting -->
 
@@ -1891,7 +1892,9 @@
 		<Item id="S_CAR_BURNING_SMALL"/>
 		<Item id="S_CAR_BURNING"/>
 
-            <Item id="S_ENGINE_TANK_HIGH"/>
+        <Item id="S_ENGINE_TANK_HIGH"/>
+        <Item id="S_SHOOTING_ROBOTGUN_01"/>
+        <Item id="S_LOCOMOTIVE01" />
 
 	</SoundsServer>
 

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="windows-1251" standalone="yes" ?>
+
+<Credits>
+    <!-- TODO: добавить Dymfuuu в титры вместо этого -->
+    <Page
+        _Action="Modify"
+        _ParentXPath="Pages"
+        _SelectorKeys="id"
+        id="75"  
+        text="Руководитель отдела разработок||Иван Бунаков"/>
+</Credits>

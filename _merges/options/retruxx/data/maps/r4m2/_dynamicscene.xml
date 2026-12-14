@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="windows-1251" standalone="yes" ?>
+
+<DynamicScene>
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="Vragi2"
+        DropOutTimeOut="40.000"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="Vragi3"
+        DropOutTimeOut="40.000"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="Vragi4"
+        DropOutTimeOut="40.000"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="Vragi5"
+        DropOutTimeOut="40.000"/>
+</DynamicScene>

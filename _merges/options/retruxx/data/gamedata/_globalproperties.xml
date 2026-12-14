@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="windows-1251" standalone="yes" ?>
+
+<Properties>
+    <InfectionZones
+        _Action="Modify"
+        _Selector="InfectionZones"
+        ZoneRespawnTimeOutIncreaseCoeff="1.2"
+        ZoneDefaultFirstSpawnTime="40"/>
+</Properties>

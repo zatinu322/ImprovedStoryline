@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="windows-1251" standalone="yes" ?>
+
+<DynamicScene>
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="InfectionZone27"
+        DropOutTimeOut="40.000"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="InfectionZone23"
+        DropOutTimeOut="40.000"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="InfectionZone34"
+        DropOutTimeOut="40.000"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="InfectionZone97"
+        DropOutTimeOut="40.000"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="InfectionZone25"
+        DropOutTimeOut="40.000"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="InfectionZone6"
+        DropOutTimeOut="40.000"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="InfectionZone56"
+        DropOutTimeOut="40.000"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="InfectionZone58"
+        DropOutTimeOut="40.000"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="InfectionZone43"
+        DropOutTimeOut="40.000"/>
+</DynamicScene>

@@ -39,8 +39,8 @@ compatible_minor_versions: false
 compatible_patch_versions: false
 
 data_dirs:
-  - data
-  - data_hd
+  - data_merge
+  - data_hd_merge
 
 merge_instructions:
   - "_merges/merge_base.yaml"
@@ -76,3 +76,8 @@ optional_content:
     display_name: English Localization
     forced_option: True
     description: Full text-only localization of Improved Storyline.
+  - name: retruxx
+    display_name: retruxx compatibility layer
+    description: retruxx compatibility layer
+    merge_instructions:
+      - _merges/merge_retruxx.yaml

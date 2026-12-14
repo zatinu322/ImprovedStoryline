@@ -1,0 +1,74 @@
+- commands: _merges/options/retruxx/data/gamedata/_globalproperties.xml
+  targets: gamedata/globalproperties.xml
+
+- commands: _merges/options/retruxx/data/if/dialogs_16_9/_credits.xml
+  targets: if/dialogs_16_9/credits.xml
+
+- commands: _merges/options/retruxx/data/if/strings/_uidescription.xml
+  targets: if/strings/uidescription.xml
+
+- commands: _merges/options/retruxx/data/maps/mainmenu/_world.xml
+  targets: maps/mainmenu/world.xml
+
+- commands: _merges/options/retruxx/data/maps/r1m1/_dynamicscene.xml
+  targets: maps/r1m1/dynamicscene.xml
+
+- commands: _merges/options/retruxx/data/maps/r1m1/_world.xml
+  targets: maps/r1m1/world.xml
+
+- commands: _merges/options/retruxx/data/maps/r1m2/_dynamicscene.xml
+  targets: maps/r1m2/dynamicscene.xml
+
+- commands: _merges/options/retruxx/data/maps/r1m2/_world.xml
+  targets: maps/r1m2/world.xml
+
+- commands: _merges/options/retruxx/data/maps/r1m3/_dynamicscene.xml
+  targets: maps/r1m3/dynamicscene.xml
+
+- commands: _merges/options/retruxx/data/maps/r1m4/_dynamicscene.xml
+  targets: maps/r1m4/dynamicscene.xml
+
+- commands: _merges/options/retruxx/data/maps/r1m4/_world.xml
+  targets: maps/r1m4/world.xml
+
+- commands: _merges/options/retruxx/data/maps/r1m5/_dynamicscene.xml
+  targets: maps/r1m5/dynamicscene.xml
+
+- commands: _merges/options/retruxx/data/maps/r1m6/_dynamicscene.xml
+  targets: maps/r1m6/dynamicscene.xml
+
+- commands: _merges/options/retruxx/data/maps/r1m6/_world.xml
+  targets: maps/r1m6/world.xml
+
+- commands: _merges/options/retruxx/data/maps/r2m1/_dynamicscene.xml
+  targets: maps/r2m1/dynamicscene.xml
+
+- commands: _merges/options/retruxx/data/maps/r2m1/_world.xml
+  targets: maps/r2m1/world.xml
+
+- commands: _merges/options/retruxx/data/maps/r2m2/_dynamicscene.xml
+  targets: maps/r2m2/dynamicscene.xml
+
+- commands: _merges/options/retruxx/data/maps/r3m1/_dynamicscene.xml
+  targets: maps/r3m1/dynamicscene.xml
+
+- commands: _merges/options/retruxx/data/maps/r3m1/_world.xml
+  targets: maps/r3m1/world.xml
+
+- commands: _merges/options/retruxx/data/maps/r3m2/_dynamicscene.xml
+  targets: maps/r3m2/dynamicscene.xml
+
+- commands: _merges/options/retruxx/data/maps/r3m2/_world.xml
+  targets: maps/r3m2/world.xml
+
+- commands: _merges/options/retruxx/data/maps/r4m1/_dynamicscene.xml
+  targets: maps/r4m1/dynamicscene.xml
+
+- commands: _merges/options/retruxx/data/maps/r4m1/_world.xml
+  targets: maps/r4m1/world.xml
+
+- commands: _merges/options/retruxx/data/maps/r4m2/_dynamicscene.xml
+  targets: maps/r4m2/dynamicscene.xml
+
+- commands: _merges/options/retruxx/data/models/_animmodels.xml
+  targets: models/animmodels.xml

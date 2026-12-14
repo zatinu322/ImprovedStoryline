@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="windows-1251" standalone="yes" ?>
+
+<DynamicScene>
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="GadadZone1"
+        DropOutTimeOut="40.000"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="GadadZone2"
+        DropOutTimeOut="40.000"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="Bandit2"
+        DropOutTimeOut="40.000"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="Bandit1"
+        DropOutTimeOut="40.000"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="KefZone2"
+        DropOutTimeOut="40.000"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="KefZone1"
+        DropOutTimeOut="40.000"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="OilCityZone1"
+        DropOutTimeOut="40.000"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="AlihamZone1"
+        DropOutTimeOut="40.000"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="ZuhelZone1"
+        DropOutTimeOut="40.000"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="KazifZone1"
+        DropOutTimeOut="40.000"/>
+</DynamicScene>

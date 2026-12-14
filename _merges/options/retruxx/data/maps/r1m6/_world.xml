@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="windows-1251" standalone="yes" ?>
+
+<World>
+    <Node
+        _Action="Modify"
+        _SelectorKeys="name"
+        name="Object92378148"
+        CastShadow="true"/>
+
+    <Node
+        _Action="Modify"
+        _SelectorKeys="name"
+        name="Object92379053"
+        CastShadow="true"/>
+
+    <Node
+        _Action="Modify"
+        _SelectorKeys="name"
+        name="Object92379290"
+        CastShadow="true"/>
+
+    <Node
+        _Action="Modify"
+        _SelectorKeys="name"
+        name="Object92379292"
+        CastShadow="true"/>
+</World>

@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="windows-1251" standalone="yes" ?>
+
+<World>
+    <Node
+        _Action="Modify"
+        _SelectorKeys="name"
+        name="Object5076"
+        CastShadow="true"/>
+
+    <Node
+        _Action="Modify"
+        _SelectorKeys="name"
+        name="Object14453"
+        CastShadow="true"/>
+
+    <Node
+        _Action="Modify"
+        _SelectorKeys="name"
+        name="Object14454"
+        CastShadow="true"/>
+
+    <Node
+        _Action="Modify"
+        _SelectorKeys="name"
+        name="Object14455"
+        CastShadow="true"/>
+
+    <Node
+        _Action="Modify"
+        _SelectorKeys="name"
+        name="Object14513"
+        CastShadow="true"/>
+
+    <Node
+        _Action="Modify"
+        _SelectorKeys="name"
+        name="Object14514"
+        CastShadow="true"/>
+
+    <Node
+        _Action="Modify"
+        _SelectorKeys="name"
+        name="Object14515"
+        CastShadow="true"/>
+</World>

@@ -2202,7 +2202,8 @@
 		orgRel="1"
 		rot="0.0000 0.8278 0.0000 0.5610"
 		id="quay_g_line_m"
-		ndmAction="0" />
+		ndmAction="0"
+		CastShadow="true" />
 
 	<Node
 		name="Object994"
@@ -2211,7 +2212,8 @@
 		orgRel="1"
 		rot="0.0000 0.1887 0.0000 0.9820"
 		id="quay_g_round_line"
-		ndmAction="0" />
+		ndmAction="0"
+		CastShadow="true" />
 
 	<Node
 		name="Object995"
@@ -2258,7 +2260,8 @@
 		orgRel="1"
 		rot="0.0000 0.8315 0.0000 0.5556"
 		id="quay_g_line_m"
-		ndmAction="0" />
+		ndmAction="0"
+		CastShadow="true" />
 
 	<Node
 		name="Object1009"
@@ -2268,7 +2271,8 @@
 		rot="0.0000 0.1887 0.0000 0.9820"
 		scale="1.319 1.319 1.319"
 		id="quay_cube"
-		ndmAction="0" />
+		ndmAction="0"
+		CastShadow="true" />
 
 	<Node
 		name="Object1010"
@@ -2287,7 +2291,8 @@
 		rot="0.0000 0.1887 0.0000 0.9820"
 		scale="1.398 1.398 1.398"
 		id="quay_big_cube"
-		ndmAction="0" />
+		ndmAction="0"
+		CastShadow="true" />
 
 	<Node
 		name="Object1012"
@@ -2297,7 +2302,8 @@
 		rot="0.0000 0.1887 0.0000 0.9820"
 		scale="1.398 1.398 1.398"
 		id="quay_big_cube"
-		ndmAction="0" />
+		ndmAction="0"
+		CastShadow="true" />
 
 	<Node
 		name="Object1013"
@@ -2307,7 +2313,8 @@
 		rot="-0.0128 0.1882 -0.0664 0.9798"
 		scale="1.319 1.319 1.319"
 		id="quay_cube"
-		ndmAction="0" />
+		ndmAction="0"
+		CastShadow="true" />
 
 	<Node
 		name="Object1014"
@@ -2317,7 +2324,8 @@
 		rot="0.0000 0.1887 0.0000 0.9820"
 		scale="1.345 1.345 1.345"
 		id="quay_cube"
-		ndmAction="0" />
+		ndmAction="0"
+		CastShadow="true" />
 
 	<Node
 		name="Object1016"
@@ -2346,7 +2354,8 @@
 		rot="0.0000 0.1887 0.0000 0.9820"
 		scale="1.398 1.398 1.398"
 		id="quay_big_cube"
-		ndmAction="0" />
+		ndmAction="0"
+		CastShadow="true" />
 
 	<Node
 		name="Object1020"
@@ -2356,7 +2365,8 @@
 		rot="0.0000 0.1887 0.0000 0.9820"
 		scale="1.398 1.398 1.398"
 		id="quay_big_cube"
-		ndmAction="0" />
+		ndmAction="0"
+		CastShadow="true" />
 
 	<Node
 		name="Object1021"
@@ -2366,7 +2376,8 @@
 		rot="0.0000 0.1951 0.0000 0.9808"
 		scale="1.315 1.315 1.315"
 		id="quay_big_cube"
-		ndmAction="0" />
+		ndmAction="0"
+		CastShadow="true" />
 
 	<Node
 		name="Object1022"
@@ -2376,7 +2387,8 @@
 		rot="0.0000 0.1887 0.0000 0.9820"
 		scale="1.315 1.315 1.315"
 		id="quay_big_cube"
-		ndmAction="0" />
+		ndmAction="0"
+		CastShadow="true" />
 
 	<Node
 		name="Object1024"
@@ -2386,7 +2398,8 @@
 		rot="0.0000 0.1887 0.0000 0.9820"
 		scale="1.398 1.398 1.398"
 		id="quay_big_cube"
-		ndmAction="0" />
+		ndmAction="0"
+		CastShadow="true" />
 
 	<Node
 		name="Object1025"
@@ -2396,7 +2409,8 @@
 		rot="0.0000 0.1887 0.0000 0.9820"
 		scale="1.398 1.398 1.398"
 		id="quay_big_cube"
-		ndmAction="0" />
+		ndmAction="0"
+		CastShadow="true" />
 
 	<Node
 		name="Object1026"
@@ -2406,7 +2420,8 @@
 		rot="0.0000 0.1887 0.0000 0.9820"
 		scale="1.398 1.398 1.398"
 		id="quay_big_cube"
-		ndmAction="0" />
+		ndmAction="0"
+		CastShadow="true" />
 
 	<Node
 		name="Object1027"
@@ -2416,7 +2431,8 @@
 		rot="0.0000 0.1887 0.0000 0.9820"
 		scale="1.398 1.398 1.398"
 		id="quay_big_cube"
-		ndmAction="0" />
+		ndmAction="0"
+		CastShadow="true" />
 
 	<Node
 		name="Object1028"
@@ -2445,7 +2461,8 @@
 		rot="0.0000 0.1887 0.0000 0.9820"
 		scale="1.243 1.243 1.243"
 		id="hoisting_crane_1"
-		ndmAction="0" />
+		ndmAction="0"
+		CastShadow="true" />
 
 	<Node
 		name="Object1032"
@@ -2542,7 +2559,8 @@
 		rot="-0.0511 -0.2256 0.2147 0.9489"
 		scale="1.776 1.776 1.776"
 		id="quay_big_cube"
-		ndmAction="0" />
+		ndmAction="0"
+		CastShadow="true" />
 
 	<Node
 		name="Object1046"
@@ -2552,7 +2570,8 @@
 		rot="0.0000 -0.2313 0.0000 0.9729"
 		scale="1.776 1.776 1.776"
 		id="quay_big_cube"
-		ndmAction="0" />
+		ndmAction="0"
+		CastShadow="true" />
 
 	<Node
 		name="Object1048"
@@ -2562,7 +2581,8 @@
 		rot="-0.0511 -0.2256 0.2147 0.9489"
 		scale="1.776 1.776 1.776"
 		id="quay_big_cube"
-		ndmAction="0" />
+		ndmAction="0"
+		CastShadow="true" />
 
 	<Node
 		name="Object1049"
@@ -2572,7 +2592,8 @@
 		rot="0.0000 -0.2313 0.0000 0.9729"
 		scale="1.776 1.776 1.776"
 		id="quay_big_cube"
-		ndmAction="0" />
+		ndmAction="0"
+		CastShadow="true" />
 
 	<Node
 		name="Object1050"
@@ -2582,7 +2603,8 @@
 		rot="0.0000 -0.2313 0.0000 0.9729"
 		scale="2.081 2.081 2.081"
 		id="quay_big_cube"
-		ndmAction="0" />
+		ndmAction="0"
+		CastShadow="true" />
 
 	<Node
 		name="Object1056"
@@ -2592,7 +2614,8 @@
 		rot="-0.0181 -0.2306 0.0763 0.9699"
 		scale="2.081 2.081 2.081"
 		id="quay_big_cube"
-		ndmAction="0" />
+		ndmAction="0"
+		CastShadow="true" />
 
 	<Node
 		name="Object1057"
@@ -2602,7 +2625,8 @@
 		rot="-0.0181 -0.2306 0.0763 0.9699"
 		scale="1.695 1.695 1.695"
 		id="quay_big_cube"
-		ndmAction="0" />
+		ndmAction="0"
+		CastShadow="true" />
 
 	<Node
 		name="Object1092"
@@ -2884,7 +2908,8 @@
 		rot="0.0000 -0.2313 0.0000 0.9729"
 		scale="1.673 1.673 1.673"
 		id="quay_big_cube"
-		ndmAction="0" />
+		ndmAction="0"
+		CastShadow="true" />
 
 	<Node
 		name="Object1242"
@@ -2944,7 +2969,8 @@
 		rot="0.0000 -0.2313 0.0000 0.9729"
 		scale="2.037 2.037 2.037"
 		id="quay_cube"
-		ndmAction="0" />
+		ndmAction="0"
+		CastShadow="true" />
 
 	<Node
 		name="Object1250"
@@ -12847,7 +12873,8 @@
 		orgRel="1"
 		rot="0.0000 0.3297 0.0000 0.9441"
 		id="BRIDGE_INDUSTRY"
-		ndmAction="0" />
+		ndmAction="0"
+		CastShadow="true" />
 
 	<Node
 		name="Object4884"

@@ -10,24 +10,62 @@
     <LevelInfo
         _Action="Modify"
         _SelectorKeys="name"
-        name="r1m5"
-        splashes="data\if\ico_hd\Splashes\r1m5.dds"/>
+        name="r1m4"
+        musicBlocks="r1_4"/>
 
     <LevelInfo
-        _Action="Modify"
+        _Action="Add"
+        _SelectorKeys="name"
+        name="r1m5"
+        file="data\maps\r1m5.ssl"
+        fullName="Горы Мудрецов"
+        diz0=""
+        diz1=""
+        north="0 0 1"
+        image0="data\if\map\r1m5.dds"
+        image1="data\if\ico\GlobalMap\r1m5.dds"
+        splashes="data\if\ico_hd\Splashes\r1m5.dds"
+        musicBlocks="r5_2"/>
+
+    <LevelInfo
+        _Action="Add"
         _SelectorKeys="name"
         name="r1m6"
-        splashes="data\if\ico_hd\Splashes\r1m6.dds"/>
+        file="data\maps\r1m6.ssl"
+        fullName="Лиденклауд"
+        diz0=""
+        diz1=""
+        north="0 0 1"
+        image0="data\if\map\r1m6.dds"
+        image1="data\if\ico\GlobalMap\r1m6.dds"
+        splashes="data\if\ico_hd\Splashes\r1m6.dds"
+        musicBlocks="r5_2"/>
 
     <LevelInfo
-        _Action="Modify"
+        _Action="Add"
         _SelectorKeys="name"
         name="r1m7"
-        splashes="data\if\ico_hd\Splashes\r1m7.dds"/>
+        file="data\maps\r1m7.ssl"
+        fullName="Лабиринт Мудрецов"
+        diz0=""
+        diz1=""
+        north="0 0 1"
+        image0="data\if\map\r1m7.dds"
+        image1="data\if\ico\GlobalMap\r1m6.dds"
+        splashes="data\if\ico_hd\Splashes\r1m7.dds"
+        musicBlocks="r5_2"/>
 
     <LevelInfo
-        _Action="Modify"
+        _Action="Add"
         _SelectorKeys="name"
         name="r2m1_bossfight"
-        splashes="data\if\ico_hd\Splashes\paris.dds"/>
+        file="data\maps\r2m1_bossfight.ssl"
+        fullName="Либриум"
+        diz0=""
+        diz1=""
+        north="0 0 1"
+        image0="data\if\map\r2m1.dds"
+        image1="data\if\ico\GlobalMap\r2m1.dds"
+        splashes="data\if\ico_hd\Splashes\paris.dds"
+        musicBlocks="r2_1 r2_2"/>
 </LevelInfoResource>

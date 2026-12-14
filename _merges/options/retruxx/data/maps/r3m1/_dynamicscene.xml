@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="windows-1251" standalone="yes" ?>
+
+<DynamicScene>
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="ZoneRazboynik"
+        DropOutTimeOut="40.000"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="ZoneDruid01"
+        DropOutTimeOut="40.000"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="ZoneMech01"
+        DropOutTimeOut="40.000"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="ZoneDruid2"
+        DropOutTimeOut="40.000"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="ZoneBandit1"
+        DropOutTimeOut="40.000"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="ZoneRazboynik2"
+        DropOutTimeOut="40.000"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="ZoneBandit3"
+        DropOutTimeOut="40.000"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="ZoneBandit"
+        DropOutTimeOut="40.000"/>
+</DynamicScene>

@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="windows-1251" standalone="yes" ?>
+
+<DynamicScene>
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="TraidersZone2"
+        DropOutTimeOut="40.000"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="TraidersZone3"
+        DropOutTimeOut="40.000"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="FisherZone1"
+        DropOutTimeOut="40.000"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="SorageZone1"
+        DropOutTimeOut="40.000"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="Fishers3"
+        DropOutTimeOut="40.000"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="Banditi4"
+        DropOutTimeOut="40.000"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="Banditi1"
+        DropOutTimeOut="40.000"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="Banditi2"
+        DropOutTimeOut="40.000"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="FisherZone2"
+        DropOutTimeOut="40.000"/>
+</DynamicScene>

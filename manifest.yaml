@@ -44,8 +44,8 @@ compatible_minor_versions: false
 compatible_patch_versions: false
 
 data_dirs:
-  - data
-  - data_hd
+  - data_merge
+  - data_hd_merge
 
 merge_instructions:
   - "_merges/merge_base.yaml"
@@ -83,3 +83,8 @@ optional_content:
     display_name: Kraycity
     description: Модификация от OverLine (Rock), добавляющая пять новых деревень на территорию локации Край.
     default_option: skip
+  - name: retruxx
+    display_name: retruxx compatibility layer
+    description: retruxx compatibility layer
+    # merge_instructions:
+    #   - _merges/merge_retruxx.yaml

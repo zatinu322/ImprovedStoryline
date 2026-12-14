@@ -14,7 +14,7 @@
   targets: if/dialogs_16_9/playermoneywndinnpcdialog.xml
 
 - commands: _merges/data_hd/if/diz/_levelinfo_hd.xml
-  targets: if/diz/levelinfo.xml
+  targets: if/diz/levelinfo_hd.xml
 
 - commands: _merges/data_hd/if/ico_hd/_modelicons.xml
   targets: if/ico_hd/modelicons.xml

@@ -1,0 +1,117 @@
+- commands: _merges/data/gamedata/_globalproperties.xml
+  targets: gamedata/globalproperties.xml
+
+- commands: _merges/data/gamedata/_resourcetypes.xml
+  targets: gamedata/resourcetypes.xml
+
+- commands: _merges/data/gamedata/gameobjects/_breakableobjects.xml
+  targets: gamedata/gameobjects/breakableobjects.xml
+
+- commands: _merges/data/gamedata/gameobjects/_gadgets.xml
+  targets: gamedata/gameobjects/gadgets.xml
+
+- commands: _merges/data/gamedata/gameobjects/_gameobjects.xml
+  targets: gamedata/gameobjects/gameobjects.xml
+
+- commands: _merges/data/gamedata/gameobjects/_questitems.xml
+  targets: gamedata/gameobjects/questitems.xml
+
+- commands: _merges/data/gamedata/gameobjects/_smallguns.xml
+  targets: gamedata/gameobjects/smallguns.xml
+
+- commands: _merges/data/gamedata/gameobjects/_towns.xml
+  targets: gamedata/gameobjects/towns.xml
+
+- commands: _merges/data/if/dialogs/_cinemapanel.xml
+  targets: if/dialogs/cinemapanel.xml
+
+- commands: _merges/data/if/dialogs/_credits.xml
+  targets: if/dialogs/credits.xml
+
+- commands: _merges/data/if/dialogs/_globalmapwnd.xml
+  targets: if/dialogs/globalmapwnd.xml
+
+- commands: _merges/data/if/dialogs/_mainmenuwnd.xml
+  targets: if/dialogs/mainmenuwnd.xml
+
+- commands: _merges/data/if/diz/_levelinfo.xml
+  targets: if/diz/levelinfo.xml
+
+- commands: _merges/data/if/diz/_model_names.xml
+  targets: if/diz/model_names.xml
+
+- commands: _merges/data/if/ico/_modelicons.xml
+  targets: if/ico/modelicons.xml
+
+- commands: _merges/data/if/ico/_uiicons.xml
+  targets: if/ico/uiicons.xml
+
+- commands: _merges/data/if/strings/_clansdiz.xml
+  targets: if/strings/clansdiz.xml
+
+- commands: _merges/data/if/strings/_fadingmsgs.xml
+  targets: if/strings/fadingmsgs.xml
+
+- commands: _merges/data/if/strings/_gamestrings.xml
+  targets: if/strings/gamestrings.xml
+
+- commands: _merges/data/if/strings/_objectdiz.xml
+  targets: if/strings/objectdiz.xml
+
+- commands: _merges/data/if/strings/_uibooks.xml
+  targets: if/strings/uibooks.xml
+
+- commands: _merges/data/if/strings/_uidescription.xml
+  targets: if/strings/uidescription.xml
+
+- commands: _merges/data/if/strings/_uihistory.xml
+  targets: if/strings/uihistory.xml
+
+- commands: _merges/data/models/_animmodels.xml
+  targets: models/animmodels.xml
+
+- commands: _merges/data/models/_commonservers.xml
+  targets: models/commonservers.xml
+
+- commands: _merges/data/models/_effects.xml
+  targets: models/effects.xml
+
+- commands: _merges/data/models/_modeltextures.xml
+  targets: models/modeltextures.xml
+
+- commands: _merges/data/music/_music.xml
+  targets: music/music.xml
+
+- commands: _merges/data/music/blocks/_musicblocks.xml
+  targets: music/blocks/musicblocks.xml
+
+- commands: _merges/data/sounds/_soundgroups.xml
+  targets: sounds/soundgroups.xml
+
+- commands: _merges/data/sounds/_sounds.xml
+  targets: sounds/sounds.xml
+
+- commands: _merges/data/tiles/_tileinfo.xml
+  targets: tiles/tileinfo.xml
+
+- commands: _merges/data/_posteffects.xml
+  targets: posteffects.xml
+
+- commands: _merges/data/_weather.xml
+  targets: weather.xml
+
+- commands: _merges/data/maps/_mainmenu_servers.xml
+  targets: maps/mainmenu/servers.xml
+
+- commands: _merges/data/maps/_servers.xml
+  targets:
+    - maps/r1m1/servers.xml
+    - maps/r1m2/servers.xml
+    - maps/r1m3/servers.xml
+    - maps/r1m4/servers.xml
+    - maps/r2m1/servers.xml
+    - maps/r2m2/servers.xml
+    - maps/r3m1/servers.xml
+    - maps/r3m2/servers.xml
+    - maps/r4m1/servers.xml
+    - maps/r4m2/servers.xml

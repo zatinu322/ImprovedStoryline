@@ -47,10 +47,14 @@ data_dirs:
   - data
   - data_hd
 
+merge_instructions:
+  - "_merges/merge_base.yaml"
+  - "_merges/merge_hd.yaml"
+
 options_base_dir: options
 
 # installator compatibility
-patcher_version_requirement: "4.0"
+patcher_version_requirement: "3.0.6"
 
 # community patch requirements
 prerequisites:

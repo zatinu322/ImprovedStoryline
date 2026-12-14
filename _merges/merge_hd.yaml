@@ -1,0 +1,26 @@
+- commands: _merges/data_hd/if/dialogs_16_9/_cinemapanel.xml
+  targets: if/dialogs_16_9/cinemapanel.xml
+
+- commands: _merges/data_hd/if/dialogs_16_9/_credits.xml
+  targets: if/dialogs_16_9/credits.xml
+
+- commands: _merges/data_hd/if/dialogs_16_9/_globalmapwnd.xml
+  targets: if/dialogs_16_9/globalmapwnd.xml
+
+- commands: _merges/data_hd/if/dialogs_16_9/_mainmenuwnd.xml
+  targets: if/dialogs_16_9/mainmenuwnd.xml
+
+- commands: _merges/data_hd/if/dialogs_16_9/_playermoneywndinnpcdialog.xml
+  targets: if/dialogs_16_9/playermoneywndinnpcdialog.xml
+
+- commands: _merges/data_hd/if/diz/_levelinfo_hd.xml
+  targets: if/diz/levelinfo.xml
+
+- commands: _merges/data_hd/if/ico_hd/_modelicons.xml
+  targets: if/ico_hd/modelicons.xml
+
+- commands: _merges/data_hd/maps/_servers.xml
+  targets: 
+    - maps/r1m5/servers.xml
+    - maps/r1m6/servers.xml
+    - maps/r1m7/servers.xml

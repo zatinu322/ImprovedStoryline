@@ -5,6 +5,8 @@
 	<trigger Name="trFirstRolik" active="1">
 		<event timeout="0" eventid="GE_TIME_PERIOD" />
 		<script>
+			SetWeather(0)
+
 			g_ObjCont:SetGameTime( 10, 0, 10, 9, 2234 )
 
 			SetRadarUpgrade(1)
@@ -41,8 +43,6 @@
 		<event eventid="GE_SKIP_CINEMATIC" ObjName="Player1" />
 		<script>
 			if CP_VERSION then
-				SetWeather(0)
-
 				PlayCustomMusic("GreenLeaves")
 
 				SetTolerance(1100, 1003, RS_ENEMY)

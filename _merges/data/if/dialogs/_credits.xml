@@ -2,47 +2,6 @@
 
 <Credits>
     <Page
-        _Action="Modify"
-        _ParentXPath="Pages"
-        _SelectorKeys="id"
-        id="1"
-        text="Компания|«Targem Games»"
-        fontSize="30"/>
-
-    <Page
-        _Action="Modify"
-        _ParentXPath="Pages"
-        _SelectorKeys="id"
-        id="14"
-        text="Разработка интерфейсов||Михаил|«Rai» Матвиенко"/>
-
-    <Page
-        _Action="Add"
-        _ParentXPath="Pages"
-        _SelectorKeys="id"
-        id="14_1"
-        text="Спецэффекты||Алексей|«Hal» Лобанов"
-        modelName="r3_man"
-        modelSkin="1"
-        modelCfg="2300"
-        showTime="3"
-        fontSize="20"/>
-
-    <Page
-        _Action="Modify"
-        _ParentXPath="Pages"
-        _SelectorKeys="id"
-        id="19"
-        text="Также принимали участие на разных этапах:||Константин Сохарев - программирование|Святослав Паташников - руководство|Алексей Андрущенко - веб-дизайн"/>
-
-    <Page
-        _Action="Modify"
-        _ParentXPath="Pages"
-        _SelectorKeys="id"
-        id="20"
-        fontSize="30"/>
-
-    <Page
         _Action="Add"
         _ParentXPath="Pages"
         _SelectorKeys="id"

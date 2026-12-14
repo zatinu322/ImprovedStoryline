@@ -72,3 +72,6 @@
 
 - commands: _merges/options/retruxx/data/models/_animmodels.xml
   targets: models/animmodels.xml
+
+- commands: _merges/options/retruxx/data/_posteffects.xml
+  targets: posteffects.xml

@@ -1,0 +1,8427 @@
+<?xml version="1.0" encoding="windows-1251" standalone="yes" ?>
+
+<Effects>
+    <Model
+        _Action="AddOrReplace"
+        _SelectorKeys="Name"
+        Name="cinematic01">
+        <Unit
+            VarName="Bloom"
+            InitVal="1.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="Save"/>
+
+        <Unit
+            VarName="BloomWidth"
+            InitVal="11.040"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="Save"/>
+
+        <Unit
+            VarName="BloomOrigTerm"
+            InitVal="1.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="Save"/>
+
+        <Unit
+            VarName="BloomBlurTerm"
+            InitVal="0.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="Save"/>
+
+        <Unit
+            VarName="BloomThreshold"
+            InitVal="0.350"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="Save"/>
+
+        <Unit
+            VarName="BloomIntensity"
+            InitVal="0.330"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="Save"/>
+
+        <Unit
+            VarName="Sepia"
+            InitVal="1.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="Save"/>
+
+        <Unit
+            VarName="SepiaIntensity"
+            InitVal="1.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="Save"/>
+
+        <Unit
+            VarName="SepiaColorR"
+            InitVal="0.520"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="Save"/>
+
+        <Unit
+            VarName="SepiaColorG"
+            InitVal="0.740"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="Save"/>
+
+        <Unit
+            VarName="SepiaColorB"
+            InitVal="0.940"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="Save"/>
+    </Model>
+
+    <Model
+        _Action="AddOrReplace"
+        _SelectorKeys="Name"
+        Name="cinematic02">
+        <Unit
+            VarName="Bloom"
+            InitVal="1.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="Save"/>
+
+        <Unit
+            VarName="BloomWidth"
+            InitVal="0.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="Save"/>
+
+        <Unit
+            VarName="BloomOrigTerm"
+            InitVal="0.690"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="Save"/>
+
+        <Unit
+            VarName="BloomBlurTerm"
+            InitVal="0.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="Save"/>
+
+        <Unit
+            VarName="BloomThreshold"
+            InitVal="0.450"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="Save"/>
+
+        <Unit
+            VarName="BloomIntensity"
+            InitVal="0.520"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="Save"/>
+
+        <Unit
+            VarName="Sepia"
+            InitVal="1.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="Save"/>
+
+        <Unit
+            VarName="SepiaIntensity"
+            InitVal="1.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="Save"/>
+
+        <Unit
+            VarName="SepiaColorR"
+            InitVal="1.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="Save"/>
+
+        <Unit
+            VarName="SepiaColorG"
+            InitVal="1.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="Save"/>
+
+        <Unit
+            VarName="SepiaColorB"
+            InitVal="1.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="Save"/>
+    </Model>
+
+    <Model
+        _Action="AddOrReplace"
+        _SelectorKeys="Name"
+        Name="cinematic03">
+        <Unit
+            VarName="Bloom"
+            InitVal="1.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="Save"/>
+
+        <Unit
+            VarName="BloomWidth"
+            InitVal="-5.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="Save"/>
+
+        <Unit
+            VarName="BloomOrigTerm"
+            InitVal="1.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="Save"/>
+
+        <Unit
+            VarName="BloomBlurTerm"
+            InitVal="0.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="Save"/>
+
+        <Unit
+            VarName="BloomThreshold"
+            InitVal="0.500"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="Save"/>
+
+        <Unit
+            VarName="BloomIntensity"
+            InitVal="0.580"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="Save"/>
+
+        <Unit
+            VarName="Sepia"
+            InitVal="0.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="Save"/>
+
+        <Unit
+            VarName="SepiaIntensity"
+            InitVal="0.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="Save"/>
+
+        <Unit
+            VarName="SepiaColorR"
+            InitVal="0.610"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="Save"/>
+
+        <Unit
+            VarName="SepiaColorG"
+            InitVal="0.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="Save"/>
+
+        <Unit
+            VarName="SepiaColorB"
+            InitVal="1.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="Save"/>
+    </Model>
+
+    <Model
+        _Action="AddOrReplace"
+        _SelectorKeys="Name"
+        Name="cinematic04">
+        <Unit
+            VarName="Bloom"
+            InitVal="1.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="Save"/>
+
+        <Unit
+            VarName="BloomWidth"
+            InitVal="-5.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="Save"/>
+
+        <Unit
+            VarName="BloomOrigTerm"
+            InitVal="1.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="Save"/>
+
+        <Unit
+            VarName="BloomBlurTerm"
+            InitVal="0.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="Save"/>
+
+        <Unit
+            VarName="BloomThreshold"
+            InitVal="0.740"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="Save"/>
+
+        <Unit
+            VarName="BloomIntensity"
+            InitVal="1.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="Save"/>
+
+        <Unit
+            VarName="Sepia"
+            InitVal="1.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="Save"/>
+
+        <Unit
+            VarName="SepiaIntensity"
+            InitVal="1.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="Save"/>
+
+        <Unit
+            VarName="SepiaColorR"
+            InitVal="1.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="Save"/>
+
+        <Unit
+            VarName="SepiaColorG"
+            InitVal="0.760"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="Save"/>
+
+        <Unit
+            VarName="SepiaColorB"
+            InitVal="0.470"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="Save"/>
+    </Model>
+
+    <Model
+        _Action="AddOrReplace"
+        _SelectorKeys="Name"
+        Name="cinematic05">
+        <Unit
+            VarName="Bloom"
+            InitVal="1.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="Save"/>
+
+        <Unit
+            VarName="BloomWidth"
+            InitVal="-1.110"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="Save"/>
+
+        <Unit
+            VarName="BloomOrigTerm"
+            InitVal="1.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="Save"/>
+
+        <Unit
+            VarName="BloomBlurTerm"
+            InitVal="0.290"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="Save"/>
+
+        <Unit
+            VarName="BloomThreshold"
+            InitVal="0.350"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="Save"/>
+
+        <Unit
+            VarName="BloomIntensity"
+            InitVal="0.080"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="Save"/>
+
+        <Unit
+            VarName="Sepia"
+            InitVal="1.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="Save"/>
+
+        <Unit
+            VarName="SepiaIntensity"
+            InitVal="0.170"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="Save"/>
+
+        <Unit
+            VarName="SepiaColorR"
+            InitVal="0.580"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="Save"/>
+
+        <Unit
+            VarName="SepiaColorG"
+            InitVal="0.480"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="Save"/>
+
+        <Unit
+            VarName="SepiaColorB"
+            InitVal="1.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="Save"/>
+    </Model>
+
+    <Model
+        _Action="AddOrReplace"
+        _SelectorKeys="Name"
+        Name="cinematicEnd">
+        <Unit
+            VarName="Bloom"
+            InitVal="-1"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="Restore"/>
+
+        <Unit
+            VarName="BloomWidth"
+            InitVal="-1"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="Restore"/>
+
+        <Unit
+            VarName="BloomOrigTerm"
+            InitVal="-1"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="Restore"/>
+
+        <Unit
+            VarName="BloomBlurTerm"
+            InitVal="-1"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="Restore"/>
+
+        <Unit
+            VarName="BloomThreshold"
+            InitVal="-1"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="Restore"/>
+
+        <Unit
+            VarName="BloomIntensity"
+            InitVal="-1"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="Restore"/>
+
+        <Unit
+            VarName="Sepia"
+            InitVal="-1"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="Restore"/>
+
+        <Unit
+            VarName="SepiaIntensity"
+            InitVal="-1"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="Restore"/>
+
+        <Unit
+            VarName="SepiaColorR"
+            InitVal="-1"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="Restore"/>
+
+        <Unit
+            VarName="SepiaColorG"
+            InitVal="-1"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="Restore"/>
+
+        <Unit
+            VarName="SepiaColorB"
+            InitVal="-1"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="Restore"/>
+    </Model>
+
+    <Model
+        _Action="AddOrReplace"
+        _SelectorKeys="Name"
+        Name="wDay_r1m1">
+        <Unit
+            VarName="Bloom"
+            InitVal="1.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomWidth"
+            InitVal="0.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomOrigTerm"
+            InitVal="0.910"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomBlurTerm"
+            InitVal="0.080"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomThreshold"
+            InitVal="0.890"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomIntensity"
+            InitVal="0.110"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="Sepia"
+            InitVal="1.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaIntensity"
+            InitVal="0.080"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaColorR"
+            InitVal="1.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaColorG"
+            InitVal="0.520"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaColorB"
+            InitVal="0.560"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+    </Model>
+
+    <Model
+        _Action="AddOrReplace"
+        _SelectorKeys="Name"
+        Name="wSunrise_r1m1">
+        <Unit
+            VarName="Bloom"
+            InitVal="1.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomWidth"
+            InitVal="-2.570"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomOrigTerm"
+            InitVal="1.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomBlurTerm"
+            InitVal="0.080"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomThreshold"
+            InitVal="0.880"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomIntensity"
+            InitVal="0.160"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="Sepia"
+            InitVal="1.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaIntensity"
+            InitVal="0.060"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaColorR"
+            InitVal="0.360"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaColorG"
+            InitVal="1.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaColorB"
+            InitVal="1.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+    </Model>
+
+    <Model
+        _Action="AddOrReplace"
+        _SelectorKeys="Name"
+        Name="wSunset_r1m1">
+        <Unit
+            VarName="Bloom"
+            InitVal="1.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomWidth"
+            InitVal="-1.110"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomOrigTerm"
+            InitVal="0.750"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomBlurTerm"
+            InitVal="0.210"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomThreshold"
+            InitVal="0.880"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomIntensity"
+            InitVal="0.060"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="Sepia"
+            InitVal="1.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaIntensity"
+            InitVal="0.030"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaColorR"
+            InitVal="1.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaColorG"
+            InitVal="0.640"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaColorB"
+            InitVal="0.510"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+    </Model>
+
+    <Model
+        _Action="AddOrReplace"
+        _SelectorKeys="Name"
+        Name="wNight_r1m1">
+        <Unit
+            VarName="Bloom"
+            InitVal="1.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomWidth"
+            InitVal="-0.620"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomOrigTerm"
+            InitVal="0.680"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomBlurTerm"
+            InitVal="0.140"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomThreshold"
+            InitVal="0.850"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomIntensity"
+            InitVal="0.130"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="Sepia"
+            InitVal="1.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaIntensity"
+            InitVal="0.210"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaColorR"
+            InitVal="0.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaColorG"
+            InitVal="0.140"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaColorB"
+            InitVal="0.180"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+    </Model>
+
+    <Model
+        _Action="AddOrReplace"
+        _SelectorKeys="Name"
+        Name="wSunrise_r1m2">
+        <Unit
+            VarName="Bloom"
+            InitVal="1.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomWidth"
+            InitVal="-3.060"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomOrigTerm"
+            InitVal="1.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomBlurTerm"
+            InitVal="0.090"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomThreshold"
+            InitVal="0.390"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomIntensity"
+            InitVal="0.010"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="Sepia"
+            InitVal="1.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaIntensity"
+            InitVal="0.080"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaColorR"
+            InitVal="0.520"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaColorG"
+            InitVal="1.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaColorB"
+            InitVal="0.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+    </Model>
+
+    <Model
+        _Action="AddOrReplace"
+        _SelectorKeys="Name"
+        Name="wDay_r1m2">
+        <Unit
+            VarName="Bloom"
+            InitVal="1.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomWidth"
+            InitVal="-4.020"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomOrigTerm"
+            InitVal="1.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomBlurTerm"
+            InitVal="0.130"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomThreshold"
+            InitVal="1.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomIntensity"
+            InitVal="0.090"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="Sepia"
+            InitVal="0.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaIntensity"
+            InitVal="0.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaColorR"
+            InitVal="0.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaColorG"
+            InitVal="0.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaColorB"
+            InitVal="0.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+    </Model>
+
+    <Model
+        _Action="AddOrReplace"
+        _SelectorKeys="Name"
+        Name="wSunset_r1m2">
+        <Unit
+            VarName="Bloom"
+            InitVal="1.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomWidth"
+            InitVal="-0.140"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomOrigTerm"
+            InitVal="1.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomBlurTerm"
+            InitVal="0.170"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomThreshold"
+            InitVal="0.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomIntensity"
+            InitVal="0.030"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="Sepia"
+            InitVal="1.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaIntensity"
+            InitVal="0.130"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaColorR"
+            InitVal="1.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaColorG"
+            InitVal="0.850"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaColorB"
+            InitVal="0.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+    </Model>
+
+    <Model
+        _Action="AddOrReplace"
+        _SelectorKeys="Name"
+        Name="wNight_r1m2">
+        <Unit
+            VarName="Bloom"
+            InitVal="1.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomWidth"
+            InitVal="-1.580"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomOrigTerm"
+            InitVal="1.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomBlurTerm"
+            InitVal="0.170"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomThreshold"
+            InitVal="0.750"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomIntensity"
+            InitVal="0.140"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="Sepia"
+            InitVal="1.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaIntensity"
+            InitVal="0.420"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaColorR"
+            InitVal="0.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaColorG"
+            InitVal="0.180"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaColorB"
+            InitVal="0.200"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+    </Model>
+
+    <Model
+        _Action="AddOrReplace"
+        _SelectorKeys="Name"
+        Name="wSunrise_r1m4">
+        <Unit
+            VarName="Bloom"
+            InitVal="1.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomWidth"
+            InitVal="-1.580"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomOrigTerm"
+            InitVal="0.830"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomBlurTerm"
+            InitVal="0.110"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomThreshold"
+            InitVal="0.900"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomIntensity"
+            InitVal="0.080"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="Sepia"
+            InitVal="1.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaIntensity"
+            InitVal="0.170"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaColorR"
+            InitVal="0.650"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaColorG"
+            InitVal="0.520"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaColorB"
+            InitVal="0.810"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+    </Model>
+
+    <Model
+        _Action="AddOrReplace"
+        _SelectorKeys="Name"
+        Name="wDay_r1m4">
+        <Unit
+            VarName="Bloom"
+            InitVal="1.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomWidth"
+            InitVal="-1.580"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomOrigTerm"
+            InitVal="0.780"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomBlurTerm"
+            InitVal="0.380"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomThreshold"
+            InitVal="0.940"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomIntensity"
+            InitVal="0.070"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="Sepia"
+            InitVal="1.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaIntensity"
+            InitVal="0.070"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaColorR"
+            InitVal="1.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaColorG"
+            InitVal="1.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaColorB"
+            InitVal="0.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+    </Model>
+
+    <Model
+        _Action="AddOrReplace"
+        _SelectorKeys="Name"
+        Name="wSunset_r1m4">
+        <Unit
+            VarName="Bloom"
+            InitVal="1.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomWidth"
+            InitVal="0.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomOrigTerm"
+            InitVal="1.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomBlurTerm"
+            InitVal="0.090"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomThreshold"
+            InitVal="0.890"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomIntensity"
+            InitVal="0.170"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="Sepia"
+            InitVal="1.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaIntensity"
+            InitVal="0.070"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaColorR"
+            InitVal="1.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaColorG"
+            InitVal="0.500"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaColorB"
+            InitVal="0.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+    </Model>
+
+    <Model
+        _Action="AddOrReplace"
+        _SelectorKeys="Name"
+        Name="wNight_r1m4">
+        <Unit
+            VarName="Bloom"
+            InitVal="1.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomWidth"
+            InitVal="0.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomOrigTerm"
+            InitVal="0.850"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomBlurTerm"
+            InitVal="0.130"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomThreshold"
+            InitVal="0.850"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomIntensity"
+            InitVal="0.170"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="Sepia"
+            InitVal="1.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaIntensity"
+            InitVal="0.250"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaColorR"
+            InitVal="0.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaColorG"
+            InitVal="0.250"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaColorB"
+            InitVal="0.500"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+    </Model>
+
+    <Model
+        _Action="AddOrReplace"
+        _SelectorKeys="Name"
+        Name="wdayRain_r1m4">
+        <Unit
+            VarName="Bloom"
+            InitVal="1.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomWidth"
+            InitVal="0.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomOrigTerm"
+            InitVal="0.610"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomBlurTerm"
+            InitVal="0.290"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomThreshold"
+            InitVal="0.880"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomIntensity"
+            InitVal="0.090"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="Sepia"
+            InitVal="1.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaIntensity"
+            InitVal="0.500"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaColorR"
+            InitVal="0.750"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaColorG"
+            InitVal="0.750"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaColorB"
+            InitVal="0.750"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+    </Model>
+
+    <Model
+        _Action="AddOrReplace"
+        _SelectorKeys="Name"
+        Name="wsunriseRain_r1m4">
+        <Unit
+            VarName="Bloom"
+            InitVal="1.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomWidth"
+            InitVal="-3.540"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomOrigTerm"
+            InitVal="0.740"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomBlurTerm"
+            InitVal="0.250"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomThreshold"
+            InitVal="0.820"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomIntensity"
+            InitVal="0.080"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="Sepia"
+            InitVal="1.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaIntensity"
+            InitVal="0.420"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaColorR"
+            InitVal="0.240"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaColorG"
+            InitVal="0.450"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaColorB"
+            InitVal="0.810"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+    </Model>
+
+    <Model
+        _Action="AddOrReplace"
+        _SelectorKeys="Name"
+        Name="wsunsetRain_r1m4">
+        <Unit
+            VarName="Bloom"
+            InitVal="1.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomWidth"
+            InitVal="0.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomOrigTerm"
+            InitVal="0.850"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomBlurTerm"
+            InitVal="0.220"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomThreshold"
+            InitVal="0.880"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomIntensity"
+            InitVal="0.080"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="Sepia"
+            InitVal="1.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaIntensity"
+            InitVal="0.420"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaColorR"
+            InitVal="0.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaColorG"
+            InitVal="0.480"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaColorB"
+            InitVal="1.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+    </Model>
+
+    <Model
+        _Action="AddOrReplace"
+        _SelectorKeys="Name"
+        Name="wNightRain_r1m4">
+        <Unit
+            VarName="Bloom"
+            InitVal="1.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomWidth"
+            InitVal="0.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomOrigTerm"
+            InitVal="0.820"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomBlurTerm"
+            InitVal="0.070"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomThreshold"
+            InitVal="0.740"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomIntensity"
+            InitVal="0.030"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="Sepia"
+            InitVal="1.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaIntensity"
+            InitVal="0.420"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaColorR"
+            InitVal="0.550"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaColorG"
+            InitVal="0.550"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaColorB"
+            InitVal="0.550"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+    </Model>
+
+    <Model
+        _Action="AddOrReplace"
+        _SelectorKeys="Name"
+        Name="wday_r1m3">
+        <Unit
+            VarName="Bloom"
+            InitVal="1.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomWidth"
+            InitVal="-4.500"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomOrigTerm"
+            InitVal="0.850"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomBlurTerm"
+            InitVal="0.260"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomThreshold"
+            InitVal="0.890"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomIntensity"
+            InitVal="0.090"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="Sepia"
+            InitVal="1.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaIntensity"
+            InitVal="0.140"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaColorR"
+            InitVal="1.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaColorG"
+            InitVal="0.580"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaColorB"
+            InitVal="0.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+    </Model>
+
+    <Model
+        _Action="AddOrReplace"
+        _SelectorKeys="Name"
+        Name="wsunrise_r1m3">
+        <Unit
+            VarName="Bloom"
+            InitVal="1.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomWidth"
+            InitVal="0.350"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomOrigTerm"
+            InitVal="0.830"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomBlurTerm"
+            InitVal="0.140"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomThreshold"
+            InitVal="0.190"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomIntensity"
+            InitVal="0.040"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="Sepia"
+            InitVal="1.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaIntensity"
+            InitVal="0.070"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaColorR"
+            InitVal="0.330"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaColorG"
+            InitVal="0.520"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaColorB"
+            InitVal="1.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+    </Model>
+
+    <Model
+        _Action="AddOrReplace"
+        _SelectorKeys="Name"
+        Name="wsunset_r1m3">
+        <Unit
+            VarName="Bloom"
+            InitVal="1.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomWidth"
+            InitVal="-2.570"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomOrigTerm"
+            InitVal="1.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomBlurTerm"
+            InitVal="0.180"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomThreshold"
+            InitVal="0.880"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomIntensity"
+            InitVal="0.110"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="Sepia"
+            InitVal="1.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaIntensity"
+            InitVal="0.090"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaColorR"
+            InitVal="1.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaColorG"
+            InitVal="0.520"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaColorB"
+            InitVal="0.250"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+    </Model>
+
+    <Model
+        _Action="AddOrReplace"
+        _SelectorKeys="Name"
+        Name="wnight_r1m3">
+        <Unit
+            VarName="Bloom"
+            InitVal="1.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomWidth"
+            InitVal="-0.140"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomOrigTerm"
+            InitVal="0.570"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomBlurTerm"
+            InitVal="0.280"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomThreshold"
+            InitVal="0.910"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomIntensity"
+            InitVal="0.110"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="Sepia"
+            InitVal="1.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaIntensity"
+            InitVal="0.260"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaColorR"
+            InitVal="0.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaColorG"
+            InitVal="0.120"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaColorB"
+            InitVal="0.310"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+    </Model>
+
+    <Model
+        _Action="AddOrReplace"
+        _SelectorKeys="Name"
+        Name="wdayRain_r1m3">
+        <Unit
+            VarName="Bloom"
+            InitVal="1.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomWidth"
+            InitVal="0.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomOrigTerm"
+            InitVal="0.640"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomBlurTerm"
+            InitVal="0.140"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomThreshold"
+            InitVal="0.910"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomIntensity"
+            InitVal="0.140"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="Sepia"
+            InitVal="1.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaIntensity"
+            InitVal="0.390"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaColorR"
+            InitVal="0.790"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaColorG"
+            InitVal="0.970"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaColorB"
+            InitVal="0.520"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+    </Model>
+
+    <Model
+        _Action="AddOrReplace"
+        _SelectorKeys="Name"
+        Name="wday_r4m2">
+        <Unit
+            VarName="Bloom"
+            InitVal="1.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomWidth"
+            InitVal="0.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomOrigTerm"
+            InitVal="1.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomBlurTerm"
+            InitVal="0.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomThreshold"
+            InitVal="1.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomIntensity"
+            InitVal="0.010"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="Sepia"
+            InitVal="8588045614457140000000000000000000.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaIntensity"
+            InitVal="0.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaColorR"
+            InitVal="0.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaColorG"
+            InitVal="0.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaColorB"
+            InitVal="0.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+    </Model>
+
+    <Model
+        _Action="AddOrReplace"
+        _SelectorKeys="Name"
+        Name="wsunrise_r4m2">
+        <Unit
+            VarName="Bloom"
+            InitVal="1.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomWidth"
+            InitVal="-1.600"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomOrigTerm"
+            InitVal="0.930"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomBlurTerm"
+            InitVal="0.030"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomThreshold"
+            InitVal="1.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomIntensity"
+            InitVal="0.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="Sepia"
+            InitVal="8588045614457140000000000000000000.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaIntensity"
+            InitVal="0.130"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaColorR"
+            InitVal="0.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaColorG"
+            InitVal="1.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaColorB"
+            InitVal="1.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+    </Model>
+
+    <Model
+        _Action="AddOrReplace"
+        _SelectorKeys="Name"
+        Name="wsunset_r4m2">
+        <Unit
+            VarName="Bloom"
+            InitVal="1.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomWidth"
+            InitVal="0.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomOrigTerm"
+            InitVal="1.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomBlurTerm"
+            InitVal="0.040"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomThreshold"
+            InitVal="0.750"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomIntensity"
+            InitVal="0.030"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="Sepia"
+            InitVal="8588045614457140000000000000000000.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaIntensity"
+            InitVal="0.320"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaColorR"
+            InitVal="0.710"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaColorG"
+            InitVal="0.350"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaColorB"
+            InitVal="0.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+    </Model>
+
+    <Model
+        _Action="AddOrReplace"
+        _SelectorKeys="Name"
+        Name="wnight_r4m2">
+        <Unit
+            VarName="Bloom"
+            InitVal="1.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomWidth"
+            InitVal="0.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomOrigTerm"
+            InitVal="0.640"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomBlurTerm"
+            InitVal="0.090"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomThreshold"
+            InitVal="0.390"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomIntensity"
+            InitVal="0.040"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="Sepia"
+            InitVal="8588045614457140000000000000000000.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaIntensity"
+            InitVal="0.250"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaColorR"
+            InitVal="0.680"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaColorG"
+            InitVal="0.680"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaColorB"
+            InitVal="1.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+    </Model>
+
+    <Model
+        _Action="AddOrReplace"
+        _SelectorKeys="Name"
+        Name="wsunriseF_r4m2">
+        <Unit
+            VarName="Bloom"
+            InitVal="1.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomWidth"
+            InitVal="0.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomOrigTerm"
+            InitVal="0.790"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomBlurTerm"
+            InitVal="0.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomThreshold"
+            InitVal="0.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomIntensity"
+            InitVal="0.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="Sepia"
+            InitVal="8588045614457140000000000000000000.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaIntensity"
+            InitVal="0.140"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaColorR"
+            InitVal="0.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaColorG"
+            InitVal="0.500"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaColorB"
+            InitVal="0.750"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+    </Model>
+
+    <Model
+        _Action="AddOrReplace"
+        _SelectorKeys="Name"
+        Name="wdayF_r4m2">
+        <Unit
+            VarName="Bloom"
+            InitVal="1.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomWidth"
+            InitVal="0.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomOrigTerm"
+            InitVal="0.760"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomBlurTerm"
+            InitVal="0.010"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomThreshold"
+            InitVal="1.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomIntensity"
+            InitVal="0.070"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="Sepia"
+            InitVal="8588045614457140000000000000000000.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaIntensity"
+            InitVal="0.290"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaColorR"
+            InitVal="1.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaColorG"
+            InitVal="0.500"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaColorB"
+            InitVal="0.500"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+    </Model>
+
+    <Model
+        _Action="AddOrReplace"
+        _SelectorKeys="Name"
+        Name="wsunsetF_r4m2">
+        <Unit
+            VarName="Bloom"
+            InitVal="1.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomWidth"
+            InitVal="0.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomOrigTerm"
+            InitVal="0.890"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomBlurTerm"
+            InitVal="0.070"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomThreshold"
+            InitVal="0.940"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomIntensity"
+            InitVal="0.080"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="Sepia"
+            InitVal="8588045614457140000000000000000000.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaIntensity"
+            InitVal="0.570"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaColorR"
+            InitVal="1.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaColorG"
+            InitVal="0.500"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaColorB"
+            InitVal="0.500"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+    </Model>
+
+    <Model
+        _Action="AddOrReplace"
+        _SelectorKeys="Name"
+        Name="wnightF_r4m2">
+        <Unit
+            VarName="Bloom"
+            InitVal="1.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomWidth"
+            InitVal="0.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomOrigTerm"
+            InitVal="0.480"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomBlurTerm"
+            InitVal="0.080"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomThreshold"
+            InitVal="0.680"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomIntensity"
+            InitVal="0.080"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="Sepia"
+            InitVal="8588045614457140000000000000000000.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaIntensity"
+            InitVal="0.110"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaColorR"
+            InitVal="0.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaColorG"
+            InitVal="0.360"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaColorB"
+            InitVal="0.360"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+    </Model>
+
+    <Model
+        _Action="AddOrReplace"
+        _SelectorKeys="Name"
+        Name="wr2m1">
+        <Unit
+            VarName="Bloom"
+            InitVal="1.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomWidth"
+            InitVal="-0.850"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomOrigTerm"
+            InitVal="0.880"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomBlurTerm"
+            InitVal="0.120"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomThreshold"
+            InitVal="0.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomIntensity"
+            InitVal="0.010"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="Sepia"
+            InitVal="1.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaIntensity"
+            InitVal="0.080"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaColorR"
+            InitVal="0.970"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaColorG"
+            InitVal="0.900"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaColorB"
+            InitVal="0.720"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+    </Model>
+
+    <Model
+        _Action="AddOrReplace"
+        _SelectorKeys="Name"
+        Name="wr2m1_rise">
+        <Unit
+            VarName="Bloom"
+            InitVal="1.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomWidth"
+            InitVal="-2.240"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomOrigTerm"
+            InitVal="0.810"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomBlurTerm"
+            InitVal="0.190"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomThreshold"
+            InitVal="0.960"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomIntensity"
+            InitVal="0.040"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="Sepia"
+            InitVal="1.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaIntensity"
+            InitVal="0.070"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaColorR"
+            InitVal="1.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaColorG"
+            InitVal="0.500"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaColorB"
+            InitVal="0.250"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+    </Model>
+
+    <Model
+        _Action="AddOrReplace"
+        _SelectorKeys="Name"
+        Name="wr2m1_set">
+        <Unit
+            VarName="Bloom"
+            InitVal="1.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomWidth"
+            InitVal="-1.320"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomOrigTerm"
+            InitVal="0.870"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomBlurTerm"
+            InitVal="0.220"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomThreshold"
+            InitVal="1.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomIntensity"
+            InitVal="0.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="Sepia"
+            InitVal="1.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaIntensity"
+            InitVal="0.140"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaColorR"
+            InitVal="1.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaColorG"
+            InitVal="0.500"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaColorB"
+            InitVal="0.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+    </Model>
+
+    <Model
+        _Action="AddOrReplace"
+        _SelectorKeys="Name"
+        Name="wr2m1_night">
+        <Unit
+            VarName="Bloom"
+            InitVal="1.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomWidth"
+            InitVal="4.210"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomOrigTerm"
+            InitVal="1.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomBlurTerm"
+            InitVal="0.410"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomThreshold"
+            InitVal="1.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomIntensity"
+            InitVal="0.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="Sepia"
+            InitVal="1.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaIntensity"
+            InitVal="0.420"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaColorR"
+            InitVal="0.340"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaColorG"
+            InitVal="0.480"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaColorB"
+            InitVal="0.740"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+    </Model>
+
+    <Model
+        _Action="AddOrReplace"
+        _SelectorKeys="Name"
+        Name="wr2m1_rise_rain">
+        <Unit
+            VarName="Bloom"
+            InitVal="1.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomWidth"
+            InitVal="-2.240"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomOrigTerm"
+            InitVal="0.820"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomBlurTerm"
+            InitVal="0.350"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomThreshold"
+            InitVal="0.960"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomIntensity"
+            InitVal="0.040"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="Sepia"
+            InitVal="1.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaIntensity"
+            InitVal="0.450"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaColorR"
+            InitVal="0.190"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaColorG"
+            InitVal="0.370"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaColorB"
+            InitVal="0.620"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+    </Model>
+
+    <Model
+        _Action="AddOrReplace"
+        _SelectorKeys="Name"
+        Name="wr2m1_set_rain">
+        <Unit
+            VarName="Bloom"
+            InitVal="1.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomWidth"
+            InitVal="-0.140"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomOrigTerm"
+            InitVal="0.930"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomBlurTerm"
+            InitVal="0.220"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomThreshold"
+            InitVal="0.900"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomIntensity"
+            InitVal="0.080"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="Sepia"
+            InitVal="1.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaIntensity"
+            InitVal="0.560"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaColorR"
+            InitVal="0.190"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaColorG"
+            InitVal="0.290"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaColorB"
+            InitVal="0.520"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+    </Model>
+
+    <Model
+        _Action="AddOrReplace"
+        _SelectorKeys="Name"
+        Name="wr2m1_day_rain">
+        <Unit
+            VarName="Bloom"
+            InitVal="1.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomWidth"
+            InitVal="-0.140"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomOrigTerm"
+            InitVal="0.890"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomBlurTerm"
+            InitVal="0.180"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomThreshold"
+            InitVal="0.850"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomIntensity"
+            InitVal="0.170"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="Sepia"
+            InitVal="1.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaIntensity"
+            InitVal="0.520"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaColorR"
+            InitVal="0.170"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaColorG"
+            InitVal="0.500"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaColorB"
+            InitVal="0.790"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+    </Model>
+
+    <Model
+        _Action="AddOrReplace"
+        _SelectorKeys="Name"
+        Name="wr2m2_day">
+        <Unit
+            VarName="Bloom"
+            InitVal="1.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomWidth"
+            InitVal="1.910"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomOrigTerm"
+            InitVal="0.830"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomBlurTerm"
+            InitVal="0.240"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomThreshold"
+            InitVal="1.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomIntensity"
+            InitVal="0.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="Sepia"
+            InitVal="0.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaIntensity"
+            InitVal="0.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaColorR"
+            InitVal="0.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaColorG"
+            InitVal="0.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaColorB"
+            InitVal="0.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+    </Model>
+
+    <Model
+        _Action="AddOrReplace"
+        _SelectorKeys="Name"
+        Name="wr2m2_rise">
+        <Unit
+            VarName="Bloom"
+            InitVal="1.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomWidth"
+            InitVal="2.330"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomOrigTerm"
+            InitVal="0.910"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomBlurTerm"
+            InitVal="0.220"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomThreshold"
+            InitVal="1.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomIntensity"
+            InitVal="0.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="Sepia"
+            InitVal="1.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaIntensity"
+            InitVal="0.070"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaColorR"
+            InitVal="0.760"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaColorG"
+            InitVal="0.760"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaColorB"
+            InitVal="0.520"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+    </Model>
+
+    <Model
+        _Action="AddOrReplace"
+        _SelectorKeys="Name"
+        Name="wr2m2_set">
+        <Unit
+            VarName="Bloom"
+            InitVal="1.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomWidth"
+            InitVal="3.750"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomOrigTerm"
+            InitVal="0.960"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomBlurTerm"
+            InitVal="0.160"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomThreshold"
+            InitVal="1.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomIntensity"
+            InitVal="0.080"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="Sepia"
+            InitVal="1.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaIntensity"
+            InitVal="0.110"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaColorR"
+            InitVal="0.970"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaColorG"
+            InitVal="0.480"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaColorB"
+            InitVal="0.340"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+    </Model>
+
+    <Model
+        _Action="AddOrReplace"
+        _SelectorKeys="Name"
+        Name="wr2m2_night">
+        <Unit
+            VarName="Bloom"
+            InitVal="1.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomWidth"
+            InitVal="2.330"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomOrigTerm"
+            InitVal="0.890"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomBlurTerm"
+            InitVal="0.140"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomThreshold"
+            InitVal="0.910"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomIntensity"
+            InitVal="0.130"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="Sepia"
+            InitVal="1.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaIntensity"
+            InitVal="0.080"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaColorR"
+            InitVal="0.420"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaColorG"
+            InitVal="0.510"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaColorB"
+            InitVal="0.680"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+    </Model>
+
+    <Model
+        _Action="AddOrReplace"
+        _SelectorKeys="Name"
+        Name="wr2m2_day_dark">
+        <Unit
+            VarName="Bloom"
+            InitVal="1.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomWidth"
+            InitVal="1.910"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomOrigTerm"
+            InitVal="0.830"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomBlurTerm"
+            InitVal="0.250"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomThreshold"
+            InitVal="0.910"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomIntensity"
+            InitVal="0.090"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="Sepia"
+            InitVal="0.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaIntensity"
+            InitVal="0.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaColorR"
+            InitVal="0.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaColorG"
+            InitVal="0.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaColorB"
+            InitVal="0.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+    </Model>
+
+    <Model
+        _Action="AddOrReplace"
+        _SelectorKeys="Name"
+        Name="wr2m2_rise_dark">
+        <Unit
+            VarName="Bloom"
+            InitVal="1.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomWidth"
+            InitVal="2.330"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomOrigTerm"
+            InitVal="0.910"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomBlurTerm"
+            InitVal="0.220"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomThreshold"
+            InitVal="1.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomIntensity"
+            InitVal="0.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="Sepia"
+            InitVal="1.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaIntensity"
+            InitVal="0.070"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaColorR"
+            InitVal="0.760"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaColorG"
+            InitVal="0.760"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaColorB"
+            InitVal="0.520"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+    </Model>
+
+    <Model
+        _Action="AddOrReplace"
+        _SelectorKeys="Name"
+        Name="wr2m2_set_dark">
+        <Unit
+            VarName="Bloom"
+            InitVal="1.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomWidth"
+            InitVal="3.750"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomOrigTerm"
+            InitVal="0.960"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomBlurTerm"
+            InitVal="0.160"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomThreshold"
+            InitVal="1.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomIntensity"
+            InitVal="0.080"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="Sepia"
+            InitVal="1.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaIntensity"
+            InitVal="0.110"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaColorR"
+            InitVal="0.970"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaColorG"
+            InitVal="0.480"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaColorB"
+            InitVal="0.340"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+    </Model>
+
+    <Model
+        _Action="AddOrReplace"
+        _SelectorKeys="Name"
+        Name="wr3m1_day">
+        <Unit
+            VarName="Bloom"
+            InitVal="1.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomWidth"
+            InitVal="-0.850"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomOrigTerm"
+            InitVal="0.960"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomBlurTerm"
+            InitVal="0.210"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomThreshold"
+            InitVal="1.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomIntensity"
+            InitVal="0.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="Sepia"
+            InitVal="1.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaIntensity"
+            InitVal="0.010"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaColorR"
+            InitVal="0.450"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaColorG"
+            InitVal="0.760"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaColorB"
+            InitVal="1.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+    </Model>
+
+    <Model
+        _Action="AddOrReplace"
+        _SelectorKeys="Name"
+        Name="wr3m1_rise">
+        <Unit
+            VarName="Bloom"
+            InitVal="1.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomWidth"
+            InitVal="-0.140"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomOrigTerm"
+            InitVal="0.810"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomBlurTerm"
+            InitVal="0.080"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomThreshold"
+            InitVal="0.880"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomIntensity"
+            InitVal="0.110"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="Sepia"
+            InitVal="1.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaIntensity"
+            InitVal="0.120"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaColorR"
+            InitVal="0.500"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaColorG"
+            InitVal="0.500"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaColorB"
+            InitVal="0.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+    </Model>
+
+    <Model
+        _Action="AddOrReplace"
+        _SelectorKeys="Name"
+        Name="wr3m1_set">
+        <Unit
+            VarName="Bloom"
+            InitVal="1.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomWidth"
+            InitVal="4.670"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomOrigTerm"
+            InitVal="0.910"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomBlurTerm"
+            InitVal="0.140"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomThreshold"
+            InitVal="0.910"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomIntensity"
+            InitVal="0.080"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="Sepia"
+            InitVal="1.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaIntensity"
+            InitVal="0.090"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaColorR"
+            InitVal="0.960"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaColorG"
+            InitVal="0.140"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaColorB"
+            InitVal="0.070"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+    </Model>
+
+    <Model
+        _Action="AddOrReplace"
+        _SelectorKeys="Name"
+        Name="wr3m1_night">
+        <Unit
+            VarName="Bloom"
+            InitVal="1.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomWidth"
+            InitVal="1.320"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomOrigTerm"
+            InitVal="1.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomBlurTerm"
+            InitVal="0.130"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomThreshold"
+            InitVal="0.890"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomIntensity"
+            InitVal="0.140"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="Sepia"
+            InitVal="1.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaIntensity"
+            InitVal="0.090"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaColorR"
+            InitVal="0.520"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaColorG"
+            InitVal="0.750"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaColorB"
+            InitVal="1.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+    </Model>
+
+    <Model
+        _Action="AddOrReplace"
+        _SelectorKeys="Name"
+        Name="wr3m1_in_day">
+        <Unit
+            VarName="Bloom"
+            InitVal="1.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomWidth"
+            InitVal="7.430"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomOrigTerm"
+            InitVal="0.740"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomBlurTerm"
+            InitVal="0.340"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomThreshold"
+            InitVal="0.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomIntensity"
+            InitVal="0.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="Sepia"
+            InitVal="1.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaIntensity"
+            InitVal="0.470"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaColorR"
+            InitVal="0.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaColorG"
+            InitVal="0.250"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaColorB"
+            InitVal="0.500"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+    </Model>
+
+    <Model
+        _Action="AddOrReplace"
+        _SelectorKeys="Name"
+        Name="wr3m2_day">
+        <Unit
+            VarName="Bloom"
+            InitVal="1.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomWidth"
+            InitVal="0.520"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomOrigTerm"
+            InitVal="1.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomBlurTerm"
+            InitVal="0.370"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomThreshold"
+            InitVal="0.910"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomIntensity"
+            InitVal="0.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="Sepia"
+            InitVal="0.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaIntensity"
+            InitVal="0.130"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaColorR"
+            InitVal="0.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaColorG"
+            InitVal="0.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaColorB"
+            InitVal="0.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+    </Model>
+
+    <Model
+        _Action="AddOrReplace"
+        _SelectorKeys="Name"
+        Name="wr3m2_rise">
+        <Unit
+            VarName="Bloom"
+            InitVal="1.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomWidth"
+            InitVal="0.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomOrigTerm"
+            InitVal="1.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomBlurTerm"
+            InitVal="0.190"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomThreshold"
+            InitVal="0.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomIntensity"
+            InitVal="0.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="Sepia"
+            InitVal="1.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaIntensity"
+            InitVal="0.140"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaColorR"
+            InitVal="1.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaColorG"
+            InitVal="0.690"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaColorB"
+            InitVal="0.690"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+    </Model>
+
+    <Model
+        _Action="AddOrReplace"
+        _SelectorKeys="Name"
+        Name="wr3m2_set">
+        <Unit
+            VarName="Bloom"
+            InitVal="1.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomWidth"
+            InitVal="4.210"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomOrigTerm"
+            InitVal="1.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomBlurTerm"
+            InitVal="0.250"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomThreshold"
+            InitVal="0.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomIntensity"
+            InitVal="0.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="Sepia"
+            InitVal="1.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaIntensity"
+            InitVal="0.070"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaColorR"
+            InitVal="1.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaColorG"
+            InitVal="0.500"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaColorB"
+            InitVal="0.500"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+    </Model>
+
+    <Model
+        _Action="AddOrReplace"
+        _SelectorKeys="Name"
+        Name="wr3m2_night">
+        <Unit
+            VarName="Bloom"
+            InitVal="1.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomWidth"
+            InitVal="2.830"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomOrigTerm"
+            InitVal="0.760"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomBlurTerm"
+            InitVal="0.140"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomThreshold"
+            InitVal="0.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomIntensity"
+            InitVal="0.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="Sepia"
+            InitVal="1.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaIntensity"
+            InitVal="0.220"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaColorR"
+            InitVal="0.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaColorG"
+            InitVal="0.500"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaColorB"
+            InitVal="1.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+    </Model>
+
+    <Model
+        _Action="AddOrReplace"
+        _SelectorKeys="Name"
+        Name="wr3m2_rain">
+        <Unit
+            VarName="Bloom"
+            InitVal="1.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomWidth"
+            InitVal="2.830"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomOrigTerm"
+            InitVal="0.910"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomBlurTerm"
+            InitVal="0.290"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomThreshold"
+            InitVal="0.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomIntensity"
+            InitVal="0.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="Sepia"
+            InitVal="1.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaIntensity"
+            InitVal="0.140"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaColorR"
+            InitVal="0.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaColorG"
+            InitVal="0.500"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaColorB"
+            InitVal="1.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+    </Model>
+
+    <Model
+        _Action="AddOrReplace"
+        _SelectorKeys="Name"
+        Name="wr4m1_day">
+        <Unit
+            VarName="Bloom"
+            InitVal="1.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomWidth"
+            InitVal="2.330"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomOrigTerm"
+            InitVal="0.940"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomBlurTerm"
+            InitVal="0.220"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomThreshold"
+            InitVal="1.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomIntensity"
+            InitVal="0.030"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="Sepia"
+            InitVal="1.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaIntensity"
+            InitVal="0.090"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaColorR"
+            InitVal="1.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaColorG"
+            InitVal="0.630"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaColorB"
+            InitVal="0.260"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+    </Model>
+
+    <Model
+        _Action="AddOrReplace"
+        _SelectorKeys="Name"
+        Name="wr4m1_set">
+        <Unit
+            VarName="Bloom"
+            InitVal="1.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomWidth"
+            InitVal="2.830"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomOrigTerm"
+            InitVal="0.940"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomBlurTerm"
+            InitVal="0.170"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomThreshold"
+            InitVal="1.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomIntensity"
+            InitVal="0.040"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="Sepia"
+            InitVal="1.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaIntensity"
+            InitVal="0.160"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaColorR"
+            InitVal="1.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaColorG"
+            InitVal="0.500"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaColorB"
+            InitVal="0.250"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+    </Model>
+
+    <Model
+        _Action="AddOrReplace"
+        _SelectorKeys="Name"
+        Name="wr4m1_rise">
+        <Unit
+            VarName="Bloom"
+            InitVal="1.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomWidth"
+            InitVal="0.350"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomOrigTerm"
+            InitVal="0.830"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomBlurTerm"
+            InitVal="0.170"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomThreshold"
+            InitVal="1.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomIntensity"
+            InitVal="0.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="Sepia"
+            InitVal="1.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaIntensity"
+            InitVal="0.180"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaColorR"
+            InitVal="1.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaColorG"
+            InitVal="0.560"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaColorB"
+            InitVal="0.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+    </Model>
+
+    <Model
+        _Action="AddOrReplace"
+        _SelectorKeys="Name"
+        Name="wr4m1_night">
+        <Unit
+            VarName="Bloom"
+            InitVal="1.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomWidth"
+            InitVal="3.750"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomOrigTerm"
+            InitVal="0.880"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomBlurTerm"
+            InitVal="0.260"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomThreshold"
+            InitVal="0.890"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomIntensity"
+            InitVal="0.110"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="Sepia"
+            InitVal="1.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaIntensity"
+            InitVal="0.220"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaColorR"
+            InitVal="0.470"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaColorG"
+            InitVal="0.660"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaColorB"
+            InitVal="0.820"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+    </Model>
+
+    <Model
+        _Action="AddOrReplace"
+        _SelectorKeys="Name"
+        Name="wr4m1_day_soft">
+        <Unit
+            VarName="Bloom"
+            InitVal="1.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomWidth"
+            InitVal="-0.390"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomOrigTerm"
+            InitVal="0.930"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomBlurTerm"
+            InitVal="0.290"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomThreshold"
+            InitVal="1.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomIntensity"
+            InitVal="0.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="Sepia"
+            InitVal="8628610433664443300000000000000000.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaIntensity"
+            InitVal="0.130"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaColorR"
+            InitVal="0.740"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaColorG"
+            InitVal="0.520"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaColorB"
+            InitVal="0.960"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+    </Model>
+
+    <Model
+        _Action="AddOrReplace"
+        _SelectorKeys="Name"
+        Name="wr4m1_rise_soft">
+        <Unit
+            VarName="Bloom"
+            InitVal="1.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomWidth"
+            InitVal="6.050"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomOrigTerm"
+            InitVal="0.910"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomBlurTerm"
+            InitVal="0.220"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomThreshold"
+            InitVal="0.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomIntensity"
+            InitVal="0.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="Sepia"
+            InitVal="8628610433664443300000000000000000.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaIntensity"
+            InitVal="0.110"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaColorR"
+            InitVal="1.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaColorG"
+            InitVal="0.500"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaColorB"
+            InitVal="0.500"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+    </Model>
+
+    <Model
+        _Action="AddOrReplace"
+        _SelectorKeys="Name"
+        Name="wr4m1_set_soft">
+        <Unit
+            VarName="Bloom"
+            InitVal="1.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomWidth"
+            InitVal="19.850"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomOrigTerm"
+            InitVal="0.840"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomBlurTerm"
+            InitVal="0.170"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomThreshold"
+            InitVal="1.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomIntensity"
+            InitVal="0.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="Sepia"
+            InitVal="1.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaIntensity"
+            InitVal="0.080"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaColorR"
+            InitVal="1.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaColorG"
+            InitVal="0.910"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaColorB"
+            InitVal="0.910"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+    </Model>
+
+    <Model
+        _Action="AddOrReplace"
+        _SelectorKeys="Name"
+        Name="wSunriseRain_r1m3">
+        <Unit
+            VarName="Bloom"
+            InitVal="1.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomWidth"
+            InitVal="0.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomOrigTerm"
+            InitVal="0.580"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomBlurTerm"
+            InitVal="0.170"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomThreshold"
+            InitVal="0.830"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomIntensity"
+            InitVal="0.090"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="Sepia"
+            InitVal="1.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaIntensity"
+            InitVal="0.420"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaColorR"
+            InitVal="0.810"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaColorG"
+            InitVal="0.940"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaColorB"
+            InitVal="0.560"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+    </Model>
+
+    <Model
+        _Action="AddOrReplace"
+        _SelectorKeys="Name"
+        Name="wSunsetRain_r1m3">
+        <Unit
+            VarName="Bloom"
+            InitVal="1.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomWidth"
+            InitVal="-2.080"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomOrigTerm"
+            InitVal="0.660"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomBlurTerm"
+            InitVal="0.240"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomThreshold"
+            InitVal="0.820"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomIntensity"
+            InitVal="0.190"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="Sepia"
+            InitVal="1.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaIntensity"
+            InitVal="0.470"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaColorR"
+            InitVal="0.720"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaColorG"
+            InitVal="0.830"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaColorB"
+            InitVal="0.560"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+    </Model>
+
+    <Model
+        _Action="AddOrReplace"
+        _SelectorKeys="Name"
+        Name="wNightRain_r1m3">
+        <Unit
+            VarName="Bloom"
+            InitVal="1.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomWidth"
+            InitVal="-1.110"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomOrigTerm"
+            InitVal="0.710"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomBlurTerm"
+            InitVal="0.090"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomThreshold"
+            InitVal="1.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomIntensity"
+            InitVal="0.180"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="Sepia"
+            InitVal="1.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaIntensity"
+            InitVal="0.210"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaColorR"
+            InitVal="0.120"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaColorG"
+            InitVal="0.140"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaColorB"
+            InitVal="0.070"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+    </Model>
+
+    <Model
+        _Action="AddOrReplace"
+        _SelectorKeys="Name"
+        Name="wMM_sunrise">
+        <Unit
+            VarName="Bloom"
+            InitVal="1.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomWidth"
+            InitVal="0.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomOrigTerm"
+            InitVal="0.880"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomBlurTerm"
+            InitVal="0.110"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomThreshold"
+            InitVal="0.890"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomIntensity"
+            InitVal="0.090"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="Sepia"
+            InitVal="1.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaIntensity"
+            InitVal="0.090"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaColorR"
+            InitVal="1.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaColorG"
+            InitVal="0.750"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaColorB"
+            InitVal="0.650"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+    </Model>
+
+    <Model
+        _Action="AddOrReplace"
+        _SelectorKeys="Name"
+        Name="wMM_day">
+        <Unit
+            VarName="Bloom"
+            InitVal="1.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomWidth"
+            InitVal="0.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomOrigTerm"
+            InitVal="0.830"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomBlurTerm"
+            InitVal="0.190"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomThreshold"
+            InitVal="0.880"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomIntensity"
+            InitVal="0.080"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="Sepia"
+            InitVal="1.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaIntensity"
+            InitVal="0.110"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaColorR"
+            InitVal="1.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaColorG"
+            InitVal="0.900"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaColorB"
+            InitVal="0.790"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+    </Model>
+
+    <Model
+        _Action="AddOrReplace"
+        _SelectorKeys="Name"
+        Name="wMM_sunset">
+        <Unit
+            VarName="Bloom"
+            InitVal="1.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomWidth"
+            InitVal="-0.140"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomOrigTerm"
+            InitVal="0.810"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomBlurTerm"
+            InitVal="0.210"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomThreshold"
+            InitVal="0.910"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomIntensity"
+            InitVal="0.080"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="Sepia"
+            InitVal="8628610433664443300000000000000000.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaIntensity"
+            InitVal="0.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaColorR"
+            InitVal="0.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaColorG"
+            InitVal="0.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaColorB"
+            InitVal="0.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+    </Model>
+
+    <Model
+        _Action="AddOrReplace"
+        _SelectorKeys="Name"
+        Name="wMM_night">
+        <Unit
+            VarName="Bloom"
+            InitVal="1.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomWidth"
+            InitVal="0.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomOrigTerm"
+            InitVal="0.660"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomBlurTerm"
+            InitVal="0.130"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomThreshold"
+            InitVal="0.830"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomIntensity"
+            InitVal="0.130"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="Sepia"
+            InitVal="1.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaIntensity"
+            InitVal="0.570"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaColorR"
+            InitVal="0.650"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaColorG"
+            InitVal="1.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaColorB"
+            InitVal="1.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+    </Model>
+
+    <Model
+        _Action="AddOrReplace"
+        _SelectorKeys="Name"
+        Name="wr1m1_rise_rain">
+        <Unit
+            VarName="Bloom"
+            InitVal="1.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomWidth"
+            InitVal="0.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomOrigTerm"
+            InitVal="0.850"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomBlurTerm"
+            InitVal="0.140"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomThreshold"
+            InitVal="0.890"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomIntensity"
+            InitVal="0.080"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="Sepia"
+            InitVal="1.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaIntensity"
+            InitVal="0.280"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaColorR"
+            InitVal="0.520"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaColorG"
+            InitVal="0.750"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaColorB"
+            InitVal="1.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+    </Model>
+
+    <Model
+        _Action="AddOrReplace"
+        _SelectorKeys="Name"
+        Name="wr1m1_day_rain">
+        <Unit
+            VarName="Bloom"
+            InitVal="1.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomWidth"
+            InitVal="0.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomOrigTerm"
+            InitVal="0.740"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomBlurTerm"
+            InitVal="0.140"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomThreshold"
+            InitVal="0.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomIntensity"
+            InitVal="0.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="Sepia"
+            InitVal="1.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaIntensity"
+            InitVal="0.450"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaColorR"
+            InitVal="0.350"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaColorG"
+            InitVal="0.680"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaColorB"
+            InitVal="1.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+    </Model>
+
+    <Model
+        _Action="AddOrReplace"
+        _SelectorKeys="Name"
+        Name="wr1m1_set_rain">
+        <Unit
+            VarName="Bloom"
+            InitVal="1.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomWidth"
+            InitVal="0.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomOrigTerm"
+            InitVal="0.850"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomBlurTerm"
+            InitVal="0.140"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomThreshold"
+            InitVal="0.850"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomIntensity"
+            InitVal="0.110"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="Sepia"
+            InitVal="1.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaIntensity"
+            InitVal="0.420"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaColorR"
+            InitVal="0.450"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaColorG"
+            InitVal="0.680"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaColorB"
+            InitVal="1.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+    </Model>
+
+    <Model
+        _Action="AddOrReplace"
+        _SelectorKeys="Name"
+        Name="wr1m1_night_rain">
+        <Unit
+            VarName="Bloom"
+            InitVal="1.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomWidth"
+            InitVal="0.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomOrigTerm"
+            InitVal="0.580"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomBlurTerm"
+            InitVal="0.140"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomThreshold"
+            InitVal="0.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomIntensity"
+            InitVal="0.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="Sepia"
+            InitVal="1.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaIntensity"
+            InitVal="0.480"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaColorR"
+            InitVal="0.290"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaColorG"
+            InitVal="0.640"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaColorB"
+            InitVal="1.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+    </Model>
+
+    <Model
+        _Action="AddOrReplace"
+        _SelectorKeys="Name"
+        Name="wr1m2_rise_rain">
+        <Unit
+            VarName="Bloom"
+            InitVal="1.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomWidth"
+            InitVal="-2.570"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomOrigTerm"
+            InitVal="0.740"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomBlurTerm"
+            InitVal="0.280"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomThreshold"
+            InitVal="0.710"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomIntensity"
+            InitVal="0.030"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="Sepia"
+            InitVal="8588045614457140000000000000000000.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaIntensity"
+            InitVal="0.080"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaColorR"
+            InitVal="0.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaColorG"
+            InitVal="1.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaColorB"
+            InitVal="1.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+    </Model>
+
+    <Model
+        _Action="AddOrReplace"
+        _SelectorKeys="Name"
+        Name="wr1m2_day_rain">
+        <Unit
+            VarName="Bloom"
+            InitVal="1.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomWidth"
+            InitVal="-3.540"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomOrigTerm"
+            InitVal="0.890"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomBlurTerm"
+            InitVal="0.010"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomThreshold"
+            InitVal="0.890"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomIntensity"
+            InitVal="0.090"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="Sepia"
+            InitVal="8588045614457140000000000000000000.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaIntensity"
+            InitVal="0.090"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaColorR"
+            InitVal="1.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaColorG"
+            InitVal="0.500"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaColorB"
+            InitVal="0.750"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+    </Model>
+
+    <Model
+        _Action="AddOrReplace"
+        _SelectorKeys="Name"
+        Name="wr1m2_set_rain">
+        <Unit
+            VarName="Bloom"
+            InitVal="1.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomWidth"
+            InitVal="-2.080"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomOrigTerm"
+            InitVal="0.560"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomBlurTerm"
+            InitVal="0.240"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomThreshold"
+            InitVal="0.890"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomIntensity"
+            InitVal="0.130"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="Sepia"
+            InitVal="8588045614457140000000000000000000.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaIntensity"
+            InitVal="0.250"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaColorR"
+            InitVal="1.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaColorG"
+            InitVal="0.770"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaColorB"
+            InitVal="0.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+    </Model>
+
+    <Model
+        _Action="AddOrReplace"
+        _SelectorKeys="Name"
+        Name="wr1m2_night_rain">
+        <Unit
+            VarName="Bloom"
+            InitVal="1.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomWidth"
+            InitVal="0.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomOrigTerm"
+            InitVal="1.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomBlurTerm"
+            InitVal="0.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomThreshold"
+            InitVal="0.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="BloomIntensity"
+            InitVal="0.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="Sepia"
+            InitVal="8588045614457140000000000000000000.000"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaIntensity"
+            InitVal="0.320"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaColorR"
+            InitVal="0.140"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaColorG"
+            InitVal="0.260"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+
+        <Unit
+            VarName="SepiaColorB"
+            InitVal="0.340"
+            Param1="0"
+            Param2="0"
+            Param3="0"
+            Param4="0"
+            Action="none"/>
+    </Model>
+</Effects>

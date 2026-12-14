@@ -2,86 +2,276 @@
 
 <icons>
     <Item
-        _Action="Modify"
+        _Action="Add"
+        _SelectorKeys="id"
+        id="uralCab06"
+        file="data\if\ico\InventoryDlg\ural\Ural_Cab05.dds"
+        file1=""/>
+
+    <Item
+        _Action="Add"
+        _SelectorKeys="id"
+        id="uralCargo06"
+        file="data\if\ico\InventoryDlg\ural\Ural_Cargo03.dds"
+        file1=""/>
+
+    <Item
+        _Action="Add"
+        _SelectorKeys="id"
+        id="denscoutCab"
+        file="data\if\ico\InventoryDlg\scout\denscoutcab.dds"
+        file1=""/>
+
+    <Item
+        _Action="Add"
         _SelectorKeys="id"
         id="additional_durability3"
-        file="data\if\ico_hd\InventoryDlg\Gadgets\sml_gadget1_v3.dds"/>
+        file="data\if\ico_hd\InventoryDlg\Gadgets\sml_gadget1_v3.dds"
+        file1=""/>
 
     <Item
-        _Action="Modify"
+        _Action="Add"
         _SelectorKeys="id"
         id="add_stability_and_speed2"
-        file="data\if\ico_hd\InventoryDlg\Gadgets\sml_gadget4_v4.dds"/>
+        file="data\if\ico_hd\InventoryDlg\Gadgets\sml_gadget4_v4.dds"
+        file1=""/>
 
     <Item
         _Action="Modify"
         _SelectorKeys="id"
+        id="TownPorto"
+        file1="data\if\ico\LocalMap\icn_dock.dds"/>
+
+    <Item
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="TownPesht"
+        file1="data\if\ico\LocalMap\icn_bridgetown.dds"/>
+
+    <Item
+        _Action="Add"
+        _SelectorKeys="id"
+        id="TownOldCibilla"
+        file1="data\if\ico\LocalMap\icn_town.dds"
+        file=""/>
+
+    <Item
+        _Action="Add"
+        _SelectorKeys="id"
+        id="r1m6_Kateberg"
+        file1="data\if\ico\LocalMap\icn_town.dds"
+        file=""/>
+
+    <Item
+        _Action="Add"
+        _SelectorKeys="id"
+        id="TownMoska"
+        file1="data\if\ico\LocalMap\icn_town.dds"
+        file=""/>
+
+    <Item
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="r1m1_FreedomVillage"
+        file1="data\if\ico\LocalMap\icn_oilvillage.dds"/>
+
+    <Item
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="r1m3_OilMineVillage"
+        file1="data\if\ico\LocalMap\icn_oilpump.dds"/>
+
+    <Item
+        _Action="Add"
+        _SelectorKeys="id"
+        id="r3_NearOracul"
+        file1="data\if\ico\LocalMap\icn_outpost.dds"
+        file=""/>
+
+    <Item
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="PetrolStationTown"
+        file1="data\if\ico\LocalMap\icn_gasstation.dds"/>
+
+    <Item
+        _Action="Add"
+        _SelectorKeys="id"
+        id="PetrolStationTown_NoSt"
+        file1="data\if\ico\LocalMap\icn_gasstation.dds"
+        file=""/>
+
+    <Item
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="r4_OilCity"
+        file1="data\if\ico\LocalMap\icn_oilpump.dds"/>
+
+    <Item
+        _Action="Add"
+        _SelectorKeys="id"
+        id="r1m6_DreenorVillage"
+        file1="data\if\ico\LocalMap\icn_village.dds"
+        file=""/>
+
+    <Item
+        _Action="Add"
+        _SelectorKeys="id"
+        id="r1m1_Sosnovka"
+        file1="data\if\ico\LocalMap\icn_village.dds"
+        file=""/>
+
+    <Item
+        _Action="Add"
+        _SelectorKeys="id"
+        id="r1m1_Lukoil"
+        file1="data\if\ico\LocalMap\icn_village.dds"
+        file=""/>
+
+    <Item
+        _Action="Add"
+        _SelectorKeys="id"
+        id="r1m1_Svalka"
+        file1="data\if\ico\LocalMap\icn_village.dds"
+        file=""/>
+
+    <Item
+        _Action="Add"
+        _SelectorKeys="id"
+        id="r1m1_Ruin"
+        file1="data\if\ico\LocalMap\icn_village.dds"
+        file=""/>
+
+    <Item
+        _Action="Add"
+        _SelectorKeys="id"
+        id="r1m1_Kolhoz"
+        file1="data\if\ico\LocalMap\icn_town.dds"
+        file=""/>
+
+    <Item
+        _Action="Add"
+        _SelectorKeys="id"
+        id="r1m6_MudrecStation"
+        file1="data\if\ico\LocalMap\icn_village.dds"
+        file=""/>
+
+    <Item
+        _Action="Add"
+        _SelectorKeys="id"
+        id="r1m5_LaBelle"
+        file1="data\if\ico\LocalMap\icn_village.dds"
+        file=""/>
+
+    <Item
+        _Action="Add"
+        _SelectorKeys="id"
+        id="r5_Malinovka"
+        file1="data\if\ico\LocalMap\icn_village.dds"
+        file=""/>
+
+    <Item
+        _Action="Add"
+        _SelectorKeys="id"
+        id="r1m3_Circus"
+        file1="data\if\ico\LocalMap\icn_town.dds"
+        file=""/>
+
+    <Item
+        _Action="Add"
+        _SelectorKeys="id"
+        id="r3m2_OracleComplex"
+        file1="data\if\ico\LocalMap\icn_oraclebase.dds"
+        file=""/>
+
+    <Item
+        _Action="Add"
+        _SelectorKeys="id"
+        id="ToR1M5"
+        file1="data\if\ico\LocalMap\icn_exit.dds"
+        file=""/>
+
+    <Item
+        _Action="Add"
+        _SelectorKeys="id"
         id="Belong_1035"
+        file="data\if\ico\clans\vagabonds03.dds"
         file1="data\if\ico_hd\clans\vagabonds02.dds"/>
 
     <Item
         _Action="Modify"
         _SelectorKeys="id"
         id="Belong_1061"
+        file="data\if\ico\clans\militarists03.dds"
         file1="data\if\ico_hd\clans\militarists02.dds"/>
 
     <Item
         _Action="Modify"
         _SelectorKeys="id"
         id="Belong_1080"
+        file="data\if\ico\clans\refuelers03.dds"
         file1="data\if\ico_hd\clans\refuelers02.dds"/>
 
     <Item
-        _Action="Modify"
+        _Action="Add"
         _SelectorKeys="id"
         id="Belong_1082"
+        file="data\if\ico\clans\druids03.dds"
         file1="data\if\ico_hd\clans\druids02.dds"/>
 
     <Item
-        _Action="Modify"
+        _Action="Add"
         _SelectorKeys="id"
         id="Belong_1083"
+        file="data\if\ico\clans\antimilitarists03.dds"
         file1="data\if\ico_hd\clans\antimilitarists02.dds"/>
 
     <Item
-        _Action="Modify"
+        _Action="Add"
         _SelectorKeys="id"
         id="Belong_1084"
+        file="data\if\ico\clans\fishermen03.dds"
         file1="data\if\ico_hd\clans\fishermen02.dds"/>
 
     <Item
-        _Action="Modify"
+        _Action="Add"
         _SelectorKeys="id"
         id="Belong_1085"
+        file="data\if\ico\clans\fishermen03.dds"
         file1="data\if\ico_hd\clans\fishermen02.dds"/>
 
     <Item
-        _Action="Modify"
+        _Action="Add"
         _SelectorKeys="id"
         id="Belong_1088"
+        file="data\if\ico\clans\trappers03.dds"
         file1="data\if\ico_hd\clans\trappers02.dds"/>
 
     <Item
-        _Action="Modify"
+        _Action="Add"
         _SelectorKeys="id"
         id="Belong_1089"
+        file="data\if\ico\clans\bounty_hunters03.dds"
         file1="data\if\ico_hd\clans\bounty_hunters02.dds"/>
 
     <Item
-        _Action="Modify"
+        _Action="Add"
         _SelectorKeys="id"
         id="Belong_1090"
+        file="data\if\ico\clans\beer03.dds"
         file1="data\if\ico_hd\clans\beer02.dds"/>
 
     <Item
-        _Action="Modify"
+        _Action="Add"
         _SelectorKeys="id"
         id="Belong_1091"
+        file="data\if\ico\clans\bounty_hunters03.dds"
         file1="data\if\ico_hd\clans\bounty_hunters02.dds"/>
 
     <Item
-        _Action="Modify"
+        _Action="Add"
         _SelectorKeys="id"
         id="Belong_1092"
+        file="data\if\ico\clans\hermits03.dds"
         file1="data\if\ico_hd\clans\hermits02.dds"/>
 </icons>

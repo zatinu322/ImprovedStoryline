@@ -52,7 +52,7 @@ merge_instructions:
 options_base_dir: options
  
 # installator compatibility
-patcher_version_requirement: "3.0.6"
+patcher_version_requirement: "4.0"
 
 # community patch requirements
 prerequisites:

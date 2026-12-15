@@ -1,6 +1,6 @@
 if ISL_VERSION == nil then
     ISL_TYPE = "HD"
-    ISL_BUILD = "261211a"
+    ISL_BUILD = "261215a"
 
     ISL_VERSION = "200-"..ISL_BUILD.."-"..ISL_TYPE
 

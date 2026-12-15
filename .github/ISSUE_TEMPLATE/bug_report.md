@@ -1,18 +1,18 @@
 ---
-name: Репорт бага
-about: Сообщите о баге, с которым вы столкнулись
+name: Репорт бага / Bug report
+about: Опишите возникшую проблему / Describe a problem you encounter.
 title: ''
 labels: ''
 assignees: ''
 
 ---
 
-### Current behavior  
+### Current behavior
 
 <!-- Подробно и чётко опишите возникшую проблему. -->
 <!-- Provide clear and concise description of what the bug is. -->
 
-### Expected behavior  
+### Expected behavior
 
 <!-- Подробно и чётко опишите, какое поведение игры вы ожидали. -->
 <!-- Provide clear and concise description of what you expected to happen. -->

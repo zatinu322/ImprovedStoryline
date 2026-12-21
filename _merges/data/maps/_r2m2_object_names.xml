@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="windows-1251" standalone="yes" ?>
+
+<ObjectNames>
+    <Object
+        _Action="Add"
+        _SelectorKeys="Name"
+        Name="MrShlyapa1"
+        FullName="Мистер Шляпа"/>
+
+    <Object
+        _Action="Add"
+        _SelectorKeys="Name"
+        Name="MrShlyapa2"
+        FullName="Мистер Шляпа"/>
+
+    <Object
+        _Action="Add"
+        _SelectorKeys="Name"
+        Name="MrShlyapa3"
+        FullName="Мистер Шляпа"/>
+
+    <Object
+        _Action="Add"
+        _SelectorKeys="Name"
+        Name="MrShlyapaEmpty"
+        FullName=" "/>
+
+    <Object
+        _Action="Add"
+        _SelectorKeys="Name"
+        Name="Ateist1"
+        FullName="Крестьянка Алессандра"/>
+
+    <Object
+        _Action="Add"
+        _SelectorKeys="Name"
+        Name="Ateist2"
+        FullName="Заправщик Флавио"/>
+
+    <Object
+        _Action="Add"
+        _SelectorKeys="Name"
+        Name="Eretik"
+        FullName="Еретик"/>
+
+    <Object
+        _Action="Add"
+        _SelectorKeys="Name"
+        Name="Eretik_1"
+        FullName="Еретик"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="RecruiterInAR"
+        FullName="Вербовщик Хукс"/>
+
+    <Object
+        _Action="Add"
+        _SelectorKeys="Name"
+        Name="CaptainInAR"
+        FullName="Капитан стражи"/>
+
+    <Object
+        _Action="Add"
+        _SelectorKeys="Name"
+        Name="TrashFarmer1"
+        FullName="Мусорщик Сакс"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="EnterToSubmarine_loc"
+        FullName="Порт в Вахат"/>
+
+    <Object
+        _Action="Add"
+        _SelectorKeys="Name"
+        Name="Kartograph1"
+        FullName="Картограф"/>
+
+    <Object
+        _Action="Add"
+        _SelectorKeys="Name"
+        Name="Kartograph2"
+        FullName="Картограф"/>
+
+    <Object
+        _Action="Add"
+        _SelectorKeys="Name"
+        Name="WorkerEscapist"
+        FullName="Оппозиционер Алекс"/>
+
+    <Object
+        _Action="Add"
+        _SelectorKeys="Name"
+        Name="RecruiterInAR1"
+        FullName="Вербовщик Хукс"/>
+</ObjectNames>

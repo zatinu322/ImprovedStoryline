@@ -155,7 +155,7 @@
 	</trigger>
 
 	<!-- Создание случайных врагов по всей карте -->
-	<trigger Name="GAMER_FUN" active="1">
+	<trigger Name="GAMER_FUN" active="0">
 		<event timeout="300" eventid="GE_TIME_PERIOD" />
 		<script>
 			local RandModel = {	"r1m1_bug01",

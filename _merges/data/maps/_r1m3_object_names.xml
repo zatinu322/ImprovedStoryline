@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="windows-1251" standalone="yes" ?>
+
+<ObjectNames>
+    <Object
+        _Action="Add"
+        _SelectorKeys="Name"
+        Name="ExplosiveShop"
+        FullName="Магазин &quot;Пиротехник&quot;"/>
+
+    <Object
+        _Action="Add"
+        _SelectorKeys="Name"
+        Name="DecidePlz"
+        FullName="Финальный выбор"/>
+
+    <Object
+        _Action="Add"
+        _SelectorKeys="Name"
+        Name="BanditVyshka"
+        FullName="Головорез Лунтик"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="BanditPeshtGuardian"
+        FullName="Охранник Дак"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="Bonny"
+        FullName="Кочевник Блайд"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="Bonny1"
+        FullName="Кочевник Блайд"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="AsgardBarman"
+        FullName="Бармен Павло"/>
+
+    <Object
+        _Action="Add"
+        _SelectorKeys="Name"
+        Name="UnknownFromTunel1"
+        FullName="Незнакомец"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="MininWorker2"
+        FullName="Караванщик Рид"/>
+
+    <Object
+        _Action="Add"
+        _SelectorKeys="Name"
+        Name="AboutThief1"
+        FullName="Полковник Гиббонс"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="TheBanditOilMine"
+        FullName="НЕФТЯНАЯ ВЫШКА"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="CircusMan"
+        FullName="Погорелица"/>
+
+    <Object
+        _Action="Add"
+        _SelectorKeys="Name"
+        Name="Kartograph1"
+        FullName="Картограф"/>
+
+    <Object
+        _Action="Add"
+        _SelectorKeys="Name"
+        Name="Kartograph2"
+        FullName="Картограф"/>
+
+    <Object
+        _Action="Add"
+        _SelectorKeys="Name"
+        Name="Kartograph3"
+        FullName="Картограф"/>
+
+    <Object
+        _Action="Add"
+        _SelectorKeys="Name"
+        Name="SharkyWorker"
+        FullName="Рабочий Шарки"/>
+
+    <Object
+        _Action="Add"
+        _SelectorKeys="Name"
+        Name="AivenGo"
+        FullName="Айвен Го"/>
+
+    <Object
+        _Action="Add"
+        _SelectorKeys="Name"
+        Name="r1m3_Circus_1"
+        FullName="ЦЕНТР РАЗВЛЕЧЕНИЙ"/>
+
+    <Object
+        _Action="Add"
+        _SelectorKeys="Name"
+        Name="r1m3_Circus_1_enter"
+        FullName="ЦЕНТР РАЗВЛЕЧЕНИЙ"/>
+</ObjectNames>

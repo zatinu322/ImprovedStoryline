@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="windows-1251" standalone="yes" ?>
+
+<ObjectNames>
+    <Object
+        _Action="Add"
+        _SelectorKeys="Name"
+        Name="TheOldSibilla"
+        FullName="СТАРАЯ СИБИЛЛА"/>
+
+    <Object
+        _Action="Add"
+        _SelectorKeys="Name"
+        Name="TheNewSibilla"
+        FullName="НОВАЯ СИБИЛЛА"/>
+
+    <Object
+        _Action="Add"
+        _SelectorKeys="Name"
+        Name="TheOldSibilla_Workshop"
+        FullName="Мастерская"/>
+
+    <Object
+        _Action="Add"
+        _SelectorKeys="Name"
+        Name="TheNewSibilla_Workshop"
+        FullName="Мастерская"/>
+
+    <Object
+        _Action="Add"
+        _SelectorKeys="Name"
+        Name="TheOldSibilla_Shop"
+        FullName="Магазин"/>
+
+    <Object
+        _Action="Add"
+        _SelectorKeys="Name"
+        Name="TheNewSibilla_Shop"
+        FullName="Магазин"/>
+
+    <Object
+        _Action="Add"
+        _SelectorKeys="Name"
+        Name="TheOldSibilla_Bar"
+        FullName="Штаб"/>
+
+    <Object
+        _Action="Add"
+        _SelectorKeys="Name"
+        Name="TheNewSibilla_Bar"
+        FullName="Командный пункт"/>
+
+    <Object
+        _Action="Add"
+        _SelectorKeys="Name"
+        Name="AMRekruter"
+        FullName="Рекрутёр Жильбер"/>
+
+    <Object
+        _Action="Add"
+        _SelectorKeys="Name"
+        Name="AMLider"
+        FullName="Лидер Одетт"/>
+
+    <Object
+        _Action="Add"
+        _SelectorKeys="Name"
+        Name="ProfessorMal"
+        FullName="Профессор Мал"/>
+
+    <Object
+        _Action="Add"
+        _SelectorKeys="Name"
+        Name="Senat_1"
+        FullName="Сенатор Шварц"/>
+
+    <Object
+        _Action="Add"
+        _SelectorKeys="Name"
+        Name="Senat_2"
+        FullName="Сенатор Шварц"/>
+
+    <Object
+        _Action="Add"
+        _SelectorKeys="Name"
+        Name="MrShlyapa"
+        FullName="Мистер Шляпа"/>
+
+    <Object
+        _Action="Add"
+        _SelectorKeys="Name"
+        Name="TuzVerb1"
+        FullName="Вербовщик Хэнк"/>
+
+    <Object
+        _Action="Add"
+        _SelectorKeys="Name"
+        Name="Kartograph1"
+        FullName="Картограф"/>
+
+    <Object
+        _Action="Add"
+        _SelectorKeys="Name"
+        Name="Kartograph2"
+        FullName="Картограф"/>
+
+    <Object
+        _Action="Add"
+        _SelectorKeys="Name"
+        Name="Kartograph3"
+        FullName="Картограф"/>
+
+    <Object
+        _Action="Add"
+        _SelectorKeys="Name"
+        Name="EngineerEscapist"
+        FullName="Инженер Микаэль"/>
+
+    <Object
+        _Action="Add"
+        _SelectorKeys="Name"
+        Name="PlayerNjeri"
+        FullName=" "/>
+</ObjectNames>

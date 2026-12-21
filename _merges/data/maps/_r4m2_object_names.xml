@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="windows-1251" standalone="yes" ?>
+
+<ObjectNames>
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="ScientiferVillage"
+        FullName="Убежище Серго"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="ScientiferVillage_Bar"
+        FullName="Бункер"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="ScientiferVillage_Bar_Scientif"
+        FullName="Серго"/>
+</ObjectNames>

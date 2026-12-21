@@ -1,0 +1,255 @@
+<?xml version="1.0" encoding="windows-1251" standalone="yes" ?>
+
+<ObjectNames>
+    <Object
+        _Action="Add"
+        _SelectorKeys="Name"
+        Name="CaptainZhukov"
+        FullName="Капитан Жуков"/>
+
+    <Object
+        _Action="Add"
+        _SelectorKeys="Name"
+        Name="Vasily"
+        FullName="Наёмник Василий"/>
+
+    <Object
+        _Action="Add"
+        _SelectorKeys="Name"
+        Name="VasilyBar"
+        FullName="Наёмник Василий"/>
+
+    <Object
+        _Action="Add"
+        _SelectorKeys="Name"
+        Name="TheGloohoeVillage_Bar"
+        FullName="Бар &quot;На грани&quot;"/>
+
+    <Object
+        _Action="Add"
+        _SelectorKeys="Name"
+        Name="TheGloohoe_Bar_Barman"
+        FullName="Барменша Илона"/>
+
+    <Object
+        _Action="Add"
+        _SelectorKeys="Name"
+        Name="LisaSouth"
+        FullName="Лиса"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="TheContraVillage_Bar_Barman"
+        FullName="Барменша Уляна"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="CS"
+        FullName="Пьяница Петро"/>
+
+    <Object
+        _Action="Add"
+        _SelectorKeys="Name"
+        Name="TheFreedom_deploy"
+        FullName="ТРОИЦКОЕ"/>
+
+    <Object
+        _Action="Add"
+        _SelectorKeys="Name"
+        Name="Sosnovka"
+        FullName="СОСНОВКА"/>
+
+    <Object
+        _Action="Add"
+        _SelectorKeys="Name"
+        Name="Sosnovka_Shop"
+        FullName="Рынок"/>
+
+    <Object
+        _Action="Add"
+        _SelectorKeys="Name"
+        Name="Sosnovka_Workshop"
+        FullName="Мастерская"/>
+
+    <Object
+        _Action="Add"
+        _SelectorKeys="Name"
+        Name="Sosnovka_Bar"
+        FullName="Бар &quot;У лесопилки&quot;"/>
+
+    <Object
+        _Action="Add"
+        _SelectorKeys="Name"
+        Name="Sosnovka_Bar_Barman"
+        FullName="Барменша Сова"/>
+
+    <Object
+        _Action="Add"
+        _SelectorKeys="Name"
+        Name="Sosnovka_enter"
+        FullName="СОСНОВКА"/>
+
+    <Object
+        _Action="Add"
+        _SelectorKeys="Name"
+        Name="Lukoil"
+        FullName="ЧЕСНОКОЙЛ"/>
+
+    <Object
+        _Action="Add"
+        _SelectorKeys="Name"
+        Name="Lukoil_Shop"
+        FullName="Магазин"/>
+
+    <Object
+        _Action="Add"
+        _SelectorKeys="Name"
+        Name="Lukoil_Workshop"
+        FullName="Мастерская"/>
+
+    <Object
+        _Action="Add"
+        _SelectorKeys="Name"
+        Name="Lukoil_Bar"
+        FullName="Бар &quot;Капля нефти&quot;"/>
+
+    <Object
+        _Action="Add"
+        _SelectorKeys="Name"
+        Name="Lukoil_Bar_Barman"
+        FullName="Барменша Гайка"/>
+
+    <Object
+        _Action="Add"
+        _SelectorKeys="Name"
+        Name="Lukoil_enter"
+        FullName="ЧЕСНОКОЙЛ"/>
+
+    <Object
+        _Action="Add"
+        _SelectorKeys="Name"
+        Name="Svalka"
+        FullName="РЖАВЕНСК"/>
+
+    <Object
+        _Action="Add"
+        _SelectorKeys="Name"
+        Name="Svalka_Shop"
+        FullName="Магазин"/>
+
+    <Object
+        _Action="Add"
+        _SelectorKeys="Name"
+        Name="Svalka_Workshop"
+        FullName="Мастерская"/>
+
+    <Object
+        _Action="Add"
+        _SelectorKeys="Name"
+        Name="Svalka_Bar"
+        FullName="Бар &quot;Смазка&quot;"/>
+
+    <Object
+        _Action="Add"
+        _SelectorKeys="Name"
+        Name="Svalka_Bar_Barman"
+        FullName="Бармен Литол "/>
+
+    <Object
+        _Action="Add"
+        _SelectorKeys="Name"
+        Name="Svalka_enter"
+        FullName="РЖАВЕНСК"/>
+
+    <Object
+        _Action="Add"
+        _SelectorKeys="Name"
+        Name="Ruin"
+        FullName="СТАРЫЙ ПОСЕЛОК"/>
+
+    <Object
+        _Action="Add"
+        _SelectorKeys="Name"
+        Name="Ruin_Shop"
+        FullName="Рынок"/>
+
+    <Object
+        _Action="Add"
+        _SelectorKeys="Name"
+        Name="Ruin_Workshop"
+        FullName="Гараж"/>
+
+    <Object
+        _Action="Add"
+        _SelectorKeys="Name"
+        Name="Ruin_Bar"
+        FullName="Бар &quot;Камень на камне&quot;"/>
+
+    <Object
+        _Action="Add"
+        _SelectorKeys="Name"
+        Name="Ruin_Bar_Barman"
+        FullName="Бармен Книговед "/>
+
+    <Object
+        _Action="Add"
+        _SelectorKeys="Name"
+        Name="Ruin_enter"
+        FullName="СТАРЫЙ ПОСЕЛОК"/>
+
+    <Object
+        _Action="Add"
+        _SelectorKeys="Name"
+        Name="Kolhoz"
+        FullName="СЕРП И МОЛОТ"/>
+
+    <Object
+        _Action="Add"
+        _SelectorKeys="Name"
+        Name="Kolhoz_Shop"
+        FullName="Склад"/>
+
+    <Object
+        _Action="Add"
+        _SelectorKeys="Name"
+        Name="Kolhoz_Workshop"
+        FullName="Гараж"/>
+
+    <Object
+        _Action="Add"
+        _SelectorKeys="Name"
+        Name="Kolhoz_Bar"
+        FullName="Бар &quot;Колосок&quot;"/>
+
+    <Object
+        _Action="Add"
+        _SelectorKeys="Name"
+        Name="Kolhoz_Bar_Barman"
+        FullName="Бармен Щавель"/>
+
+    <Object
+        _Action="Add"
+        _SelectorKeys="Name"
+        Name="Kolhoz_enter"
+        FullName="СЕРП И МОЛОТ"/>
+
+    <Object
+        _Action="Add"
+        _SelectorKeys="Name"
+        Name="FelixDecide"
+        FullName=" "/>
+
+    <Object
+        _Action="Add"
+        _SelectorKeys="Name"
+        Name="AivenGo"
+        FullName="Айвен Го"/>
+
+    <Object
+        _Action="Add"
+        _SelectorKeys="Name"
+        Name="TraiderAfterStryga"
+        FullName="Караванщик Мадс"/>
+</ObjectNames>

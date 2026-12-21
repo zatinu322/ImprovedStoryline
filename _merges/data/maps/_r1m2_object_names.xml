@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="windows-1251" standalone="yes" ?>
+
+<ObjectNames>
+    <Object
+        _Action="Add"
+        _SelectorKeys="Name"
+        Name="MrShlyapa"
+        FullName="Мистер Шляпа"/>
+
+    <Object
+        _Action="Add"
+        _SelectorKeys="Name"
+        Name="Mirik"
+        FullName="Гуляка Марко"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="Kollizey1"
+        FullName="Организаторка Ника"/>
+
+    <Object
+        _Action="Add"
+        _SelectorKeys="Name"
+        Name="Professor_1"
+        FullName="Профессор Мал"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="Kollizey2"
+        FullName="Кассирша Кристин"/>
+
+    <Object
+        _Action="Add"
+        _SelectorKeys="Name"
+        Name="Kollizey2_1"
+        FullName="Кассирша Кристин"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="Kollizey3"
+        FullName="Завхоз Клавдия"/>
+
+    <Object
+        _Action="Add"
+        _SelectorKeys="Name"
+        Name="TheArtefact_BarWB"
+        FullName="Дом Бабы Поли"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="Staruha"
+        FullName="Баба Поля"/>
+
+    <Object
+        _Action="Add"
+        _SelectorKeys="Name"
+        Name="Salvatore"
+        FullName="Вор Сальваторе"/>
+
+    <Object
+        _Action="Add"
+        _SelectorKeys="Name"
+        Name="Lisa"
+        FullName="Лиса"/>
+
+    <Object
+        _Action="Add"
+        _SelectorKeys="Name"
+        Name="Lisa1"
+        FullName="Лиса"/>
+
+    <Object
+        _Action="Add"
+        _SelectorKeys="Name"
+        Name="Lisa2"
+        FullName="Лиса"/>
+
+    <Object
+        _Action="Add"
+        _SelectorKeys="Name"
+        Name="Ben2"
+        FullName="Бен Дроссель"/>
+
+    <Object
+        _Action="Add"
+        _SelectorKeys="Name"
+        Name="Stryga"
+        FullName="Торговец Стрыга"/>
+
+    <Object
+        _Action="Add"
+        _SelectorKeys="Name"
+        Name="Antisincer_1"
+        FullName="Бездельник Ден"/>
+
+    <Object
+        _Action="Add"
+        _SelectorKeys="Name"
+        Name="Valerio"
+        FullName="Грузчик Валерий"/>
+
+    <Object
+        _Action="Add"
+        _SelectorKeys="Name"
+        Name="Kartograph1"
+        FullName="Картограф"/>
+
+    <Object
+        _Action="Add"
+        _SelectorKeys="Name"
+        Name="Kartograph2"
+        FullName="Картограф"/>
+
+    <Object
+        _Action="Add"
+        _SelectorKeys="Name"
+        Name="Kartograph3"
+        FullName="Картограф"/>
+
+    <Object
+        _Action="Add"
+        _SelectorKeys="Name"
+        Name="ChemistMan"
+        FullName="Аптекарь Нолан"/>
+
+    <Object
+        _Action="Add"
+        _SelectorKeys="Name"
+        Name="Librarian"
+        FullName="Старик Дод"/>
+
+    <Object
+        _Action="Add"
+        _SelectorKeys="Name"
+        Name="Librarian1"
+        FullName="Старик Дод"/>
+</ObjectNames>

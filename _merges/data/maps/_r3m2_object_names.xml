@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="windows-1251" standalone="yes" ?>
+
+<ObjectNames>
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="AloneDruid_Bar"
+        FullName="Беседка возле хижины"/>
+
+    <Object
+        _Action="Add"
+        _SelectorKeys="Name"
+        Name="NearOraculBuilding"
+        FullName="Пост стражей Оракула"/>
+
+    <Object
+        _Action="Add"
+        _SelectorKeys="Name"
+        Name="NearOracul_Workshop"
+        FullName="Мастерская"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="OracleGuardian_1"
+        FullName="Защитник Оракула"/>
+
+    <Object
+        _Action="Add"
+        _SelectorKeys="Name"
+        Name="OracleGuardian_2"
+        FullName="Защитник Оракула"/>
+
+    <Object
+        _Action="Add"
+        _SelectorKeys="Name"
+        Name="NearOracul_Bar"
+        FullName="Охранный пост"/>
+
+    <Object
+        _Action="Add"
+        _SelectorKeys="Name"
+        Name="Kartograph1"
+        FullName="Картограф"/>
+
+    <Object
+        _Action="Add"
+        _SelectorKeys="Name"
+        Name="r3m2_OracleComplex_1"
+        FullName="Научный комплекс Оракула"/>
+</ObjectNames>

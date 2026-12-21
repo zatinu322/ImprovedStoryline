@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="windows-1251" standalone="yes" ?>
+
+<ObjectNames>
+    <Object
+        _Action="Add"
+        _SelectorKeys="Name"
+        Name="TheOlme_Administration"
+        FullName="Администрация"/>
+
+    <Object
+        _Action="Add"
+        _SelectorKeys="Name"
+        Name="MrShlyapa"
+        FullName="Мистер Шляпа"/>
+
+    <Object
+        _Action="Add"
+        _SelectorKeys="Name"
+        Name="MrShlyapaEmpty"
+        FullName=" "/>
+
+    <Object
+        _Action="Add"
+        _SelectorKeys="Name"
+        Name="Bar_Gomer1"
+        FullName="Гомер"/>
+
+    <Object
+        _Action="Add"
+        _SelectorKeys="Name"
+        Name="Olme_Bar_Customer3"
+        FullName="Маркизыч"/>
+
+    <Object
+        _Action="Add"
+        _SelectorKeys="Name"
+        Name="WorkGiver"
+        FullName="Фермер Дик"/>
+
+    <Object
+        _Action="Add"
+        _SelectorKeys="Name"
+        Name="FVOnOcean_Bar_Gomer1"
+        FullName="Гомер"/>
+
+    <Object
+        _Action="Add"
+        _SelectorKeys="Name"
+        Name="FVBerko_Bar_Customer2_1"
+        FullName="Неил"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="StorageVilBar"
+        FullName="Помещение склада"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="r1m4_Storage_Guard1"
+        FullName="Пулконнен"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="FVPerch_Houses"
+        FullName="Дом Аллушки"/>
+
+    <Object
+        _Action="Add"
+        _SelectorKeys="Name"
+        Name="ToR1M6"
+        FullName="Тоннель в Лиденклауд"/>
+
+    <Object
+        _Action="Add"
+        _SelectorKeys="Name"
+        Name="Kartograph1"
+        FullName="Картограф"/>
+
+    <Object
+        _Action="Add"
+        _SelectorKeys="Name"
+        Name="AivenGo"
+        FullName="Айвен Го"/>
+
+    <Object
+        _Action="Add"
+        _SelectorKeys="Name"
+        Name="AivenGo1"
+        FullName="Айвен Го"/>
+
+    <Object
+        _Action="Add"
+        _SelectorKeys="Name"
+        Name="TikhomirInSorrow"
+        FullName="Тихомир"/>
+
+    <Object
+        _Action="Add"
+        _SelectorKeys="Name"
+        Name="TikhomirInSorrow1"
+        FullName="Тихомир"/>
+</ObjectNames>

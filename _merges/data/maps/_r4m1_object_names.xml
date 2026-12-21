@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="windows-1251" standalone="yes" ?>
+
+<ObjectNames>
+    <Object
+        _Action="Add"
+        _SelectorKeys="Name"
+        Name="Lisa"
+        FullName="Лиса"/>
+
+    <Object
+        _Action="Add"
+        _SelectorKeys="Name"
+        Name="LisaGadad"
+        FullName="Лиса"/>
+
+    <Object
+        _Action="Add"
+        _SelectorKeys="Name"
+        Name="LisaKef"
+        FullName="Лиса"/>
+
+    <Object
+        _Action="Add"
+        _SelectorKeys="Name"
+        Name="MrShlyapa"
+        FullName="Мистер Шляпа"/>
+
+    <Object
+        _Action="Add"
+        _SelectorKeys="Name"
+        Name="MrShlyapaAbs"
+        FullName=" "/>
+
+    <Object
+        _Action="Add"
+        _SelectorKeys="Name"
+        Name="Tankist"
+        FullName="Танкист"/>
+
+    <Object
+        _Action="Add"
+        _SelectorKeys="Name"
+        Name="r4m1_FindPereg"
+        FullName="Фарарат"/>
+
+    <Object
+        _Action="Add"
+        _SelectorKeys="Name"
+        Name="r4m1_Engineer_1"
+        FullName="Инженер нефтегонщик"/>
+
+    <Object
+        _Action="Add"
+        _SelectorKeys="Name"
+        Name="Kartograph1"
+        FullName="Картограф"/>
+
+    <Object
+        _Action="Add"
+        _SelectorKeys="Name"
+        Name="Kartograph2"
+        FullName="Картограф"/>
+
+    <Object
+        _Action="Add"
+        _SelectorKeys="Name"
+        Name="Kartograph3"
+        FullName="Картограф"/>
+
+    <Object
+        _Action="Add"
+        _SelectorKeys="Name"
+        Name="r4_Buhara_1"
+        FullName="БУХАРА"/>
+
+    <Object
+        _Action="Add"
+        _SelectorKeys="Name"
+        Name="r4_Buhara_1_enter"
+        FullName="БУХАРА"/>
+
+    <Object
+        _Action="Add"
+        _SelectorKeys="Name"
+        Name="r4_Buhara_1_Workshop"
+        FullName="Мастерская"/>
+</ObjectNames>

@@ -6,6 +6,18 @@
 - [https://github.com/zatinu322/ImprovedStoryline/wiki](https://github.com/zatinu322/ImprovedStoryline/wiki)
 - [https://github.com/zatinu322/ImprovedStoryline/wiki](https://github.com/zatinu322/ImprovedStoryline/wiki)
 
+## v2.0.0-INDEV
+
+- TODO
+
+## v1.2.2
+
+- Отключен триггер `GAMER_FUN`.
+
+## v1.2.1
+
+- TODO
+
 ## v1.2 build 240412a
 
 ### Общее

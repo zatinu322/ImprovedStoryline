@@ -48,6 +48,7 @@ data_dirs:
 
 merge_instructions:
   - "_merges/merge_base.yaml"
+  - "_merges/merge_rus_base.yaml"
 
 options_base_dir: options
  

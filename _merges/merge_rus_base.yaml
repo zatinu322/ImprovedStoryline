@@ -1,0 +1,53 @@
+- commands: _merges/data/if/diz/_model_names.xml
+  targets: if/diz/model_names.xml
+
+- commands: _merges/data/if/strings/_clansdiz.xml
+  targets: if/strings/clansdiz.xml
+
+- commands: _merges/data/if/strings/_fadingmsgs.xml
+  targets: if/strings/fadingmsgs.xml
+
+- commands: _merges/data/if/strings/_gamestrings.xml
+  targets: if/strings/gamestrings.xml
+
+- commands: _merges/data/if/strings/_objectdiz.xml
+  targets: if/strings/objectdiz.xml
+
+- commands: _merges/data/if/strings/_uibooks.xml
+  targets: if/strings/uibooks.xml
+
+- commands: _merges/data/if/strings/_uidescription.xml
+  targets: if/strings/uidescription.xml
+
+- commands: _merges/data/if/strings/_uihistory.xml
+  targets: if/strings/uihistory.xml
+
+- commands: _merges/data/maps/_r1m1_object_names.xml
+  targets: maps/r1m1/object_names.xml
+
+- commands: _merges/data/maps/_r1m2_object_names.xml
+  targets: maps/r1m2/object_names.xml
+
+- commands: _merges/data/maps/_r1m3_object_names.xml
+  targets: maps/r1m3/object_names.xml
+
+- commands: _merges/data/maps/_r1m4_object_names.xml
+  targets: maps/r1m4/object_names.xml
+
+- commands: _merges/data/maps/_r2m1_object_names.xml
+  targets: maps/r2m1/object_names.xml
+
+- commands: _merges/data/maps/_r2m2_object_names.xml
+  targets: maps/r2m2/object_names.xml
+
+- commands: _merges/data/maps/_r3m1_object_names.xml
+  targets: maps/r3m1/object_names.xml
+
+- commands: _merges/data/maps/_r3m2_object_names.xml
+  targets: maps/r3m2/object_names.xml
+
+- commands: _merges/data/maps/_r4m1_object_names.xml
+  targets: maps/r4m1/object_names.xml
+
+- commands: _merges/data/maps/_r4m2_object_names.xml
+  targets: maps/r4m2/object_names.xml

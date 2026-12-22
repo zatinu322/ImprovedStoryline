@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="windows-1251" standalone="yes" ?>
+
+<LevelInfoResource>
+    <LevelInfo
+        _Action="Modify"
+        _SelectorKeys="name"
+        name="r1m5"
+        fullName="Sage Mountains"/>
+
+    <LevelInfo
+        _Action="Modify"
+        _SelectorKeys="name"
+        name="r1m6"
+        fullName="Lidencloud"/>
+
+    <LevelInfo
+        _Action="Modify"
+        _SelectorKeys="name"
+        name="r1m7"
+        fullName="Sage Labyrinth"/>
+
+    <LevelInfo
+        _Action="Modify"
+        _SelectorKeys="name"
+        name="r2m1_bossfight"
+        fullName="Librium"/>
+</LevelInfoResource>

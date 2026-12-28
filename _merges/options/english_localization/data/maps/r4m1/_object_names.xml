@@ -1,0 +1,537 @@
+<?xml version="1.0" encoding="windows-1251" standalone="yes" ?>
+
+<ObjectNames>
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="TheGadad"
+        FullName="GADAD"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="Gadad_Bar"
+        FullName="Cafe &quot;Thirst&quot;"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="Gadad_Bar_Barman"
+        FullName="Barman"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="Gadad_Shop"
+        FullName="Marketplace"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="Lisa"
+        FullName="Lisa"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="LisaGadad"
+        FullName="Lisa"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="LisaKef"
+        FullName="Lisa"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="MrShlyapa"
+        FullName="Mr. Hat"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="Tankist"
+        FullName="Tank driver"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="r4m1_FindPereg"
+        FullName="Fararat"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="Gadad_Workshop"
+        FullName="Workshop"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="Gadad_Bar_Customer1"
+        FullName="Zine"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="TheKef"
+        FullName="KEF"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="Kef_Bar"
+        FullName="Bar &quot;Oasis&quot;"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="Kef_Bar_Barman"
+        FullName="Barman"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="Kef_Workshop"
+        FullName="Workshop"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="Kef_Shop"
+        FullName="Marketplace"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="Kef_Bar_Customer1"
+        FullName="Mario"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="TheKazif"
+        FullName="KAZIF"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="Kazif_Bar"
+        FullName="Bar &quot;Black gold&quot;"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="Kazif_Bar_Barman"
+        FullName="Barman"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="Kazif_Workshop"
+        FullName="Workshop"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="Kazif_Shop"
+        FullName="Marketplace"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="Kazif_Bar_Customer1"
+        FullName="Dead Morose"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="r4_AlihamVil"
+        FullName="ALIKHAM"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="r4_Aliham_Shop"
+        FullName="Marketplace"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="r4_Aliham_Bar"
+        FullName="Bar"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="r4_Aliham_Bar_Barman"
+        FullName="Galanis"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="r4_Aliham_Workshop"
+        FullName="Workshop"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="Oil_loc"
+        FullName="Oil well"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="LostEngineer_loc"
+        FullName="Runaway Engineer"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="Buhara_loc"
+        FullName="BUKHARA"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="ToR1M1"
+        FullName="Road to Krai"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="ToR4M2"
+        FullName="Road to Zarmek"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="ToR2M2"
+        FullName="Port to Argen"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="TheOilCity"
+        FullName="OILBURG"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="TheZuhel"
+        FullName="ZUKHEL"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="r4m1_BuharsLeader"
+        FullName="Bukharian's Elder"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="Kazif_Bar_Customer2"
+        FullName="Schumacher"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="Gadad_Bar_CrazyBook1"
+        FullName="Metricello"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="PetrolStationTown1"
+        FullName="GAS STATION"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="PetrolStationTown2"
+        FullName="GAS STATION"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="PetrolStationTown3"
+        FullName="GAS STATION"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="PetrolStationTown4"
+        FullName="GAS STATION"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="PetrolStationTown5"
+        FullName="GAS STATION"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="PetrolStationTown6"
+        FullName="GAS STATION"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="PetrolStationTown7"
+        FullName="GAS STATION"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="r4m1_Engineer"
+        FullName="Oil engineer"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="r4m1_Engineer_1"
+        FullName="Oil engineer"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="heavy_dot1_vulcan1"
+        FullName="Pillbox"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="heavy_dot1_vulcan2"
+        FullName="Pillbox"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="heavy_dot2_vulcan3"
+        FullName="Pillbox"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="heavy_dot1_vulcan4"
+        FullName="Pillbox"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="heavy_dot1_vulcan5"
+        FullName="Pillbox"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="heavy_dot1_vulcan6"
+        FullName="Pillbox"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="sack_dot2_kord1"
+        FullName="Pillbox"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="heavy_dot1_vulcan7"
+        FullName="Pillbox"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="heavy_dot2_vector1"
+        FullName="Pillbox"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="heavy_dot3_rainmetal1"
+        FullName="Pillbox"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="sack_dot2_flag1"
+        FullName="Pillbox"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="sack_dot2_kord1"
+        FullName="Pillbox"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="sack_dot2_vulcan8"
+        FullName="Pillbox"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="sack_dot2_kord2"
+        FullName="Pillbox"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="TheOilCity_Workshop"
+        FullName="Workshop"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="TheOilCity_Shop"
+        FullName="Marketplace"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="PetrolStationTown1_Workshop"
+        FullName="GAS STATION"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="PetrolStationTown2_Workshop"
+        FullName="GAS STATION"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="PetrolStationTown3_Workshop"
+        FullName="GAS STATION"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="PetrolStationTown4_Workshop"
+        FullName="GAS STATION"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="PetrolStationTown5_Workshop"
+        FullName="GAS STATION"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="PetrolStationTown6_Workshop"
+        FullName="GAS STATION"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="PetrolStationTown7_Workshop"
+        FullName="GAS STATION"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="r4_Zuhel_Workshop"
+        FullName="Workshop"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="r4_Zuhel_Shop"
+        FullName="Marketplace"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="urod1"
+        FullName="Shaman"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="urod2"
+        FullName="Kolp"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="urod3"
+        FullName="Miner"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="urod4"
+        FullName="Lex"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="urod5"
+        FullName="Carma"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="urod6"
+        FullName="Ghost"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="urod7"
+        FullName="Snowman"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="urod8"
+        FullName="Bandit"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="urod9"
+        FullName="Browny"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="Kartograph1"
+        FullName="Cartographer"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="Kartograph2"
+        FullName="Cartographer"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="Kartograph3"
+        FullName="Cartographer"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="r4_Buhara_1"
+        FullName="BUKHARA"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="r4_Buhara_1_enter"
+        FullName="BUKHARA"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="r4_Buhara_1_Workshop"
+        FullName="Workshop"/>
+</ObjectNames>

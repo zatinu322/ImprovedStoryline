@@ -44,12 +44,6 @@
         value="Дорога в Вахат"/>
 
     <string
-        _Action="Modify"
-        _SelectorKeys="id"
-        id="r1m4_FVCalis_diz"
-        value="Поселение у руин"/>
-
-    <string
         _Action="Add"
         _SelectorKeys="id"
         id="r1m4_ToR1M6_diz"
@@ -244,24 +238,6 @@
     <string
         _Action="Modify"
         _SelectorKeys="id"
-        id="r4m2_ScientiferVillage_diz"
-        value="Поселок, разбитый на границе нашего мира и источника иноземной заразы."/>
-
-    <string
-        _Action="Modify"
-        _SelectorKeys="id"
         id="r4m2_MilitaryBase_diz"
         value="Это место нагоняет страх на весь Зармек. Здесь собираются толпы безумцев, готовых убить любого. И отсюда они начинают свои кровавые походы."/>
-
-    <string
-        _Action="Modify"
-        _SelectorKeys="id"
-        id="demo_FVOnOcean_diz"
-        value="Рыбацкий посёлок на берегу океана. &quot;Настоящие рыбаки не умирают&quot;, - гордо гласит местная поговорка."/>
-
-    <string
-        _Action="Modify"
-        _SelectorKeys="id"
-        id="demo_FVCalis_diz"
-        value="Поселение у руин."/>
 </resource>

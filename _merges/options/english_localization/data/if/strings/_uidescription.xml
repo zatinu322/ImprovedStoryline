@@ -1,0 +1,320 @@
+<?xml version="1.0" encoding="windows-1251" standalone="yes" ?>
+
+<resource>
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="additional_stability_diz"
+        value="Improvements to the fuel system will reduce the chances of accidental fire in the engine compartment. |Construction +50"/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="add_stability_and_speed_diz"
+        value="&quot;Sagitta&quot; system includes an improved reduction drive that stabilizes the transmission increasing reliability. |Construction +75 |Speed +20%"/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="add_torque_and_stability_diz"
+        value="&quot;Albatross&quot; system consists of a technologically advanced intake manifold and an efficient exhaust system. |Torque +15% |Construction +100"/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="additional_fuel_tank2_add_damage_guns_diz"
+        value="&quot;Sato&quot; system is an additional gas tank that includes an ultra-reliable fuel pump. |Fuel tank capacity +75% |Construction +125"/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="quest_komp_splav_diz"
+        value="The composite alloy is necessary to fabricate a device that will allow me to cross the Desert of Death."/>
+
+    <string
+        _Action="Add"
+        _SelectorKeys="id"
+        id="additional_durability3_diz"
+        locForm="0"
+        value="Created by some sage from a mysterious superalloy, these armor plates will provide your vehicle with increased resistance to all types of damage. | Armor +30%"/>
+
+    <string
+        _Action="Add"
+        _SelectorKeys="id"
+        id="add_stability_and_speed2_diz"
+        locForm="0"
+        value="The &quot;Sagitta 2.0&quot; system is an improvement of the regular &quot;Sagitta&quot; system by ice mountain dwellers. In addition to a small increase in reliability of the transmission, it gives a significant increase in speed. Great for drivers of heavy trade trucks. | Construction +150 | Speed +35%"/>
+
+    <string
+        _Action="Add"
+        _SelectorKeys="id"
+        id="uralCab06_diz"
+        locForm="0"
+        value="Improved by the residents of the winter region Knight cabin. There are rumors that mechanic Svyatogor started working on this improvement only because he did not want to drive a Belaz. And we can't blame him for that."/>
+
+    <string
+        _Action="Add"
+        _SelectorKeys="id"
+        id="uralCargo06_diz"
+        locForm="0"
+        value="Improved by the inhabitants of the winter region Cruiser cargo. There are rumors that mechanic Svyatogor started working on this improvement only because he did not want to drive a Belaz. And we can't blame him for that."/>
+
+    <string
+        _Action="Add"
+        _SelectorKeys="id"
+        id="quest_magic_thing3_diz"
+        locForm="0"
+        value="It looks very technological, but I have no idea what it is. I hope this item will be of some value to the Oracle."/>
+
+    <string
+        _Action="Add"
+        _SelectorKeys="id"
+        id="quest_magic_thing4_diz"
+        locForm="0"
+        value="I'm already so sick and tired of driving around this factory that I'll just take this incomprehensible thing and tell the Oracle that I thought this piece of metal was of great technological value."/>
+
+    <string
+        _Action="Add"
+        _SelectorKeys="id"
+        id="quest_crimson_medal_diz"
+        locForm="0"
+        value="This medal was given to me personally by Axel for leading the Crimson Dawn to victory."/>
+
+    <string
+        _Action="Add"
+        _SelectorKeys="id"
+        id="quest_thief_package_diz"
+        locForm="0"
+        value="The boxes from Salvatore's hideout that the bandits haven't gotten to yet. I need to get them to him as proof that his stash is now free."/>
+
+    <string
+        _Action="Add"
+        _SelectorKeys="id"
+        id="quest_babka_package_diz"
+        locForm="0"
+        value="A package from Ben that he asked me to drop off to Grandma Paula at Locus."/>
+
+    <string
+        _Action="Add"
+        _SelectorKeys="id"
+        id="quest_ananaga_bottle_diz"
+        locForm="0"
+        value="A terrific ananaga, made with Petro's recipe, aged with Matvey's technology, and rested on the highest slope of Sage Mountains. Definitely the best ananaga in the world today."/>
+
+    <string
+        _Action="Add"
+        _SelectorKeys="id"
+        id="quest_chehly_box_diz"
+        locForm="0"
+        value="The box with the covers for the radiation protection of the cabin. It should be given to the master in Midgard."/>
+
+    <string
+        _Action="Add"
+        _SelectorKeys="id"
+        id="quest_bratislav_component1_diz"
+        locForm="0"
+        value="The first detail for the mysterious Bratislav's machine, which, according to his own words, is vital to him."/>
+
+    <string
+        _Action="Add"
+        _SelectorKeys="id"
+        id="quest_bratislav_component2_diz"
+        locForm="0"
+        value="The second detail for the mysterious Bratislav's machine, which, according to his own words, is vital to him."/>
+
+    <string
+        _Action="Add"
+        _SelectorKeys="id"
+        id="quest_bratislav_component3_diz"
+        locForm="0"
+        value="The third detail for the mysterious Bratislav's machine, which, according to his own words, is vital to him."/>
+
+    <string
+        _Action="Add"
+        _SelectorKeys="id"
+        id="quest_key_for_submarine1_diz"
+        locForm="0"
+        value="This sophisticated device is somehow connected with the sea travels."/>
+
+    <string
+        _Action="Add"
+        _SelectorKeys="id"
+        id="quest_blokirator_diz"
+        locForm="0"
+        value="A mysterious device that is supposed to reduce the level of emission from the &quot;Overlord&quot;."/>
+
+    <string
+        _Action="Add"
+        _SelectorKeys="id"
+        id="quest_druid_package_diz"
+        locForm="0"
+        value="A parcel from Fionius to his friend in Ignott."/>
+
+    <string
+        _Action="Add"
+        _SelectorKeys="id"
+        id="quest_boat_digital_diz"
+        locForm="0"
+        value="Boat engines found in an armored warehouse below Moska. With their help, the inhabitants of Lidencloud will be able to transport clothes and food to the ship."/>
+
+    <string
+        _Action="Add"
+        _SelectorKeys="id"
+        id="quest_Valeriy_package_diz"
+        locForm="0"
+        value="The package Marco from Locus gave me. I have to deliver it to Valeriy in Yarr, and in return Marco will try to resolve my conflict with Grandma Paula."/>
+
+    <string
+        _Action="Add"
+        _SelectorKeys="id"
+        id="quest_labelle_scrap_diz"
+        locForm="0"
+        value="The last batch of metal mined by the La Belle miners."/>
+
+    <string
+        _Action="Add"
+        _SelectorKeys="id"
+        id="quest_key_for_station_diz"
+        locForm="0"
+        value="The key given to me by Supreme Sage from Volozh. With it, I can open the secret tunnel, unlock the control panel at the Sage's Station, and travel to the final test site."/>
+
+    <string
+        _Action="Add"
+        _SelectorKeys="id"
+        id="quest_lisa_narcotik_diz"
+        locForm="0"
+        value="Medications for Lisa that might help her wake up."/>
+
+    <string
+        _Action="Add"
+        _SelectorKeys="id"
+        id="FarmerDik_P_diz"
+        locForm="0"
+        value="Very rude farmer from Sowth whom I agreed to take to the gas station."/>
+
+    <string
+        _Action="Add"
+        _SelectorKeys="id"
+        id="ArchProrab_P_diz"
+        locForm="0"
+        value="The head of a group of archaeologists excavating near Porto. He needs to be delivered to the hideout of my criminal companion named Dan."/>
+
+    <string
+        _Action="Add"
+        _SelectorKeys="id"
+        id="OilBandit_P_diz"
+        locForm="0"
+        value="One of the bandits who occupied the Oil Derrick near Minin, claiming that the mayor ordered the attack. We need to bring him to town and interrogate him."/>
+
+    <string
+        _Action="Add"
+        _SelectorKeys="id"
+        id="Brigada_P_diz"
+        locForm="0"
+        value="Brigade of workers who agreed to work on the oil derrick near Minin."/>
+
+    <string
+        _Action="Add"
+        _SelectorKeys="id"
+        id="Filimon_P_diz"
+        locForm="0"
+        value="Allushka's boozy husband from Perch, whom I need to bring home after an extensive binge."/>
+
+    <string
+        _Action="Add"
+        _SelectorKeys="id"
+        id="ExtLeader_P_diz"
+        locForm="0"
+        value="The leader of the Hel's Fishermen, whom I pulled from the clutches of the North Path Traiders. I need to get him to the occupied storage."/>
+
+    <string
+        _Action="Add"
+        _SelectorKeys="id"
+        id="SNGSpy_P_diz"
+        locForm="0"
+        value="A refugee from Argen who dared to go against the dictatorship of the Crimson Dawn. He can provide us with valuable information, so he must be brought to the main headquarters as soon as possible."/>
+
+    <string
+        _Action="Add"
+        _SelectorKeys="id"
+        id="ARGeneral_P_diz"
+        locForm="0"
+        value="General of the Crimson Dawn, captured by CIT forces. He must urgently be taken to Egalite to be interrogated there."/>
+
+    <string
+        _Action="Add"
+        _SelectorKeys="id"
+        id="Heretik_P_diz"
+        locForm="0"
+        value="Heretic is a man who has been actively fighting the dictatorship of the Church of Enlightenment in Argen for several years. I need to deliver him to his friend's hiding spot."/>
+
+    <string
+        _Action="Add"
+        _SelectorKeys="id"
+        id="Lisa_P_diz"
+        locForm="0"
+        value="My main companion in search of my father. At first our relationship didn't go well, but now we are thick as thieves."/>
+
+    <string
+        _Action="Add"
+        _SelectorKeys="id"
+        id="Rybak_P_diz"
+        locForm="0"
+        value="A tired fisherman from Saliniom who needs a ride to Olme."/>
+
+    <string
+        _Action="Add"
+        _SelectorKeys="id"
+        id="Vasily_P_diz"
+        locForm="0"
+        value="A hired worker from my home village."/>
+
+    <string
+        _Action="Add"
+        _SelectorKeys="id"
+        id="StarDod_P_diz"
+        locForm="0"
+        value="An old archaeologist I met in Minin. Seems to be doing research on Old World architecture."/>
+
+    <string
+        _Action="Add"
+        _SelectorKeys="id"
+        id="KonniBlade_P_diz"
+        locForm="0"
+        value="A strange married couple who asked me to drive them to a village that is not on any map."/>
+
+    <string
+        _Action="Add"
+        _SelectorKeys="id"
+        id="Dobroslava_P_diz"
+        locForm="0"
+        value="Vsevolod's daughter from Mikhailovka, who was kidnapped by some strange guy. I must get her home to her father."/>
+
+    <string
+        _Action="Add"
+        _SelectorKeys="id"
+        id="AivenGo_P_diz"
+        locForm="0"
+        value="My real father."/>
+
+    <string
+        _Action="Add"
+        _SelectorKeys="id"
+        id="Homer_P_diz"
+        locForm="0"
+        value="An ananaga-soaked fisherman from Hel who knows many stories of varying levels of truthfulness."/>
+
+    <string
+        _Action="Add"
+        _SelectorKeys="id"
+        id="TuzzEscapist_P_diz"
+        locForm="0"
+        value="A group of refugees from Tuzz I saved from being sent to the war front."/>
+
+    <string
+        _Action="Add"
+        _SelectorKeys="id"
+        id="MarezziaEscapist_P_diz"
+        locForm="0"
+        value="A group of oppositionists from Marezzia, whom I miraculously saved from the repression of the Crimson Dawn."/>
+</resource>

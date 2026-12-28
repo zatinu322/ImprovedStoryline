@@ -1,0 +1,315 @@
+<?xml version="1.0" encoding="windows-1251" standalone="yes" ?>
+
+<resource>
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="Belong_1005_diz"
+        value="A nomadic clan of marauders and murderers. They do not stay in one place for long and constantly move around the world in small groups, staging ambushes and burning small villages."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="Belong_1023_diz"
+        value="The natives of Vahat, who are trying to rebuild what the long war destroyed. But for some reason, they can't seem to finish what they started..."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="Belong_1030_diz"
+        value="A mysterious race of aliens from distant space whose flying machine was shot down by Earth defense forces. Their motives and goals remain unknown even today."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="Belong_1080"
+        value="Refuelers"/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="Belong_1080_abb"
+        value="Refueler"/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="Belong_1080_diz"
+        value="No one ever attacks a refuelers: not bandits, not militant factions, not free explorers. That is the main rule. In return, the refuelers maintain neutrality and serve everyone, regardless of their affiliation or actions."/>
+
+    <string
+        _Action="Add"
+        _SelectorKeys="id"
+        id="Belong_1083"
+        value="Anti-militarists"/>
+
+    <string
+        _Action="Add"
+        _SelectorKeys="id"
+        id="Belong_1083_abb"
+        value="AM"/>
+
+    <string
+        _Action="Add"
+        _SelectorKeys="id"
+        id="Belong_1083_diz"
+        value="Citizens of the CIT who want to end the war with CD with minimal casualties."/>
+
+    <string
+        _Action="Add"
+        _SelectorKeys="id"
+        id="Belong_1088"
+        value="Lidencloud locals"/>
+
+    <string
+        _Action="Add"
+        _SelectorKeys="id"
+        id="Belong_1088_abb"
+        value="LL"/>
+
+    <string
+        _Action="Add"
+        _SelectorKeys="id"
+        id="Belong_1088_diz"
+        value="People living in Lidencloud. Recently have been fighting for survival with the Red Torch Adepts."/>
+
+    <string
+        _Action="Add"
+        _SelectorKeys="id"
+        id="Belong_1089"
+        value="Red Torch Adepts"/>
+
+    <string
+        _Action="Add"
+        _SelectorKeys="id"
+        id="Belong_1089_abb"
+        value="RTA"/>
+
+    <string
+        _Action="Add"
+        _SelectorKeys="id"
+        id="Belong_1089_diz"
+        value="Mysterious mercenaries, who arrived from the frozen abyss with the only purpose of destroying the locals of Lidencloud. Their goals and motivation are unknown."/>
+
+    <string
+        _Action="Add"
+        _SelectorKeys="id"
+        id="Belong_1090"
+        value="Sages"/>
+
+    <string
+        _Action="Add"
+        _SelectorKeys="id"
+        id="Belong_1090_abb"
+        value="Sages"/>
+
+    <string
+        _Action="Add"
+        _SelectorKeys="id"
+        id="Belong_1090_diz"
+        value="The inhabitants of cold and snow-covered mountains, possessing secret knowledge that they share only with the most limited circle of people. In order to gain their trust, you will have to work hard."/>
+
+    <string
+        _Action="Add"
+        _SelectorKeys="id"
+        id="Belong_1092"
+        value="Hermits"/>
+
+    <string
+        _Action="Add"
+        _SelectorKeys="id"
+        id="Belong_1092_abb"
+        value="Hermit"/>
+
+    <string
+        _Action="Add"
+        _SelectorKeys="id"
+        id="Belong_1092_diz"
+        value="The mysterious cult that attacks civilians in Sage Mountains."/>
+
+    <string
+        _Action="Add"
+        _SelectorKeys="id"
+        id="Belong_1031"
+        value="Al’faran"/>
+
+    <string
+        _Action="Add"
+        _SelectorKeys="id"
+        id="Belong_1031_abb"
+        value="Al’faran"/>
+
+    <string
+        _Action="Add"
+        _SelectorKeys="id"
+        id="Belong_1032"
+        value="Archaeologists"/>
+
+    <string
+        _Action="Add"
+        _SelectorKeys="id"
+        id="Belong_1032_abb"
+        value="Archaeologist"/>
+
+    <string
+        _Action="Add"
+        _SelectorKeys="id"
+        id="Belong_1033"
+        value="Oil engineer"/>
+
+    <string
+        _Action="Add"
+        _SelectorKeys="id"
+        id="Belong_1033_abb"
+        value="DD"/>
+
+    <string
+        _Action="Add"
+        _SelectorKeys="id"
+        id="Belong_1034"
+        value="Priest of Uluk"/>
+
+    <string
+        _Action="Add"
+        _SelectorKeys="id"
+        id="Belong_1034_abb"
+        value="IC"/>
+
+    <string
+        _Action="Add"
+        _SelectorKeys="id"
+        id="Belong_1035"
+        value="Sowth"/>
+
+    <string
+        _Action="Add"
+        _SelectorKeys="id"
+        id="Belong_1035_abb"
+        value="Vagabond"/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="Belong_1044"
+        value="Brigade"/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="Belong_1044_abb"
+        value="Brigade"/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="Belong_1045"
+        value="Mayor of Minin"/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="Belong_1046"
+        value="Stranger from the tunnel"/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="Belong_1047"
+        value="Oil derrick"/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="Belong_1048"
+        value="Crimson Dawn"/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="Belong_1049"
+        value="Oracle"/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="Belong_1051"
+        value="Farmers' Union"/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="Belong_1063"
+        value="City of Hideout"/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="Belong_1064"
+        value="Refugees from Uluk"/>
+
+    <string
+        _Action="Add"
+        _SelectorKeys="id"
+        id="Belong_1084"
+        value="Fishermen's storage"/>
+
+    <string
+        _Action="Add"
+        _SelectorKeys="id"
+        id="Belong_1084_abb"
+        value="Fisherman"/>
+
+    <string
+        _Action="Add"
+        _SelectorKeys="id"
+        id="Belong_1085"
+        value="Fishermen's villages"/>
+
+    <string
+        _Action="Add"
+        _SelectorKeys="id"
+        id="Belong_1085_abb"
+        value="Fisherman"/>
+
+    <string
+        _Action="Add"
+        _SelectorKeys="id"
+        id="Belong_1091"
+        value="City of Kateberg"/>
+
+    <string
+        _Action="Add"
+        _SelectorKeys="id"
+        id="Belong_1091_abb"
+        value="RTA"/>
+
+    <string
+        _Action="Add"
+        _SelectorKeys="id"
+        id="Belong_1093"
+        value="Tikhomir"/>
+
+    <string
+        _Action="Add"
+        _SelectorKeys="id"
+        id="Belong_1093_abb"
+        value="Hermit"/>
+
+    <string
+        _Action="Add"
+        _SelectorKeys="id"
+        id="Belong_1094"
+        value="Sectarian"/>
+
+    <string
+        _Action="Add"
+        _SelectorKeys="id"
+        id="Belong_1094_abb"
+        value="AM"/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="Belong_1024_diz"
+        value="Indigenous people of Vahat."/>
+</resource>

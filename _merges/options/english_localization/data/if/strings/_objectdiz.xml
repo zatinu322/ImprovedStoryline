@@ -1,0 +1,261 @@
+<?xml version="1.0" encoding="windows-1251" standalone="yes" ?>
+
+<resource>
+    <string
+        _Action="Add"
+        _SelectorKeys="id"
+        id="r1m1_Svalka_diz"
+        value="A small settlement, spontaneously formed on a car junkyard. Due to this feature, the village has no problems with scrap metal."/>
+
+    <string
+        _Action="Add"
+        _SelectorKeys="id"
+        id="r1m1_Sosnovka_diz"
+        value="A village whose name (Pineville) exactly reflects the area in which it is located. There is a small pond near the village."/>
+
+    <string
+        _Action="Add"
+        _SelectorKeys="id"
+        id="r1m1_Lukoil_diz"
+        value="The only settlement in the county that is engaged in oil production. The quality and quantity of production leaves much to be desired."/>
+
+    <string
+        _Action="Add"
+        _SelectorKeys="id"
+        id="r1m1_Ruin_diz"
+        value="A settlement spontaneously formed on the ruins of a former civilization. It is hard to understand the people who choose this creepy place to live."/>
+
+    <string
+        _Action="Add"
+        _SelectorKeys="id"
+        id="r1m1_Kolhoz_diz"
+        value="Quite a large agrarian village specializing in growing potatoes."/>
+
+    <string
+        _Action="Add"
+        _SelectorKeys="id"
+        id="r1m3_r1m3_Circus_1_diz"
+        value="Formerly a rich and prosperous entertainment center, now a pile of ruins left behind by a bunch of gambling gangsters."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="r1m4_ToR3M1_diz"
+        value="Road to Druid Grove"/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="r2m1_ToR3M1_diz"
+        value="Road to Druid Grove"/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="r3m2_ToR3M1_diz"
+        value="Road to Druid Grove"/>
+
+    <string
+        _Action="Add"
+        _SelectorKeys="id"
+        id="r4m2_ToR4M1_diz"
+        value="Road to Vahat"/>
+
+    <string
+        _Action="Add"
+        _SelectorKeys="id"
+        id="r1m4_ToR1M6_diz"
+        value="A tunnel into the realm of eternal cold."/>
+
+    <string
+        _Action="Add"
+        _SelectorKeys="id"
+        id="r1m6_TheDreenorVillage_diz"
+        value="The last stronghold of the locals."/>
+
+    <string
+        _Action="Add"
+        _SelectorKeys="id"
+        id="r1m6_PetrolStationTown1_diz"
+        value="This gas station offers some very useful services at a reasonable price."/>
+
+    <string
+        _Action="Add"
+        _SelectorKeys="id"
+        id="r1m6_PetrolStationTown2_diz"
+        value="One of the local villages."/>
+
+    <string
+        _Action="Add"
+        _SelectorKeys="id"
+        id="r1m6_PetrolStationTown3_diz"
+        value="One of the local villages."/>
+
+    <string
+        _Action="Add"
+        _SelectorKeys="id"
+        id="r1m6_PetrolStationTown4_diz"
+        value="This gas station offers some very useful services at a reasonable price."/>
+
+    <string
+        _Action="Add"
+        _SelectorKeys="id"
+        id="r1m6_PetrolStationTown5_diz"
+        value="The first village attacked by Adepts. Currently destroyed."/>
+
+    <string
+        _Action="Add"
+        _SelectorKeys="id"
+        id="r1m6_TheTown_diz"
+        value="The capital of the Red Torch Adepts. This is where their main headquarters and military forces are concentrated."/>
+
+    <string
+        _Action="Add"
+        _SelectorKeys="id"
+        id="r1m6_Esting_diz"
+        value="The second most important city owned by the Adepts, after Moska."/>
+
+    <string
+        _Action="Add"
+        _SelectorKeys="id"
+        id="r1m6_TheOilVillage_diz"
+        value="An abandoned train station with a strange electronic lock that cannot be opened."/>
+
+    <string
+        _Action="Add"
+        _SelectorKeys="id"
+        id="r1m6_SerafimaHouse_diz"
+        value="Seraphima's house, destroyed by Adepts."/>
+
+    <string
+        _Action="Add"
+        _SelectorKeys="id"
+        id="r1m6_ToR1M5_diz"
+        value="The road to Sage Mountains."/>
+
+    <string
+        _Action="Add"
+        _SelectorKeys="id"
+        id="r1m6_ToR1M4_diz"
+        value="Tunnel to Hel."/>
+
+    <string
+        _Action="Add"
+        _SelectorKeys="id"
+        id="r1m5_ToR1M6_diz"
+        value="The road to Lidencloud."/>
+
+    <string
+        _Action="Add"
+        _SelectorKeys="id"
+        id="r1m5_Esting_diz"
+        value="The capital of the Mountains. Here lives Supreme Sage lives."/>
+
+    <string
+        _Action="Add"
+        _SelectorKeys="id"
+        id="r1m5_TheTown_diz"
+        value="The industrial center of the Mountains. All the factories and workshops are concentrated here."/>
+
+    <string
+        _Action="Add"
+        _SelectorKeys="id"
+        id="r1m5_TheSign_diz"
+        value="The mine, which provides raw materials for the Rinolsk factories."/>
+
+    <string
+        _Action="Add"
+        _SelectorKeys="id"
+        id="r1m5_ToR1M6JD_diz"
+        value="Secret tunnel to Lidencloud."/>
+
+    <string
+        _Action="Add"
+        _SelectorKeys="id"
+        id="r1m5_TheOilVillage_diz"
+        value="A small village with only women left, constantly suffering from attacks by bandits."/>
+
+    <string
+        _Action="Add"
+        _SelectorKeys="id"
+        id="r1m5_TheContraVillage_diz"
+        value="A village on the very border of the Mountains. Long ago many people used to pass through it."/>
+
+    <string
+        _Action="Add"
+        _SelectorKeys="id"
+        id="r1m5_PetrolStationTown1_diz"
+        value="A quiet village on the edge of the Mountains."/>
+
+    <string
+        _Action="Add"
+        _SelectorKeys="id"
+        id="r1m5_PetrolStationTown2_diz"
+        value="This gas station offers some very useful services at a reasonable price."/>
+
+    <string
+        _Action="Add"
+        _SelectorKeys="id"
+        id="r1m5_PetrolStationTown3_diz"
+        value="This gas station offers some very useful services at a reasonable price."/>
+
+    <string
+        _Action="Add"
+        _SelectorKeys="id"
+        id="r1m5_PetrolStationTown4_diz"
+        value="This gas station offers some very useful services at a reasonable price."/>
+
+    <string
+        _Action="Add"
+        _SelectorKeys="id"
+        id="r1m7_PetrolStationTown1_diz"
+        value="This gas station offers some very useful services at a reasonable price."/>
+
+    <string
+        _Action="Add"
+        _SelectorKeys="id"
+        id="r2m1_TheOldSibilla_diz"
+        value="A gas station taken over by anti-militarists and turned into a fortified base."/>
+
+    <string
+        _Action="Add"
+        _SelectorKeys="id"
+        id="r2m1_TheNewSibilla_diz"
+        value="The main base of the anti-militarists. This is where their headquarters and armament depots are located."/>
+
+    <string
+        _Action="Add"
+        _SelectorKeys="id"
+        id="r3m2_NearOraculBuilding_diz"
+        value="An outpost used by the Servants of the Oracle to protect their Godhead from various dangers."/>
+
+    <string
+        _Action="Add"
+        _SelectorKeys="id"
+        id="r3m2_r3m2_OracleComplex_1_diz"
+        value="A huge structure of three menhirs, inside which is a powerful artificial intelligence, calling itself the &quot;Oracle.&quot;"/>
+
+    <string
+        _Action="Add"
+        _SelectorKeys="id"
+        id="r4m1_r4_Buhara_1_diz"
+        value="Ancient port at the shore of the dead sea. Dozens of ships that will never see the ocean again rot here."/>
+
+    <string
+        _Action="Add"
+        _SelectorKeys="id"
+        id="r1m6_r5_Malinovka_1_diz"
+        value="Formerly the largest village of Lidencloud. Today it's just a bunch of abandoned stone houses left by their owners in a hurry after the Adepts attack."/>
+    
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="r4m1_TheGadad_diz"
+        value="The capital of Vahat and the true jewel of the desert. Since ancient times this city has been known for its unsurpassed gunsmiths and architects."/>
+    
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="r4m2_MilitaryBase_diz"
+        value="Whole Vahat dreads this place. This is where the madmen gather, ready to kill anyone. And from here they begin their bloody campaigns."/>
+</resource>

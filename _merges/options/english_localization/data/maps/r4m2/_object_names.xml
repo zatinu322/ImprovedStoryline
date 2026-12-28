@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="windows-1251" standalone="yes" ?>
+
+<ObjectNames>
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="ScientiferVillage"
+        FullName="Sergo's hideout"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="ScientiferVillage_Bar"
+        FullName="Bunker"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="ScientiferVillage_Shop"
+        FullName="Marketplace"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="ScientiferVillage_WorkShop"
+        FullName="Workshop"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="ScientiferVillage_Bar_Scientif"
+        FullName="Sergo"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="ToR4M1"
+        FullName="Road to Vahat"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="MilitaryBase_loc"
+        FullName="Military Base"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="PlateRadiation_loc"
+        FullName="Overlord"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="PetrolStationTown61"
+        FullName="OLD GAS STATION"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="CrazyBase"
+        FullName="Military base"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="PetrolStationTown61_workshop"
+        FullName="GAS STATION"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="urod1"
+        FullName="Klatz"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="urod2"
+        FullName="Fedor"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="urod3"
+        FullName="Bonza"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="urod4"
+        FullName="Lead"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="urod5"
+        FullName="Pony"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="urod6"
+        FullName="Ghoul"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="urod7"
+        FullName="Richter"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="urod8"
+        FullName="Lucky"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="urod9"
+        FullName="Doctor Who"/>
+</ObjectNames>

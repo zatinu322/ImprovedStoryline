@@ -1,0 +1,657 @@
+<?xml version="1.0" encoding="windows-1251" standalone="yes" ?>
+
+<ObjectNames>
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="Esting"
+        FullName="AETERNA"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="MrShlyapa"
+        FullName="Mr. Hat"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="Mirik"
+        FullName="Reveler Marco"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="Esting_Workshop"
+        FullName="Workshop"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="Esting_Shop"
+        FullName="Shop"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="Esting_Bar"
+        FullName="Pub &quot;Happy&quot;"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="Esting_Bar_Barman"
+        FullName="Barman Spike"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="Fermer"
+        FullName="Farmer Joseph"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="MainSigner"
+        FullName="Mechanic Chucky"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="Kollizey1"
+        FullName="Organizer Nika"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="Midragd"
+        FullName="MIDGARD"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="Midragd_Workshop"
+        FullName="Workshop"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="Midragd_Shop"
+        FullName="Shop"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="Midragd_Bar"
+        FullName="Bar"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="Midragd_Museum"
+        FullName="Museum"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="Midragd_Bar_Barman"
+        FullName="Barmaid Ashley"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="Professor"
+        FullName="Professor Mal"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="Professor_1"
+        FullName="Professor Mal"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="Kollizey2"
+        FullName="Cashier Christine"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="Kollizey2_1"
+        FullName="Cashier Christine"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="Citizen"
+        FullName="Citizen YoMoyo"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="Zavhoz"
+        FullName="Supply manager Midas"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="Umelec"
+        FullName="Master Doka"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="Porto"
+        FullName="PORTO"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="Porto_Workshop"
+        FullName="Workshop"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="Porto_Shop"
+        FullName="Shop"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="Porto_Bar"
+        FullName="Bar &quot;Dead Anchor&quot;"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="Porto_Bar_Barman"
+        FullName="Businessman Max"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="Karavanshik"
+        FullName="Caravanner Sean"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="Anticwar"
+        FullName="Archaeologist Jaunes"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="Kollizey3"
+        FullName="Supply manager Claudia"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="PortoCitizen"
+        FullName="Citizen Kane"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="TheArtefact"
+        FullName="LOCUS"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="TheArtefact_Workshop"
+        FullName="Workshop"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="TheArtefact_Shop"
+        FullName="Shop"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="TheArtefact_Bar"
+        FullName="Saloon"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="TheArtefact_BarWB"
+        FullName="Grandma Paula's house"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="TheArtefact_Bar_Barman"
+        FullName="Saloon owner"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="Staruha"
+        FullName="Grandma Paula"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="Ben"
+        FullName="Ben Throttle"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="TheSign"
+        FullName="YARR"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="TheSign_Workshop"
+        FullName="Workshop"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="TheSign_Shop"
+        FullName="Shop"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="TheSign_Bar"
+        FullName="Bar &quot;Crossroad&quot;"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="TheSign_Bar_Barman"
+        FullName="Elder Bob"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="Signer"
+        FullName="Peasant Shi"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="Salvatore"
+        FullName="Thief Salvatore"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="Lisa"
+        FullName="Lisa"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="Lisa1"
+        FullName="Lisa"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="Lisa2"
+        FullName="Lisa"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="Ben2"
+        FullName="Ben Throttle"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="Stryga"
+        FullName="Merchant Stryga"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="TheRace"
+        FullName="SMALL LAND"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="TheRace_Workshop"
+        FullName="Workshop"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="TheRace_Shop"
+        FullName="Shop"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="TheRace_Bar"
+        FullName="Bar &quot;Nostalgia&quot;"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="TheRace_Bar_Barman"
+        FullName="Barmaid Leony"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="TheOlimp"
+        FullName="RIMSKOE"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="TheOlimp_Workshop"
+        FullName="Workshop"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="TheOlimp_Shop"
+        FullName="Shop"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="TheOlimp_Bar"
+        FullName="Bar &quot;Champion&quot;"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="TheOlimp_Bar_Barman"
+        FullName="Elder Zeus"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="TheTickets"
+        FullName="OLYMPIC"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="TheTickets_Workshop"
+        FullName="Workshop"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="TheTickets_Shop"
+        FullName="Shop"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="TheTickets_Bar"
+        FullName="Bar &quot;Atomic&quot;"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="TheTickets_ZAO"
+        FullName="CJSC &quot;Colosseum&quot;"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="TheTickets_Bar_Barman"
+        FullName="Bookmaker Leah"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="Director"
+        FullName="Colosseum Director"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="Antisincer"
+        FullName="Slacker Dan"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="Antisincer_1"
+        FullName="Slacker Dan"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="Fighter1"
+        FullName="Gladiator Sarah"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="Fighter2"
+        FullName="Gladiator Logan"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="Valerio"
+        FullName="Loader Valery"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="PetrolStationTown1"
+        FullName="GAS STATION"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="PetrolStationTown1_Workshop"
+        FullName="Workshop"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="PetrolStationTown2"
+        FullName="GAS STATION"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="PetrolStationTown2_Workshop"
+        FullName="Workshop"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="PetrolStationTown3"
+        FullName="GAS STATION"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="PetrolStationTown3_Workshop"
+        FullName="Workshop"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="PetrolStationTown4"
+        FullName="GAS STATION"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="PetrolStationTown4_Workshop"
+        FullName="Workshop"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="PetrolStationTown5"
+        FullName="GAS STATION"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="PetrolStationTown5_Workshop"
+        FullName="Workshop"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="Esting_enter"
+        FullName="AETERNA"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="Midragd_enter"
+        FullName="MIDGARD"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="Porto_enter"
+        FullName="PORTO"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="TheArtefact_enter"
+        FullName="LOCUS"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="TheSign_enter"
+        FullName="YARR"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="TheRace_enter"
+        FullName="SMALL LAND"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="TheOlimp_enter"
+        FullName="RIMSKOE"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="TheTickets_enter"
+        FullName="OLYMPIC"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="ToR1M1"
+        FullName="Road to Krai"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="ToR1M3"
+        FullName="Road to Vaterland"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="u1"
+        FullName="Benjamin"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="u2"
+        FullName="Mad Mask"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="u3"
+        FullName="Schwartz"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="u4"
+        FullName="Mif"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="u5"
+        FullName="Hunchback"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="u6"
+        FullName="River"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="u7"
+        FullName="Sephir OT"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="u8"
+        FullName="Caesar"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="u9"
+        FullName="Zell"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="Kartograph1"
+        FullName="Cartographer"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="Kartograph2"
+        FullName="Cartographer"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="Kartograph3"
+        FullName="Cartographer"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="ChemistMan"
+        FullName="Pharmacist Nolan"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="Librarian"
+        FullName="Old Man Dod"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="Librarian1"
+        FullName="Old Man Dod"/>
+</ObjectNames>

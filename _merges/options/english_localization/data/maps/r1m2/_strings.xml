@@ -1,0 +1,603 @@
+<?xml version="1.0" encoding="windows-1251" standalone="yes" ?>
+
+<resource>
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="1"
+        value="What a strange thing... It's like a mark. No wonder people are afraid: I'm feeling uneasy here myself. I'd better go and report this phenomenon to Midgard."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="20"
+        value="BANDIT|Well-well, who's coming to see us?"/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="21"
+        value="CARAVANNER MADS|You saved me, stranger!"/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="22"
+        value="I was sent by a merchant from Rimskoe. Thank him for your salvation."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="23"
+        value="CARAVANNER MADS|Thank him? For the fact that he, knowing about these bandits, still sent me on a trip? No way!"/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="24"
+        value="Well, it's up to you to decide."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="25"
+        value="CARAVANNER MADS|What were you promised for my survival?"/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="26"
+        value="Information. I'm looking for the explorer who lives in the middle of nowhere."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="27"
+        value="CARAVANNER MADS|Ben, is it? In that case, Stryga fooled you. Anyone who lives around these area knows about his place!"/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="28"
+        value="And so do you?"/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="29"
+        value="CARAVANNER MADS|Sure. Go down the hill where Midgard stands, and you'll see a little hut. That's Ben's place. There's only one house there, so you can't miss it."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="210"
+        value="Well, thank you for your help."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="211"
+        value="CARAVANNER MADS|You're welcome. It's the least I can do for saving my life."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="212"
+        value="I assume they stole all of your merchandise?"/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="213"
+        value="CARAVANNER MADS|All of it. But that's not your problem anymore. Not even mine. I think this is my last trip for this trader."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="214"
+        value="Where do you plan to go next?"/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="215"
+        value="CARAVANNER MADS|I'm going to try my luck in Aeterna. They say there will soon be regular caravans from there to Sowth. It would be foolish to miss such an opportunity."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="2150"
+        value="Yeah, it's been hard to find any traveling traders in Sowth lately. I'm from that region myself, so I know what I'm talking about."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="217"
+        value="CARAVANNER MADS|If I ever get to Sowth, I'll be sure to tell them how you saved my life."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="218"
+        value="Stop by Dronn's bar, he'll help you."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="219"
+        value="CARAVANNER MADS|I will. All right, I'll take it from here."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="220"
+        value="Goodbye. Thanks for the help."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="221"
+        value="ORATOR|The battle begins!"/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="222"
+        value="ORATOR|Let the battle begin!"/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="22224"
+        value="Victory!"/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="8801"
+        value="Do you wish to travel to another region?"/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="8802"
+        value="I don't know where this road leads, so I'll stay here."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="88055"
+        value="Now, they won't let me within a mile of this town. What am I supposed to do?"/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="880555"
+        value="Maybe that village down the road could help me?"/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="88056"
+        value="What?! How did I get here?! The last thing I remember is that I was drinking tea at Grandma's house..."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="88057"
+        value="Ah, hell with it! I don't even want to know what happened. Wait. What the heck is that?!"/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="88058"
+        value="The invaders have been killed. I think I should take a couple of boxes as a proof. Those should work."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="88059"
+        value="Get in the back of my truck! Quickly! And don't do anything stupid! Someone really wants to talk to you."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="88060"
+        value="||@FF000000AAAAAAAAAAAAAAA...AAAAAAA@FFFFFFFFThe next day"/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="88061"
+        value="Ah, to hell! I don't even want to know what happened. I need to get to Midgard as soon as possible and find out about Ben there."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="88062"
+        value="||@FF000000AAAAAAAAAA.AAAAAAAAAAAAA@FFFFFFFFOne hour later"/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="224"
+        value="What have I done..."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="225"
+        value="Trying to find someone I had never seen in my life, I ignored the people who were my life."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="226"
+        value="Lisa... Even though I wanted to kill you when you stole my father's disks, I always knew you are a good person. Even then, in Sowth, when my common sense told me to refuse, I agreed to help you."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="227"
+        value="Because I saw something in you that I didn't see in other people. An idea. A purpose. You were so passionate about it that I felt obligated to help you. I wish I'd known where this was going..."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="228"
+        value="Ben... You've always helped me, even though you didn't have to. You found old documents and told me where to look for the Oracle. You told me where to find Lisa, even though you didn't know what I would do when I found her."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="229"
+        value="You trusted me. And you tried to talk us out of going to the desert until the last minute. You had a feeling about how it would end, and we didn't listen to you."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="230"
+        value="It's all me. I'm the one who can't stop on time. I am responsible for your deaths! Me and no one else! It's all my fault..."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="231"
+        value="As a result, not only was I unable to see my father, but I also lost the only two people who needed me. And worst of all, the people I needed."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="232"
+        value="I won't make another mistake from now on! That's it! I'm finally going to make the only right decision!"/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="233"
+        value="Lisa..."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="234"
+        value="Ben..."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="235"
+        value="Farewell..."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="5964"
+        value="Password for the bonus ending: **w************|For more information, read the mod's manual on GitHub."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="5963"
+        value="I couldn't protect the caravan. They would not be happy about it in Midgard, that's for sure."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="5965"
+        value="@ffffa600Developer studio «Targem Games»| | | |@ffffa600Internal producer||@ffffffffStanislav «scorp» Skorb| | |@ffffa600Technical director||@ffffffffAlexey Skriabin| | |@ffffa600Project manager||@ffffffffEvgeniy «Hrrr» Khrunov| | |@ffffa600Writer||@ffffffffAlexey «Alex TG» Tchestnikh| | |@ffffa600Lead programmer||@ffffffffAnton «anger» Savin| | |@ffffa600Lead designer||@ffffffffAlexey «Alex TG» Tchestnikh| | |@ffffa600Lead artist||@ffffffffAlexander «Alex ML» Margushin| | |@ffffa600Designers||@ffffffffDenis «mif2000» Galanin|@ffffffffSergey «JSinx» Udurminskiy|@ffffffffAlexey «Razaz» Anufriev|@ffffffffStanislav «scorp» Skorb|@ffffffffBoris «borg» Smirnov| | |@ffffa600Programmers||@ffffffffElena «SoftKitty» Evdokimova|@ffffffffIvan «Vano» Vlasov|@ffffffffIlya «phosgen» Ruzakov|@ffffffffMaxim «Shadow» Sarmanov|@ffffffffSergey «Ice Cat» Kluchkovsky|@ffffffffIgor «Goryh» Dyagterev| | |@ffffa600Artists||@ffffffffAlexander «Alex ML» Margushin|@ffffffffIvan Snigirev|@ffffffffEvgeny «Dzhin» Goltsov|@ffffffffVladimir «Price» Seleznev|@ffffffffStanislav «Staz» Cherva|@ffffffffRustam «Rychi» Turey|@ffffffffEvgeny  Tokarev|@ffffffffSergey «Sega» Mitryaev|@ffffffffViktor «isymbosi» Koryakin|@ffffffffRoman Latynov| | |@ffffa600Level designers||@ffffffffDenis «mif2000» Galanin|@ffffffffSergey «JSinx» Udurminskiy|@ffffffffArtem «solo» Solovev|@ffffffffDaniil «HiKiller» Kondratiev|@ffffffffStanislav «Staz» Cherva| | |@ffffa600Interface designer||@ffffffffMikhail «Rai» Matvienko| | |@ffffa600FX||@ffffffffAlexey «Hal» Lobanov| | |@ffffa600Sound director||@ffffffffAnton Popov|@ffffffffEkaterina Shvemmer| | |@ffffa600Quality assurance||@ffffffffVyacheslav «ls» Avdeev| | |@ffffa600PR-manager||@ffffffffSvetlana «Crystal» Tchestnikh| | |@ffffa600The soundtrack includes tracks|@ffffa600of the music contest winners||@ffffffffAlexander Chekster|@ffffffffBoris Vedensky|@ffffffffAlexander Treger|@ffffffffMikhail Sidorov|@ffffffffAlexander Lisenkov|@ffffffffParalaxeen|@ffffffffIgor Belousov| | |@ffffa600Special thanks to||@ffffffffConstantine Sokharev - programming|@ffffffffSvyatoslav Patashnikov - management|@ffffffffAlexey Andruschenko – web design"/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="5966"
+        value="@ffffa600Publisher «Buka Entertainment»| | | |@ffffa600Producer||@ffffffffIvan Bunakov| | |@ffffa600Senior executive producer||@ffffffffIvan Moroz| | |@ffffa600Sales managers||@ffffffffYouriy Virich|@ffffffffAlexey Pisklukov| | |@ffffa600Technical expert||@ffffffffKirill Bestemyanov| | |@ffffa600Sound expert||@ffffffffRuslan Dmitriev| | |@ffffa600Cover designers||@ffffffffSanan Ushanov|@ffffffffDaniella Klimashevskaya| | |@ffffa600PR manager||@ffffffffAlexey Pastushenko| | |@ffffa600PR manager’s assistant||@ffffffffOleg Morozov| | |@ffffa600Producer’s assistant||@ffffffffAlexey Peshekhonov|@ffffffffNikolay Safronov| | |@ffffa600Manager of new teams||@ffffffffNikolay Safronov| | |@ffffa600Executive producer||@ffffffffAlexander Pak| | |@ffffa600QA supervisor||@ffffffffEvgeny Popov|@ffffffffIvan Rid| | |@ffffa600QA team||@ffffffffAnton Epishin|@ffffffffDmitry Lesin|@ffffffffAlexander Poloshin|@ffffffffEvgeny Popov|@ffffffffIvan Raynov|@ffffffffIvan Rid|@ffffffffAlexey Chebotarev| | |@ffffa600External testing||@ffffffffPeter Beliaev|@ffffffffAlexey Bunak|@ffffffffIgor Dmitriev|@ffffffffMichael Matushov|@ffffffffDenis Sokolov|@ffffffffIgor Peshekhontsev|@ffffffffDmitry Chichikov|@ffffffffAlexey Shekhovtsev|@ffffffffIlia Yusipov|@ffffffffTimur Yusipov| | |@ffffa600Sales department||@ffffffffMaxim O. Alexeev|@ffffffffMaxim U. Alexeev|@ffffffffMaxim A. Alexeev|@ffffffffNatalia Ankundinova|@ffffffffElena Antonova|@ffffffffIlia Brovchenko|@ffffffffPavel Grigoriev|@ffffffffVictoria Kiseleva|@ffffffffAlexander Kochetkov|@ffffffffPavel Kruglov|@ffffffffAndrey Osipov|@ffffffffAlexandr Petrinsky|@ffffffffOlga Polkovnikova|@ffffffffLarisa Savelieva|@ffffffffEvgeny Samsonov|@ffffffffSvetlana Samsonova|@ffffffffValery Tikhvonski|@ffffffffSergey Fedosof| | |@ffffa600Marketing||@ffffffffTatiana Vasekina| | |@ffffa600Community manager||@ffffffffAlexander Kovalev| | |@ffffa600Experts’ council||@ffffffffVladimir Miniaev|@ffffffffMaxim N. Mikhalev|@ffffffffIvan Moroz|@ffffffffSergey Rudenko|@ffffffffVitaly Kharitonenko| | |@ffffa600Juridical support||@ffffffffGeorgy Vitaliev| | |@ffffa600Technical support||@ffffffffEvgeny Dmitriev| | |@ffffa600CEO||@ffffffffAlexander Mikhailov| | |@ffffa600CFO||@ffffffffMarina Ravoon| | |@ffffa600Marketing department’s head||@ffffffffMaxim N. Mikhalev| | |@ffffa600Sales department’s head||@ffffffffTatiana Ustinova| | |@ffffa600Development department’s head||@ffffffffIvan Bunalov| | |@ffffa600Special thanks||@ffffffffYoulia Belova|@ffffffffSergey Bobkov|@ffffffffIlia Brovchenko|@ffffffffDmitry Zakharov|@ffffffffDmitry Kuleshov|@ffffffffDmitry Lesin|@ffffffffVladimir Miniaev|@ffffffffIvan Moroz|@ffffffffMarina Ravoon|@ffffffffIvan Rid|@ffffffffInna Sutsepina|@ffffffffIgor Ustinov|@ffffffffIrina Tsareva|@ffffffffVictoria Enns| | |@ffffa600Thanks for playing!"/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="5967"
+        value="@ffffa600«Improved Storyline»| | | |@ffffa600Imported from other mods| |@ffffffffBooster Mod - maps, textures, icons|@ffffffffKraycity - fully implemented|@ffffffffSteel Dawn - icons| | |@ffffa600OST| |@ffffffffNick Perito - The Green Leaves of Summer|@ffffffffAkira Yamaoka - Promise (Acoustic)|@ffffffffLee Jackson - Dukelinka|@ffffffffJeff Russo - Fargo Theme|@ffffffffGodless – Don’t Forget The Girls of La Belle|@ffffffffCephei - Futuro|@ffffffffCephei - Farewell, Atlantis|@ffffffffCephei - Celebration of Life|@ffffffffCephei - When the loved ones return| | |@ffffa600Special thanks to| |@ffffffffLynne for the locomotive model|@ffffffffSuslo Red, Traygen for the model of the CD medal|@ffffffffVarisane for numerous text edits|@ffffffffOverLine for the winter lightmaps| |@ffffffffAnd also to all testers, bug reporters| @ffffffffand those who just helped with advice"/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="59689"
+        value="@ffffa600Community Patch / Remaster| | | |@ffffa600Aleksandr «Seel» Parfenenkov||@ffffffffproject manager, tools, design| | |@ffffa600Aleksandr «ThePlain» Fateev||@fffffffftools, graphics, 3D modeling| | |@ffffa600Alexei «__nEmPoBu4__» Smirnov||@ffffffff3D modeling, scripting, quests| | |@ffffa600Anna Zhukova||@ffffffffgraphic design| | |@ffffa600Anton Popov||@ffffffffmusic| | |@ffffa600Vladislav «OverLine» Kurochkin||@ffffffffcontent design, level design| | |@ffffa600Dmitry «Gnome» Saschenko||@ffffffffscripting, quests, 3D modeling| | |@ffffa600Ivan «ICAS-14» Cherepanov||@ffffffff3D modeling| | |@ffffa600Leonid «KoYoT» Kochetov||@ffffffffbugfixes| | |@ffffa600Maxim «Spok» Berdnikov||@ffffffff3D modeling| | |@ffffa600Mark «Apocalypse007» Malygin||@fffffffftext proofreading| | |@ffffa600Nick «BIBIKUZ» Kononenko||@ffffffff3D modeling| | |@ffffa600Pavel «pavlikrpg» Ivanov||@ffffffffscripting, quests| | |@ffffa600Serafim «Varisane» Shagin||@ffffffffcontent design| | |@ffffa600Expert’s council||@ffffffffBuba|@ffffffffOracle|@ffffffffRusya_27|@ffffffffTraygen|@ffffffffSemimahov| | |@ffffa600Testing||@ffffffffSuslo Red|@ffffffffIvan «MrKarfen» Atamanov|@ffffffffSemen «Omezera» Ozeritsky|@ffffffffPushistik_7977|@ffffffffAnarxolis|@ffffffffScorpyX|@ffffffffAlexander192|@ffffffffTerorchat| | |@ffffa600Special thanks to||@ffffffffDeus Ex Machina community|@ffffffffdiscord.gg/qKK2Efx||@ffffffffEM2ch community|@ffffffffvk.com/em2ch||@ffffffffEx Machina VK public page|@ffffffffvk.com/exmachina2||@ffffffff«Павлик RPG»’s channel viewers||@ffffffffOur wifes, girlfriends, husbands, relatives and cats,|@ffffffffwho tolerated us during the development||@ffffffffTo all of those who waited for and supported this project"/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="5969"
+        value="You skip credits - you don't get a password."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="5970"
+        value="Password for the bonus ending: ***x***********|For more information, read the mod's manual on GitHub."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="5971"
+        value="@ffffa600Developer studio «Targem Games»| | | |@ffffa600Internal producer||@ffffffffStanislav «scorp» Skorb| | |@ffffa600Technical director||@ffffffffAlexey Skriabin| | |@ffffa600Project manager||@ffffffffEvgeniy «Hrrr» Khrunov| | |@ffffa600Writer||@ffffffffAlexey «Alex TG» Tchestnikh| | |@ffffa600Lead programmer||@ffffffffAnton «anger» Savin| | |@ffffa600Lead designer||@ffffffffAlexey «Alex TG» Tchestnikh| | |@ffffa600Lead artist||@ffffffffAlexander «Alex ML» Margushin| | |@ffffa600Designers||@ffffffffDenis «mif2000» Galanin|@ffffffffSergey «JSinx» Udurminskiy|@ffffffffAlexey «Razaz» Anufriev|@ffffffffStanislav «scorp» Skorb|@ffffffffBoris «borg» Smirnov| | |@ffffa600Programmers||@ffffffffElena «SoftKitty» Evdokimova|@ffffffffIvan «Vano» Vlasov|@ffffffffIlya «phosgen» Ruzakov|@ffffffffMaxim «Shadow» Sarmanov|@ffffffffSergey «Ice Cat» Kluchkovsky|@ffffffffIgor «Goryh» Dyagterev| | |@ffffa600Artists||@ffffffffAlexander «Alex ML» Margushin|@ffffffffIvan Snigirev|@ffffffffEvgeny «Dzhin» Goltsov|@ffffffffVladimir «Price» Seleznev|@ffffffffStanislav «Staz» Cherva|@ffffffffRustam «Rychi» Turey|@ffffffffEvgeny  Tokarev|@ffffffffSergey «Sega» Mitryaev|@ffffffffViktor «isymbosi» Koryakin|@ffffffffRoman Latynov| | |@ffffa600Level designers||@ffffffffDenis «mif2000» Galanin|@ffffffffSergey «JSinx» Udurminskiy|@ffffffffArtem «solo» Solovev|@ffffffffDaniil «HiKiller» Kondratiev|@ffffffffStanislav «Staz» Cherva| | |@ffffa600Interface designer||@ffffffffMikhail «Rai» Matvienko| | |@ffffa600FX||@ffffffffAlexey «Hal» Lobanov| | |@ffffa600Sound director||@ffffffffAnton Popov|@ffffffffEkaterina Shvemmer| | |@ffffa600Quality assurance||@ffffffffVyacheslav «ls» Avdeev| | |@ffffa600PR-manager||@ffffffffSvetlana «Crystal» Tchestnikh| | |@ffffa600The soundtrack includes tracks|@ffffa600of the music contest winners||@ffffffffAlexander Chekster|@ffffffffBoris Vedensky|@ffffffffAlexander Treger|@ffffffffMikhail Sidorov|@ffffffffAlexander Lisenkov|@ffffffffParalaxeen|@ffffffffIgor Belousov| | |@ffffa600Special thanks to||@ffffffffConstantine Sokharev - programming|@ffffffffSvyatoslav Patashnikov - management|@ffffffffAlexey Andruschenko – web design"/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="5972"
+        value="@ffffa600Publisher «Buka Entertainment»| | | |@ffffa600Producer||@ffffffffIvan Bunakov| | |@ffffa600Senior executive producer||@ffffffffIvan Moroz| | |@ffffa600Sales managers||@ffffffffYouriy Virich|@ffffffffAlexey Pisklukov| | |@ffffa600Technical expert||@ffffffffKirill Bestemyanov| | |@ffffa600Sound expert||@ffffffffRuslan Dmitriev| | |@ffffa600Cover designers||@ffffffffSanan Ushanov|@ffffffffDaniella Klimashevskaya| | |@ffffa600PR manager||@ffffffffAlexey Pastushenko| | |@ffffa600PR manager’s assistant||@ffffffffOleg Morozov| | |@ffffa600Producer’s assistant||@ffffffffAlexey Peshekhonov|@ffffffffNikolay Safronov| | |@ffffa600Manager of new teams||@ffffffffNikolay Safronov| | |@ffffa600Executive producer||@ffffffffAlexander Pak| | |@ffffa600QA supervisor||@ffffffffEvgeny Popov|@ffffffffIvan Rid| | |@ffffa600QA team||@ffffffffAnton Epishin|@ffffffffDmitry Lesin|@ffffffffAlexander Poloshin|@ffffffffEvgeny Popov|@ffffffffIvan Raynov|@ffffffffIvan Rid|@ffffffffAlexey Chebotarev| | |@ffffa600External testing||@ffffffffPeter Beliaev|@ffffffffAlexey Bunak|@ffffffffIgor Dmitriev|@ffffffffMichael Matushov|@ffffffffDenis Sokolov|@ffffffffIgor Peshekhontsev|@ffffffffDmitry Chichikov|@ffffffffAlexey Shekhovtsev|@ffffffffIlia Yusipov|@ffffffffTimur Yusipov| | |@ffffa600Sales department||@ffffffffMaxim O. Alexeev|@ffffffffMaxim U. Alexeev|@ffffffffMaxim A. Alexeev|@ffffffffNatalia Ankundinova|@ffffffffElena Antonova|@ffffffffIlia Brovchenko|@ffffffffPavel Grigoriev|@ffffffffVictoria Kiseleva|@ffffffffAlexander Kochetkov|@ffffffffPavel Kruglov|@ffffffffAndrey Osipov|@ffffffffAlexandr Petrinsky|@ffffffffOlga Polkovnikova|@ffffffffLarisa Savelieva|@ffffffffEvgeny Samsonov|@ffffffffSvetlana Samsonova|@ffffffffValery Tikhvonski|@ffffffffSergey Fedosof| | |@ffffa600Marketing||@ffffffffTatiana Vasekina| | |@ffffa600Community manager||@ffffffffAlexander Kovalev| | |@ffffa600Experts’ council||@ffffffffVladimir Miniaev|@ffffffffMaxim N. Mikhalev|@ffffffffIvan Moroz|@ffffffffSergey Rudenko|@ffffffffVitaly Kharitonenko| | |@ffffa600Juridical support||@ffffffffGeorgy Vitaliev| | |@ffffa600Technical support||@ffffffffEvgeny Dmitriev| | |@ffffa600CEO||@ffffffffAlexander Mikhailov| | |@ffffa600CFO||@ffffffffMarina Ravoon| | |@ffffa600Marketing department’s head||@ffffffffMaxim N. Mikhalev| | |@ffffa600Sales department’s head||@ffffffffTatiana Ustinova| | |@ffffa600Development department’s head||@ffffffffIvan Bunalov| | |@ffffa600Special thanks||@ffffffffYoulia Belova|@ffffffffSergey Bobkov|@ffffffffIlia Brovchenko|@ffffffffDmitry Zakharov|@ffffffffDmitry Kuleshov|@ffffffffDmitry Lesin|@ffffffffVladimir Miniaev|@ffffffffIvan Moroz|@ffffffffMarina Ravoon|@ffffffffIvan Rid|@ffffffffInna Sutsepina|@ffffffffIgor Ustinov|@ffffffffIrina Tsareva|@ffffffffVictoria Enns| | |@ffffa600Thanks for playing!"/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="5973"
+        value="@ffffa600«Improved Storyline»| | | |@ffffa600Imported from other mods| |@ffffffffBooster Mod - maps, textures, icons|@ffffffffKraycity - fully implemented|@ffffffffSteel Dawn - icons| | |@ffffa600OST| |@ffffffffNick Perito - The Green Leaves of Summer|@ffffffffAkira Yamaoka - Promise (Acoustic)|@ffffffffLee Jackson - Dukelinka|@ffffffffJeff Russo - Fargo Theme|@ffffffffGodless – Don’t Forget The Girls of La Belle|@ffffffffCephei - Futuro|@ffffffffCephei - Farewell, Atlantis|@ffffffffCephei - Celebration of Life|@ffffffffCephei - When the loved ones return| | |@ffffa600Special thanks to| |@ffffffffLynne for the locomotive model|@ffffffffSuslo Red, Traygen for the model of the CD medal|@ffffffffVarisane for numerous text edits|@ffffffffOverLine for the winter lightmaps| |@ffffffffAnd also to all testers, bug reporters| @ffffffffand those who just helped with advice"/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="5974"
+        value="@ffffa600Community Patch / Remaster| | | |@ffffa600Aleksandr «Seel» Parfenenkov||@ffffffffproject manager, tools, design| | |@ffffa600Aleksandr «ThePlain» Fateev||@fffffffftools, graphics, 3D modeling| | |@ffffa600Alexei «__nEmPoBu4__» Smirnov||@ffffffff3D modeling, scripting, quests| | |@ffffa600Anna Zhukova||@ffffffffgraphic design| | |@ffffa600Anton Popov||@ffffffffmusic| | |@ffffa600Vladislav «OverLine» Kurochkin||@ffffffffcontent design, level design| | |@ffffa600Dmitry «Gnome» Saschenko||@ffffffffscripting, quests, 3D modeling| | |@ffffa600Ivan «ICAS-14» Cherepanov||@ffffffff3D modeling| | |@ffffa600Leonid «KoYoT» Kochetov||@ffffffffbugfixes| | |@ffffa600Maxim «Spok» Berdnikov||@ffffffff3D modeling| | |@ffffa600Mark «Apocalypse007» Malygin||@fffffffftext proofreading| | |@ffffa600Nick «BIBIKUZ» Kononenko||@ffffffff3D modeling| | |@ffffa600Pavel «pavlikrpg» Ivanov||@ffffffffscripting, quests| | |@ffffa600Serafim «Varisane» Shagin||@ffffffffcontent design| | |@ffffa600Expert’s council||@ffffffffBuba|@ffffffffOracle|@ffffffffRusya_27|@ffffffffTraygen|@ffffffffSemimahov| | |@ffffa600Testing||@ffffffffSuslo Red|@ffffffffIvan «MrKarfen» Atamanov|@ffffffffSemen «Omezera» Ozeritsky|@ffffffffPushistik_7977|@ffffffffAnarxolis|@ffffffffScorpyX|@ffffffffAlexander192|@ffffffffTerorchat| | |@ffffa600Special thanks to||@ffffffffDeus Ex Machina community|@ffffffffdiscord.gg/qKK2Efx||@ffffffffEM2ch community|@ffffffffvk.com/em2ch||@ffffffffEx Machina VK public page|@ffffffffvk.com/exmachina2||@ffffffff«Павлик RPG»’s channel viewers||@ffffffffOur wifes, girlfriends, husbands, relatives and cats,|@ffffffffwho tolerated us during the development||@ffffffffTo all of those who waited for and supported this project"/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="77771"
+        value="The destruction of the Njeri outpost, the aliens from other worlds, unleashed the Oracle. The first thing he did was to take control of the orbital weaponry and launch a nuclear attack on Zarmek. When the source of the contamination was destroyed, many experienced a shock from which not all could recover."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="77772"
+        value="The mysterious radiation was too deeply rooted in human nature. In an attempt to rectify the evil caused, the supercomputer slowly began to extend itself into all areas of human life. From its blueprints, numerous useful devices were rebuilt."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="77773"
+        value="All sorts of robotic assistants were assigned to each survivor to help them with everything. The people, however, did not accept the change. Many gave up the Oracle's gifts and returned to simple activities. And increasingly, some regretted the disappearance of the voice that incessantly whispered of ascension."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="77774"
+        value="Although the Oracle's mobile module was destroyed, the computer itself remained unharmed. His metal servants have returned to the jungle and make occasional raids on Njeri's expeditions. The successful installation of the blocker has caused a noticeable change in people's lives."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="77775"
+        value="The alien base moved to Zarmek, where they were finally able to safely explore the emissions and their effects on humans. The first experiments were quite successful: some people managed to take off their masks and survive. Though, only within the walls of Njeri's laboratory."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="77776"
+        value="For the first time in many years, people had hope for the restoration of the old world. But the most farsighted people began to realize that the fall of the alien ship was not accidental, and that the plans of the new allies might differ greatly from people's expectations."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="77777"
+        value="The Vaterland fell into degradation. Having captured Pesht, the Brigade cut off the most important trade route, cutting off 70% of Minin's profits. The surrounding villages are half extinct, Minin himself is in poverty, and only the leaders of the Brigade are both rich and powerful."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="77778"
+        value="Despite the Brigade's recent successes in the war with the traders, the latter managed to recapture Pesht and everything is back to normal. The Brigade is still destroying about 30% of the trade caravans, and the regional capital, Minin, is still in poverty."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="77779"
+        value="For the first time in many years, peace has prevailed in Vaterland. The Brigade clan, who constantly terrorized the northern traders, has been completely destroyed, and the weapons found at their base are now used to protect their caravans."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="77780"
+        value="The new mayor of Minin not only established oil supplies to all the surrounding villages, but also turned the city into the largest trading zone, where every free trader can profitably sell his goods."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="77781"
+        value="Calm has returned to the Druid Grove. With the rescue of the rebels from Uluk, the Druids were able to prevent the assassination of the Main Druid and completely suppress the rebellion of the Children of Iron. Now all the towns in the Grove live in harmony and the steel monsters no longer trouble anyone."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="77782"
+        value="The distant islands of the Druid Grove are currently in chaos. Although the Druids succeeded in preventing an assassination attempt on the High Druid, a bloody civil war has spread to the region."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="77783"
+        value="More and more young people embrace the religion of the Children of Iron and take up arms against their brothers. And there is no way to tell for sure how this confrontation will end."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="77784"
+        value="Dark times have come for the Druid Grove. After the murder of the High Druid, the Children of Iron took over the region and forced the Druids to deny their faith. Those who refused were publicly executed."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="77785"
+        value="Fearing further events, the Oracle decided to act preventively and burned out the entire region with a powerful air strike. Now, instead of the flowering Grove, the island is nothing but scorched earth."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="77786"
+        value="After the victory of the anti-militarist movement, the CIT and CD stopped their existence. Now Argen and Librium are united under the Union of Liberated Countries - a faction created by anti-militarist leaders after the victory in the war."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="77787"
+        value="It is too early to tell, but it is all but certain that the Union of Liberated Countries will be the first faction to make such significant progress in governing the country."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="77788"
+        value="Having crushed the CD, the CIT began to fight its internal enemies. The anti-militarist movement was completely destroyed and its leaders were executed. Although peace returned to the region, many were dissatisfied with this aggressive policy, and no one knows exactly where the growing discontent in the country will lead in the future."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="77789"
+        value="Having crushed the CIT, the CD established the dictatorship of the Church of Enlightment in both countries. The anti-militarist movement was completely destroyed and its leaders were executed. Civilians were also executed en masse if they refused to accept the new religion."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="77790"
+        value="The population is demoralized and depressed, the region is in crisis, and no one is even trying to change this."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="77792"
+        value="As for the main character, he was left with mixed feelings. He did not succeed in what he had planned, and this thought keeps on bothering him. He did not find the strength to give up the life of a mercenary, and he did not want to do so as well, so he continued to live the road and pick up every assignment, so as not to sit idle."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="77793"
+        value="Lisa also continued to travel the world in search of another goal, but so far she hasn't been able to find anything worthwhile. Who knows, maybe one day she and the main character will meet again, and God only knows how it will turn out."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="77794"
+        value="Despite the closing of the borders and a considerable military force, the northern merchants eventually lost the war with the fishermen and returned back to the Vaterland. Peace and tranquility now returned to Hel."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="77795"
+        value="Despite their best efforts, the fishermen could not stop the occupation of their lands, and now the NPT completely control the region. All survived locals were gathered into the last village and surrounded by a high wall, creating a kind of reservation. Now nothing stands in the way of free trade anymore."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="77796"
+        value="With outside help, the people of Lidencloud managed to fight off the Adepts and leave these troubled lands in time. They successfully made it to Le Canada and started a new life there, while the Adepts returned to their lands and never attacked anyone again."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="77797"
+        value="After crushing the last remnants of resistance, the Adepts burned every village in Lidencloud and destroyed the bridge linking these lands to Sage Mountains. Now a new, powerful totalitarian state is developing in these lands, one that has yet to play its sinister role in the history of the New World."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="77798"
+        value="Despite all the bandits' attempts to take over Sowth, it stood firm. The timely help of one brave and concerned traveler literally saved the entire Krai."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="77799"
+        value="Sowth has failed to repel the bandits' attack, and now the city belongs to the Vagabonds clan, which came to replace Felix's team, which was destroyed after the disappearance of its leader. The population of the Krai is in fear, the bandits' fees are growing every day, and it seems that there is no more hope for a brighter future."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="77800"
+        value="After such a powerful repulse, the bandits dropped all attempts to occupy the town and returned to robbery and looting, doing which is becoming more and more difficult every day."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="88063"
+        value="||@FF000000AAAAAAAAAAAAAAAAAAAAAAAAAAAA@FFFFFFFFThe next day"/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="88064"
+        value="||@FF000000AAAAAAAAAAAI.AAAAAAAAAAAAAA@FFFFFFFFOne hour later"/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="5975"
+        value="@ffffa600Developer studio «Targem Games»| | | |@ffffa600Internal producer||@ffffffffStanislav «scorp» Skorb| | |@ffffa600Technical director||@ffffffffAlexey Skriabin| | |@ffffa600Project manager||@ffffffffEvgeniy «Hrrr» Khrunov| | |@ffffa600Writer||@ffffffffAlexey «Alex TG» Tchestnikh| | |@ffffa600Lead programmer||@ffffffffAnton «anger» Savin| | |@ffffa600Lead designer||@ffffffffAlexey «Alex TG» Tchestnikh| | |@ffffa600Lead artist||@ffffffffAlexander «Alex ML» Margushin| | |@ffffa600Designers||@ffffffffDenis «mif2000» Galanin|@ffffffffSergey «JSinx» Udurminskiy|@ffffffffAlexey «Razaz» Anufriev|@ffffffffStanislav «scorp» Skorb|@ffffffffBoris «borg» Smirnov| | |@ffffa600Programmers||@ffffffffElena «SoftKitty» Evdokimova|@ffffffffIvan «Vano» Vlasov|@ffffffffIlya «phosgen» Ruzakov|@ffffffffMaxim «Shadow» Sarmanov|@ffffffffSergey «Ice Cat» Kluchkovsky|@ffffffffIgor «Goryh» Dyagterev| | |@ffffa600Artists||@ffffffffAlexander «Alex ML» Margushin|@ffffffffIvan Snigirev|@ffffffffEvgeny «Dzhin» Goltsov|@ffffffffVladimir «Price» Seleznev|@ffffffffStanislav «Staz» Cherva|@ffffffffRustam «Rychi» Turey|@ffffffffEvgeny  Tokarev|@ffffffffSergey «Sega» Mitryaev|@ffffffffViktor «isymbosi» Koryakin|@ffffffffRoman Latynov| | |@ffffa600Level designers||@ffffffffDenis «mif2000» Galanin|@ffffffffSergey «JSinx» Udurminskiy|@ffffffffArtem «solo» Solovev|@ffffffffDaniil «HiKiller» Kondratiev|@ffffffffStanislav «Staz» Cherva| | |@ffffa600Interface designer||@ffffffffMikhail «Rai» Matvienko| | |@ffffa600FX||@ffffffffAlexey «Hal» Lobanov| | |@ffffa600Sound director||@ffffffffAnton Popov|@ffffffffEkaterina Shvemmer| | |@ffffa600Quality assurance||@ffffffffVyacheslav «ls» Avdeev| | |@ffffa600PR-manager||@ffffffffSvetlana «Crystal» Tchestnikh| | |@ffffa600The soundtrack includes tracks|@ffffa600of the music contest winners||@ffffffffAlexander Chekster|@ffffffffBoris Vedensky|@ffffffffAlexander Treger|@ffffffffMikhail Sidorov|@ffffffffAlexander Lisenkov|@ffffffffParalaxeen|@ffffffffIgor Belousov| | |@ffffa600Special thanks to||@ffffffffConstantine Sokharev - programming|@ffffffffSvyatoslav Patashnikov - management|@ffffffffAlexey Andruschenko – web design"/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="5976"
+        value="@ffffa600Publisher «Buka Entertainment»| | | |@ffffa600Producer||@ffffffffIvan Bunakov| | |@ffffa600Senior executive producer||@ffffffffIvan Moroz| | |@ffffa600Sales managers||@ffffffffYouriy Virich|@ffffffffAlexey Pisklukov| | |@ffffa600Technical expert||@ffffffffKirill Bestemyanov| | |@ffffa600Sound expert||@ffffffffRuslan Dmitriev| | |@ffffa600Cover designers||@ffffffffSanan Ushanov|@ffffffffDaniella Klimashevskaya| | |@ffffa600PR manager||@ffffffffAlexey Pastushenko| | |@ffffa600PR manager’s assistant||@ffffffffOleg Morozov| | |@ffffa600Producer’s assistant||@ffffffffAlexey Peshekhonov|@ffffffffNikolay Safronov| | |@ffffa600Manager of new teams||@ffffffffNikolay Safronov| | |@ffffa600Executive producer||@ffffffffAlexander Pak| | |@ffffa600QA supervisor||@ffffffffEvgeny Popov|@ffffffffIvan Rid| | |@ffffa600QA team||@ffffffffAnton Epishin|@ffffffffDmitry Lesin|@ffffffffAlexander Poloshin|@ffffffffEvgeny Popov|@ffffffffIvan Raynov|@ffffffffIvan Rid|@ffffffffAlexey Chebotarev| | |@ffffa600External testing||@ffffffffPeter Beliaev|@ffffffffAlexey Bunak|@ffffffffIgor Dmitriev|@ffffffffMichael Matushov|@ffffffffDenis Sokolov|@ffffffffIgor Peshekhontsev|@ffffffffDmitry Chichikov|@ffffffffAlexey Shekhovtsev|@ffffffffIlia Yusipov|@ffffffffTimur Yusipov| | |@ffffa600Sales department||@ffffffffMaxim O. Alexeev|@ffffffffMaxim U. Alexeev|@ffffffffMaxim A. Alexeev|@ffffffffNatalia Ankundinova|@ffffffffElena Antonova|@ffffffffIlia Brovchenko|@ffffffffPavel Grigoriev|@ffffffffVictoria Kiseleva|@ffffffffAlexander Kochetkov|@ffffffffPavel Kruglov|@ffffffffAndrey Osipov|@ffffffffAlexandr Petrinsky|@ffffffffOlga Polkovnikova|@ffffffffLarisa Savelieva|@ffffffffEvgeny Samsonov|@ffffffffSvetlana Samsonova|@ffffffffValery Tikhvonski|@ffffffffSergey Fedosof| | |@ffffa600Marketing||@ffffffffTatiana Vasekina| | |@ffffa600Community manager||@ffffffffAlexander Kovalev| | |@ffffa600Experts’ council||@ffffffffVladimir Miniaev|@ffffffffMaxim N. Mikhalev|@ffffffffIvan Moroz|@ffffffffSergey Rudenko|@ffffffffVitaly Kharitonenko| | |@ffffa600Juridical support||@ffffffffGeorgy Vitaliev| | |@ffffa600Technical support||@ffffffffEvgeny Dmitriev| | |@ffffa600CEO||@ffffffffAlexander Mikhailov| | |@ffffa600CFO||@ffffffffMarina Ravoon| | |@ffffa600Marketing department’s head||@ffffffffMaxim N. Mikhalev| | |@ffffa600Sales department’s head||@ffffffffTatiana Ustinova| | |@ffffa600Development department’s head||@ffffffffIvan Bunalov| | |@ffffa600Special thanks||@ffffffffYoulia Belova|@ffffffffSergey Bobkov|@ffffffffIlia Brovchenko|@ffffffffDmitry Zakharov|@ffffffffDmitry Kuleshov|@ffffffffDmitry Lesin|@ffffffffVladimir Miniaev|@ffffffffIvan Moroz|@ffffffffMarina Ravoon|@ffffffffIvan Rid|@ffffffffInna Sutsepina|@ffffffffIgor Ustinov|@ffffffffIrina Tsareva|@ffffffffVictoria Enns| | |@ffffa600Thanks for playing!"/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="5977"
+        value="@ffffa600«Improved Storyline»| | | |@ffffa600Imported from other mods| |@ffffffffBooster Mod - maps, textures, icons|@ffffffffKraycity - fully implemented|@ffffffffSteel Dawn - icons| | |@ffffa600OST| |@ffffffffNick Perito - The Green Leaves of Summer|@ffffffffAkira Yamaoka - Promise (Acoustic)|@ffffffffLee Jackson - Dukelinka|@ffffffffJeff Russo - Fargo Theme|@ffffffffGodless – Don’t Forget The Girls of La Belle|@ffffffffCephei - Futuro|@ffffffffCephei - Farewell, Atlantis|@ffffffffCephei - Celebration of Life|@ffffffffCephei - When the loved ones return| | |@ffffa600Special thanks to| |@ffffffffLynne for the locomotive model|@ffffffffSuslo Red, Traygen for the model of the CD medal|@ffffffffVarisane for numerous text edits|@ffffffffOverLine for the winter lightmaps| |@ffffffffAnd also to all testers, bug reporters| @ffffffffand those who just helped with advice"/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="5978"
+        value="@ffffa600Community Patch / Remaster| | | |@ffffa600Aleksandr «Seel» Parfenenkov||@ffffffffproject manager, tools, design| | |@ffffa600Aleksandr «ThePlain» Fateev||@fffffffftools, graphics, 3D modeling| | |@ffffa600Alexei «__nEmPoBu4__» Smirnov||@ffffffff3D modeling, scripting, quests| | |@ffffa600Anna Zhukova||@ffffffffgraphic design| | |@ffffa600Anton Popov||@ffffffffmusic| | |@ffffa600Vladislav «OverLine» Kurochkin||@ffffffffcontent design, level design| | |@ffffa600Dmitry «Gnome» Saschenko||@ffffffffscripting, quests, 3D modeling| | |@ffffa600Ivan «ICAS-14» Cherepanov||@ffffffff3D modeling| | |@ffffa600Leonid «KoYoT» Kochetov||@ffffffffbugfixes| | |@ffffa600Maxim «Spok» Berdnikov||@ffffffff3D modeling| | |@ffffa600Mark «Apocalypse007» Malygin||@fffffffftext proofreading| | |@ffffa600Nick «BIBIKUZ» Kononenko||@ffffffff3D modeling| | |@ffffa600Pavel «pavlikrpg» Ivanov||@ffffffffscripting, quests| | |@ffffa600Serafim «Varisane» Shagin||@ffffffffcontent design| | |@ffffa600Expert’s council||@ffffffffBuba|@ffffffffOracle|@ffffffffRusya_27|@ffffffffTraygen|@ffffffffSemimahov| | |@ffffa600Testing||@ffffffffSuslo Red|@ffffffffIvan «MrKarfen» Atamanov|@ffffffffSemen «Omezera» Ozeritsky|@ffffffffPushistik_7977|@ffffffffAnarxolis|@ffffffffScorpyX|@ffffffffAlexander192|@ffffffffTerorchat| | |@ffffa600Special thanks to||@ffffffffDeus Ex Machina community|@ffffffffdiscord.gg/qKK2Efx||@ffffffffEM2ch community|@ffffffffvk.com/em2ch||@ffffffffEx Machina VK public page|@ffffffffvk.com/exmachina2||@ffffffff«Павлик RPG»’s channel viewers||@ffffffffOur wifes, girlfriends, husbands, relatives and cats,|@ffffffffwho tolerated us during the development||@ffffffffTo all of those who waited for and supported this project"/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="5979"
+        value="@ffffa600Developer studio «Targem Games»| | | |@ffffa600Internal producer||@ffffffffStanislav «scorp» Skorb| | |@ffffa600Technical director||@ffffffffAlexey Skriabin| | |@ffffa600Project manager||@ffffffffEvgeniy «Hrrr» Khrunov| | |@ffffa600Writer||@ffffffffAlexey «Alex TG» Tchestnikh| | |@ffffa600Lead programmer||@ffffffffAnton «anger» Savin| | |@ffffa600Lead designer||@ffffffffAlexey «Alex TG» Tchestnikh| | |@ffffa600Lead artist||@ffffffffAlexander «Alex ML» Margushin| | |@ffffa600Designers||@ffffffffDenis «mif2000» Galanin|@ffffffffSergey «JSinx» Udurminskiy|@ffffffffAlexey «Razaz» Anufriev|@ffffffffStanislav «scorp» Skorb|@ffffffffBoris «borg» Smirnov| | |@ffffa600Programmers||@ffffffffElena «SoftKitty» Evdokimova|@ffffffffIvan «Vano» Vlasov|@ffffffffIlya «phosgen» Ruzakov|@ffffffffMaxim «Shadow» Sarmanov|@ffffffffSergey «Ice Cat» Kluchkovsky|@ffffffffIgor «Goryh» Dyagterev| | |@ffffa600Artists||@ffffffffAlexander «Alex ML» Margushin|@ffffffffIvan Snigirev|@ffffffffEvgeny «Dzhin» Goltsov|@ffffffffVladimir «Price» Seleznev|@ffffffffStanislav «Staz» Cherva|@ffffffffRustam «Rychi» Turey|@ffffffffEvgeny  Tokarev|@ffffffffSergey «Sega» Mitryaev|@ffffffffViktor «isymbosi» Koryakin|@ffffffffRoman Latynov| | |@ffffa600Level designers||@ffffffffDenis «mif2000» Galanin|@ffffffffSergey «JSinx» Udurminskiy|@ffffffffArtem «solo» Solovev|@ffffffffDaniil «HiKiller» Kondratiev|@ffffffffStanislav «Staz» Cherva| | |@ffffa600Interface designer||@ffffffffMikhail «Rai» Matvienko| | |@ffffa600FX||@ffffffffAlexey «Hal» Lobanov| | |@ffffa600Sound director||@ffffffffAnton Popov|@ffffffffEkaterina Shvemmer| | |@ffffa600Quality assurance||@ffffffffVyacheslav «ls» Avdeev| | |@ffffa600PR-manager||@ffffffffSvetlana «Crystal» Tchestnikh| | |@ffffa600The soundtrack includes tracks|@ffffa600of the music contest winners||@ffffffffAlexander Chekster|@ffffffffBoris Vedensky|@ffffffffAlexander Treger|@ffffffffMikhail Sidorov|@ffffffffAlexander Lisenkov|@ffffffffParalaxeen|@ffffffffIgor Belousov| | |@ffffa600Special thanks to||@ffffffffConstantine Sokharev - programming|@ffffffffSvyatoslav Patashnikov - management|@ffffffffAlexey Andruschenko – web design"/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="5980"
+        value="@ffffa600Publisher «Buka Entertainment»| | | |@ffffa600Producer||@ffffffffIvan Bunakov| | |@ffffa600Senior executive producer||@ffffffffIvan Moroz| | |@ffffa600Sales managers||@ffffffffYouriy Virich|@ffffffffAlexey Pisklukov| | |@ffffa600Technical expert||@ffffffffKirill Bestemyanov| | |@ffffa600Sound expert||@ffffffffRuslan Dmitriev| | |@ffffa600Cover designers||@ffffffffSanan Ushanov|@ffffffffDaniella Klimashevskaya| | |@ffffa600PR manager||@ffffffffAlexey Pastushenko| | |@ffffa600PR manager’s assistant||@ffffffffOleg Morozov| | |@ffffa600Producer’s assistant||@ffffffffAlexey Peshekhonov|@ffffffffNikolay Safronov| | |@ffffa600Manager of new teams||@ffffffffNikolay Safronov| | |@ffffa600Executive producer||@ffffffffAlexander Pak| | |@ffffa600QA supervisor||@ffffffffEvgeny Popov|@ffffffffIvan Rid| | |@ffffa600QA team||@ffffffffAnton Epishin|@ffffffffDmitry Lesin|@ffffffffAlexander Poloshin|@ffffffffEvgeny Popov|@ffffffffIvan Raynov|@ffffffffIvan Rid|@ffffffffAlexey Chebotarev| | |@ffffa600External testing||@ffffffffPeter Beliaev|@ffffffffAlexey Bunak|@ffffffffIgor Dmitriev|@ffffffffMichael Matushov|@ffffffffDenis Sokolov|@ffffffffIgor Peshekhontsev|@ffffffffDmitry Chichikov|@ffffffffAlexey Shekhovtsev|@ffffffffIlia Yusipov|@ffffffffTimur Yusipov| | |@ffffa600Sales department||@ffffffffMaxim O. Alexeev|@ffffffffMaxim U. Alexeev|@ffffffffMaxim A. Alexeev|@ffffffffNatalia Ankundinova|@ffffffffElena Antonova|@ffffffffIlia Brovchenko|@ffffffffPavel Grigoriev|@ffffffffVictoria Kiseleva|@ffffffffAlexander Kochetkov|@ffffffffPavel Kruglov|@ffffffffAndrey Osipov|@ffffffffAlexandr Petrinsky|@ffffffffOlga Polkovnikova|@ffffffffLarisa Savelieva|@ffffffffEvgeny Samsonov|@ffffffffSvetlana Samsonova|@ffffffffValery Tikhvonski|@ffffffffSergey Fedosof| | |@ffffa600Marketing||@ffffffffTatiana Vasekina| | |@ffffa600Community manager||@ffffffffAlexander Kovalev| | |@ffffa600Experts’ council||@ffffffffVladimir Miniaev|@ffffffffMaxim N. Mikhalev|@ffffffffIvan Moroz|@ffffffffSergey Rudenko|@ffffffffVitaly Kharitonenko| | |@ffffa600Juridical support||@ffffffffGeorgy Vitaliev| | |@ffffa600Technical support||@ffffffffEvgeny Dmitriev| | |@ffffa600CEO||@ffffffffAlexander Mikhailov| | |@ffffa600CFO||@ffffffffMarina Ravoon| | |@ffffa600Marketing department’s head||@ffffffffMaxim N. Mikhalev| | |@ffffa600Sales department’s head||@ffffffffTatiana Ustinova| | |@ffffa600Development department’s head||@ffffffffIvan Bunalov| | |@ffffa600Special thanks||@ffffffffYoulia Belova|@ffffffffSergey Bobkov|@ffffffffIlia Brovchenko|@ffffffffDmitry Zakharov|@ffffffffDmitry Kuleshov|@ffffffffDmitry Lesin|@ffffffffVladimir Miniaev|@ffffffffIvan Moroz|@ffffffffMarina Ravoon|@ffffffffIvan Rid|@ffffffffInna Sutsepina|@ffffffffIgor Ustinov|@ffffffffIrina Tsareva|@ffffffffVictoria Enns| | |@ffffa600Thanks for playing!"/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="5981"
+        value="@ffffa600«Improved Storyline»| | | |@ffffa600Imported from other mods| |@ffffffffBooster Mod - maps, textures, icons|@ffffffffKraycity - fully implemented|@ffffffffSteel Dawn - icons| | |@ffffa600OST| |@ffffffffNick Perito - The Green Leaves of Summer|@ffffffffAkira Yamaoka - Promise (Acoustic)|@ffffffffLee Jackson - Dukelinka|@ffffffffJeff Russo - Fargo Theme|@ffffffffGodless – Don’t Forget The Girls of La Belle|@ffffffffCephei - Futuro|@ffffffffCephei - Farewell, Atlantis|@ffffffffCephei - Celebration of Life|@ffffffffCephei - When the loved ones return| | |@ffffa600Special thanks to| |@ffffffffLynne for the locomotive model|@ffffffffSuslo Red, Traygen for the model of the CD medal|@ffffffffVarisane for numerous text edits|@ffffffffOverLine for the winter lightmaps| |@ffffffffAnd also to all testers, bug reporters| @ffffffffand those who just helped with advice"/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="5982"
+        value="@ffffa600Community Patch / Remaster| | | |@ffffa600Aleksandr «Seel» Parfenenkov||@ffffffffproject manager, tools, design| | |@ffffa600Aleksandr «ThePlain» Fateev||@fffffffftools, graphics, 3D modeling| | |@ffffa600Alexei «__nEmPoBu4__» Smirnov||@ffffffff3D modeling, scripting, quests| | |@ffffa600Anna Zhukova||@ffffffffgraphic design| | |@ffffa600Anton Popov||@ffffffffmusic| | |@ffffa600Vladislav «OverLine» Kurochkin||@ffffffffcontent design, level design| | |@ffffa600Dmitry «Gnome» Saschenko||@ffffffffscripting, quests, 3D modeling| | |@ffffa600Ivan «ICAS-14» Cherepanov||@ffffffff3D modeling| | |@ffffa600Leonid «KoYoT» Kochetov||@ffffffffbugfixes| | |@ffffa600Maxim «Spok» Berdnikov||@ffffffff3D modeling| | |@ffffa600Mark «Apocalypse007» Malygin||@fffffffftext proofreading| | |@ffffa600Nick «BIBIKUZ» Kononenko||@ffffffff3D modeling| | |@ffffa600Pavel «pavlikrpg» Ivanov||@ffffffffscripting, quests| | |@ffffa600Serafim «Varisane» Shagin||@ffffffffcontent design| | |@ffffa600Expert’s council||@ffffffffBuba|@ffffffffOracle|@ffffffffRusya_27|@ffffffffTraygen|@ffffffffSemimahov| | |@ffffa600Testing||@ffffffffSuslo Red|@ffffffffIvan «MrKarfen» Atamanov|@ffffffffSemen «Omezera» Ozeritsky|@ffffffffPushistik_7977|@ffffffffAnarxolis|@ffffffffScorpyX|@ffffffffAlexander192|@ffffffffTerorchat| | |@ffffa600Special thanks to||@ffffffffDeus Ex Machina community|@ffffffffdiscord.gg/qKK2Efx||@ffffffffEM2ch community|@ffffffffvk.com/em2ch||@ffffffffEx Machina VK public page|@ffffffffvk.com/exmachina2||@ffffffff«Павлик RPG»’s channel viewers||@ffffffffOur wifes, girlfriends, husbands, relatives and cats,|@ffffffffwho tolerated us during the development||@ffffffffTo all of those who waited for and supported this project"/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="9999"
+        value="Improved Storyline||This save is incompatible with the current version of Improved Storyline.||Please start a new game.|"/>
+</resource>

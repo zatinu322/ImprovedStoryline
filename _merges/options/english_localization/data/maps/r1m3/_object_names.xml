@@ -1,0 +1,591 @@
+<?xml version="1.0" encoding="windows-1251" standalone="yes" ?>
+
+<ObjectNames>
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="Asgard"
+        FullName="ASGARD"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="ExplosiveShop"
+        FullName="Pyrotechnics store"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="Asgard_Workshop"
+        FullName="Workshop"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="Asgard_Shop"
+        FullName="Marketplace"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="Asgard_Bar"
+        FullName="Bar &quot;Asgard&quot;"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="Asgard_Bar_Barman"
+        FullName="Worker Si"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="DecidePlz"
+        FullName="Final choice"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="BanditVyshka"
+        FullName="Cutthroat Luntik"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="BanditPeshtGuardian"
+        FullName="Guard Duck"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="NonBomber"
+        FullName="Seller Thomas"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="Bonny"
+        FullName="Nomad Blyde"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="Bonny1"
+        FullName="Nomad Blyde"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="AsgardBarman"
+        FullName="Barman Pablo"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="UnknownFromTunel"
+        FullName="Stranger"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="UnknownFromTunel1"
+        FullName="Stranger"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="Pesht"
+        FullName="PESHT"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="Pesht_Workshop"
+        FullName="Workshop"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="Pesht_Shop"
+        FullName="Marketplace"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="Pesht_Bar"
+        FullName="Bar &quot;Pesht&quot;"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="Pesht_Bar_Barman"
+        FullName="Worker Bruce"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="CrazyRoadRiders"
+        FullName="Dreary Maxim"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="TheForgotten"
+        FullName="LOST"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="TheForgotten_Workshop"
+        FullName="Workshop"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="TheForgotten_Shop"
+        FullName="Marketplace"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="TheForgotten_Bar"
+        FullName="Bar &quot;In the Past&quot;"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="TheForgotten_Bar_Barman"
+        FullName="Brigadier Mis"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="LabirintMan"
+        FullName="Combiner Mike"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="Minin"
+        FullName="MININ"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="Minin_Workshop"
+        FullName="Workshop"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="Minin_Shop"
+        FullName="Marketplace"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="Minin_Bar"
+        FullName="Bar &quot;Slave&quot;"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="Mer_House"
+        FullName="Town Hall"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="Minin_Bar_Barman"
+        FullName="Headwoman Becky"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="MininWorker"
+        FullName="Worker Sharky"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="MininMer"
+        FullName="Minin’s Mayor"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="MininWorker2"
+        FullName="Caravanner Reed"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="Librarian"
+        FullName="Old man Dod"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="Librarian1"
+        FullName="Old man Dod"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="AboutThief"
+        FullName="Mechanic Boots"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="AboutThief1"
+        FullName="Colonel Gibbons"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="TheShahts"
+        FullName="QUARRY"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="TheShahts_Workshop"
+        FullName="Workshop"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="TheShahts_Shop"
+        FullName="Marketplace"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="TheShahts_Bar"
+        FullName="Dining room &quot;Dawn&quot;"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="TheShahts_Bar_Barman"
+        FullName="Employer Duff"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="Bomber"
+        FullName="Foreman Eddie"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="TheVozleMinin"
+        FullName="CELEST"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="TheVozleMinin_Workshop"
+        FullName="Workshop"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="TheVozleMinin_Shop"
+        FullName="Marketplace"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="TheVozleMinin_Bar"
+        FullName="Bar ‘’Sky‘’"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="TheVozleMinin_Bar_Barman"
+        FullName="Barmaid Dilly"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="WorkerForMoney"
+        FullName="Mercenary"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="TheBanditOilMine"
+        FullName="OIL DERRICK"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="TheBanditOilMine_Workshop"
+        FullName="Workshop"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="TheBanditOilMine_Shop"
+        FullName="Marketplace"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="TheBanditOilMine_Bar"
+        FullName="Derrick"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="OilMineWorker"
+        FullName="Oilman Chris"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="TheBase"
+        FullName="BASE 51"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="TheBase_Workshop"
+        FullName="Workshop"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="TheBase_Shop"
+        FullName="Marketplace"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="TheBase_Bar"
+        FullName="Saloon &quot;Ugly&quot;"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="Thief"
+        FullName="Bandit Richard"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="PeshtGuardian"
+        FullName="Resident Arnold"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="BaseGuardian"
+        FullName="Guard Duck"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="CircusMan"
+        FullName="Fire Victim"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="PetrolStationTown1"
+        FullName="GAS STATION"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="PetrolStationTown1_Workshop"
+        FullName="Workshop"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="PetrolStationTown2"
+        FullName="GAS STATION"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="PetrolStationTown2_Workshop"
+        FullName="Workshop"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="PetrolStationTown3"
+        FullName="GAS STATION"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="PetrolStationTown3_Workshop"
+        FullName="Workshop"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="PetrolStationTown4"
+        FullName="GAS STATION"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="PetrolStationTown4_Workshop"
+        FullName="Workshop"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="PetrolStationTown5"
+        FullName="GAS STATION"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="PetrolStationTown5_Workshop"
+        FullName="Workshop"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="Asgard_enter"
+        FullName="ASGARD"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="TheForgotten_enter"
+        FullName="LOST"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="TheShahts_enter"
+        FullName="QUARRY"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="ToR1M1"
+        FullName="Road to Krai"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="ToR1M2"
+        FullName="Road to Ridzin"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="ToR1M4"
+        FullName="Road to Hel"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="ToR2M1"
+        FullName="Tunnel"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="u1"
+        FullName="Raoul"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="u2"
+        FullName="Don"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="u3"
+        FullName="Sinner"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="u4"
+        FullName="Drake"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="u5"
+        FullName="Jay"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="u6"
+        FullName="Silent Bob"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="u7"
+        FullName="Rat"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="u8"
+        FullName="Chupa"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="u9"
+        FullName="Izzy"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="Kartograph1"
+        FullName="Cartographer"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="Kartograph2"
+        FullName="Cartographer"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="Kartograph3"
+        FullName="Cartographer"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="SharkyWorker"
+        FullName="Worker Sharky"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="AivenGo"
+        FullName="Ivan Go"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="r1m3_Circus_1"
+        FullName="ENTERTAINMENT CENTER"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="r1m3_Circus_1_enter"
+        FullName="ENTERTAINMENT CENTER"/>
+</ObjectNames>

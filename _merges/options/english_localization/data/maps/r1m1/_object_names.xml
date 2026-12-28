@@ -1,0 +1,579 @@
+<?xml version="1.0" encoding="windows-1251" standalone="yes" ?>
+
+<ObjectNames>
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="TheTown"
+        FullName="SOWTH"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="TheTown_Workshop"
+        FullName="Workshop"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="TheTown_Shop"
+        FullName="Shop"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="TheTown_Bar"
+        FullName="Bar &quot;Last Journey&quot;"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="TheTown_Bar_Barman"
+        FullName="Bartender's Wife"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="CaptainZhukov"
+        FullName="Captain Zhukov"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="HurdTrucker"
+        FullName="Bartender Dronn"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="Buyer"
+        FullName="Merchant Sergo"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="WorkGiver"
+        FullName="Farmer Dick"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="Vasily"
+        FullName="Mercenary Vasily"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="VasilyBar"
+        FullName="Mercenary Vasily"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="TheGloohoeVillage_Bar"
+        FullName="Bar ''On the Edge''"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="TheGloohoe_Bar_Barman"
+        FullName="Barmaid Ilona"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="WorkGiver1"
+        FullName="Farmer Dick"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="Lisa"
+        FullName="Lisa"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="TheGloohoe"
+        FullName="GLUKHOE"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="TheGloohoe_Workshop"
+        FullName="Workshop"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="TheGloohoe_Shop"
+        FullName="Supermarket"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="TheGloohoe_House"
+        FullName="House"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="Father"
+        FullName="Father"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="LisaSouth"
+        FullName="Lisa"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="TheOilVillage"
+        FullName="ZAIMKA"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="TheOilVillage_Workshop"
+        FullName="Workshop"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="TheOilVillage_Shop"
+        FullName="Bazaar"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="TheOilVillage_Bar"
+        FullName="Bar &quot;Led Zeppelin&quot;"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="TheOilVillage_Bar_Barman"
+        FullName="Saleswoman Dara"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="HaveBigBoom"
+        FullName="Writer Quentin"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="TheContraVillage"
+        FullName="GUGULINO"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="TheContraVillage_Workshop"
+        FullName="Workshop"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="TheContraVillage_Shop"
+        FullName="Market"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="TheContraVillage_Bar"
+        FullName="Bar &quot;Megrat&quot;"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="TheContraVillage_Bar_Barman"
+        FullName="Barmaid Ulyana"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="TheFreedom"
+        FullName="TROYITSKOE"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="TheFreedom_Workshop"
+        FullName="Workshop"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="TheFreedom_Shop"
+        FullName="Shop"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="TheFreedom_Bar"
+        FullName="Bar &quot;Crab&quot;"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="TheFreedom_Bar_Barman"
+        FullName="Barmaid Rukha"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="CS"
+        FullName="Drunkard Petro"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="Botanik"
+        FullName="Botanist Luke"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="Medik"
+        FullName="Casual Vova"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="Oldsolder"
+        FullName="Old soldier"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="PetrolStationTown1"
+        FullName="GAS STATION"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="PetrolStationTown1_Workshop"
+        FullName="Workshop"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="PetrolStationTown2"
+        FullName="GAS STATION"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="PetrolStationTown2_Workshop"
+        FullName="Workshop"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="PetrolStationTown3"
+        FullName="GAS STATION"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="PetrolStationTown3_Workshop"
+        FullName="Workshop"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="ToR1M2"
+        FullName="Road to Ridzin"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="ToR1M3"
+        FullName="Road to Vaterland"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="ToR4M1"
+        FullName="Road to Vahat"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="TheContraVillage_defend"
+        FullName="GUGULINO"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="TheTown_enter"
+        FullName="SOWTH"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="TheFreedom_enter"
+        FullName="TROYITSKOE"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="TheFreedom_deploy"
+        FullName="TROYITSKOE"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="TheOilVillage_enter"
+        FullName="ZAIMKA"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="u1"
+        FullName="Joe"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="u2"
+        FullName="Max"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="u3"
+        FullName="Terminator"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="u4"
+        FullName="Legless Bo"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="u5"
+        FullName="Hamster Bee"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="u6"
+        FullName="Brake"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="u7"
+        FullName="Big Ben"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="u8"
+        FullName="Moe"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="u9"
+        FullName="Corley"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="Sosnovka"
+        FullName="SOSNOVKA"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="Sosnovka_Shop"
+        FullName="Market"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="Sosnovka_Workshop"
+        FullName="Workshop"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="Sosnovka_Bar"
+        FullName="Bar 'At the sawmill'"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="Sosnovka_Bar_Barman"
+        FullName="Barmaid Sova"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="Sosnovka_enter"
+        FullName="SOSNOVKA"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="Lukoil"
+        FullName="TCHESTNOKOIL"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="Lukoil_Shop"
+        FullName="Shop"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="Lukoil_Workshop"
+        FullName="Workshop"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="Lukoil_Bar"
+        FullName="Bar 'Drop of Oil'"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="Lukoil_Bar_Barman"
+        FullName="Barmaid Gaika"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="Lukoil_enter"
+        FullName="TCHESTNOKOIL"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="Svalka"
+        FullName="RZHAVENSK"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="Svalka_Shop"
+        FullName="Shop"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="Svalka_Workshop"
+        FullName="Workshop"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="Svalka_Bar"
+        FullName="Bar 'Grease'"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="Svalka_Bar_Barman"
+        FullName="Bartender Litol"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="Svalka_enter"
+        FullName="RZHAVENSK"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="Ruin"
+        FullName="OLD VILLAGE"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="Ruin_Shop"
+        FullName="Market"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="Ruin_Workshop"
+        FullName="Garage"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="Ruin_Bar"
+        FullName="Bar 'Into the dust'"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="Ruin_Bar_Barman"
+        FullName="Bartender Knigoved"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="Ruin_enter"
+        FullName="OLD VILLAGE"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="Kolhoz"
+        FullName="HAMMER AND SICKLE"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="Kolhoz_Shop"
+        FullName="Storage"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="Kolhoz_Workshop"
+        FullName="Garage"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="Kolhoz_Bar"
+        FullName="Bar 'Rye spikes'"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="Kolhoz_Bar_Barman"
+        FullName="Bartender Schavel"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="Kolhoz_enter"
+        FullName="HAMMER AND SICKLE"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="AivenGo"
+        FullName="Ivan Go"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="TraiderAfterStryga"
+        FullName="Caravanner Mads"/>
+</ObjectNames>

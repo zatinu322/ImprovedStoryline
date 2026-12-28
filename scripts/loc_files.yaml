@@ -1,0 +1,343 @@
+- exclude_tag_ids:
+  - '71'
+  path_en: _merges/options/english_localization/data/if/dialogs/_credits.xml
+  path_rus: _merges/data/if/dialogs/_credits.xml
+  tag_id: id
+  tag_name: Page
+  tag_text:
+  - text
+  type: xml
+- exclude_tag_ids:
+  - '71'
+  path_en: _merges/options/english_localization/data/if/dialogs_16_9/_credits.xml
+  path_rus: _merges/data_hd/if/dialogs_16_9/_credits.xml
+  tag_id: id
+  tag_name: Page
+  tag_text:
+  - text
+  type: xml
+- path_en: _merges/options/english_localization/data/if/diz/_dialogsglobal.xml
+  path_rus: data/if/diz/dialogsglobal.xml
+  tag_id: name
+  tag_name: Reply
+  tag_text:
+  - text
+  type: xml
+  exclude_tag_ids:
+  - 'Dlg_npc_002445'
+  - 'Dlg_npc_002439'
+  - 'Dlg_npc_003298'
+  - 'Dlg_npc_001617'
+  - 'BadEndingDlg'
+  - 'Dlg_npc_003358'
+  - 'Dlg_npc_002437'
+  - 'Dlg_npc_003296'
+- path_en: _merges/options/english_localization/data/if/diz/_levelinfo.xml
+  path_rus: _merges/data/if/diz/_levelinfo.xml
+  tag_id: name
+  tag_name: LevelInfo
+  tag_text:
+  - fullName
+  type: xml
+- path_en: _merges/options/english_localization/data/if/diz/_levelinfo_hd.xml
+  path_rus: _merges/data_hd/if/diz/_levelinfo_hd.xml
+  tag_id: name
+  tag_name: LevelInfo
+  tag_text:
+  - fullName
+  type: xml
+- path_en: _merges/options/english_localization/data/if/diz/_questinfoglobal.xml
+  path_rus: data/if/diz/questinfoglobal.xml
+  tag_id: questName
+  tag_name: QuestInfo
+  tag_text:
+  - briefDiz
+  - fullDiz
+  type: xml
+- path_en: _merges/options/english_localization/data/if/diz/_model_names.xml
+  path_rus: _merges/data/if/diz/_model_names.xml
+  tag_id: id
+  tag_name: Item
+  tag_text:
+  - value
+  - locForm
+  type: xml
+  extra_tags_allowed:
+  - quest_key_for_submarine
+  - hammer01
+- path_en: _merges/options/english_localization/data/if/strings/_clansdiz.xml
+  path_rus: _merges/data/if/strings/_clansdiz.xml
+  tag_id: id
+  tag_name: string
+  tag_text:
+  - value
+  type: xml
+  exclude_tag_ids:
+  - Belong_1010
+- path_en: _merges/options/english_localization/data/if/strings/_fadingmsgs.xml
+  path_rus: _merges/data/if/strings/_fadingmsgs.xml
+  tag_id: id
+  tag_name: string
+  tag_text:
+  - value
+  type: xml
+- path_en: _merges/options/english_localization/data/if/strings/_gamestrings.xml
+  path_rus: _merges/data/if/strings/_gamestrings.xml
+  tag_id: id
+  tag_name: string
+  tag_text:
+  - value
+  type: xml
+- path_en: _merges/options/english_localization/data/if/strings/_objectdiz.xml
+  path_rus: _merges/data/if/strings/_objectdiz.xml
+  tag_id: id
+  tag_name: string
+  tag_text:
+  - value
+  type: xml
+  extra_tags_allowed:
+  - r1m4_ToR3M1_diz
+  - r3m2_ToR3M1_diz
+  - r2m1_ToR3M1_diz
+- path_en: _merges/options/english_localization/data/if/strings/_uibooks.xml
+  path_rus: _merges/data/if/strings/_uibooks.xml
+  tag_id: id
+  tag_name: string
+  tag_text:
+  - value
+  type: xml
+- path_en: _merges/options/english_localization/data/if/strings/_uidescription.xml
+  path_rus: _merges/data/if/strings/_uidescription.xml
+  tag_id: id
+  tag_name: string
+  tag_text:
+  - value
+  type: xml
+  extra_add_attributes_allowed:
+  - locForm
+- path_en: _merges/options/english_localization/data/if/strings/_uihistory.xml
+  path_rus: _merges/data/if/strings/_uihistory.xml
+  tag_id: id
+  tag_name: string
+  tag_text:
+  - value
+  type: xml
+- path_en: _merges/options/english_localization/data/maps/r1m1/_object_names.xml
+  path_rus: data/maps/r1m1/object_names.xml
+  tag_id: Name
+  tag_name: Object
+  tag_text:
+  - FullName
+  type: xml
+  exclude_tag_ids:
+  - FelixDecide
+- path_en: _merges/options/english_localization/data/maps/r1m2/_object_names.xml
+  path_rus: data/maps/r1m2/object_names.xml
+  tag_id: Name
+  tag_name: Object
+  tag_text:
+  - FullName
+  type: xml
+- path_en: _merges/options/english_localization/data/maps/r1m3/_object_names.xml
+  path_rus: data/maps/r1m3/object_names.xml
+  tag_id: Name
+  tag_name: Object
+  tag_text:
+  - FullName
+  type: xml
+- path_en: _merges/options/english_localization/data/maps/r1m4/_object_names.xml
+  path_rus: data/maps/r1m4/object_names.xml
+  tag_id: Name
+  tag_name: Object
+  tag_text:
+  - FullName
+  type: xml
+  exclude_tag_ids:
+  - MrShlyapaEmpty
+- path_en: _merges/options/english_localization/data/maps/r1m5/_object_names.xml
+  path_rus: data/maps/r1m5/object_names.xml
+  tag_id: Name
+  tag_name: Object
+  tag_text:
+  - FullName
+  type: xml
+  exclude_tag_ids:
+  - PlayerAboutTikhomirsFate
+- path_en: _merges/options/english_localization/data/maps/r1m6/_object_names.xml
+  path_rus: data/maps/r1m6/object_names.xml
+  tag_id: Name
+  tag_name: Object
+  tag_text:
+  - FullName
+  type: xml
+- path_en: _merges/options/english_localization/data/maps/r1m7/_object_names.xml
+  path_rus: data/maps/r1m7/object_names.xml
+  tag_id: Name
+  tag_name: Object
+  tag_text:
+  - FullName
+  type: xml
+- path_en: _merges/options/english_localization/data/maps/r2m1/_object_names.xml
+  path_rus: data/maps/r2m1/object_names.xml
+  tag_id: Name
+  tag_name: Object
+  tag_text:
+  - FullName
+  type: xml
+  exclude_tag_ids:
+  - PlayerNjeri
+- path_en: _merges/options/english_localization/data/maps/r2m1_bossfight/_object_names.xml
+  path_rus: data/maps/r2m1_bossfight/object_names.xml
+  tag_id: Name
+  tag_name: Object
+  tag_text:
+  - FullName
+  type: xml
+- path_en: _merges/options/english_localization/data/maps/r2m2/_object_names.xml
+  path_rus: data/maps/r2m2/object_names.xml
+  tag_id: Name
+  tag_name: Object
+  tag_text:
+  - FullName
+  type: xml
+  exclude_tag_ids:
+  - MrShlyapaEmpty
+- path_en: _merges/options/english_localization/data/maps/r3m1/_object_names.xml
+  path_rus: data/maps/r3m1/object_names.xml
+  tag_id: Name
+  tag_name: Object
+  tag_text:
+  - FullName
+  type: xml
+- path_en: _merges/options/english_localization/data/maps/r3m2/_object_names.xml
+  path_rus: data/maps/r3m2/object_names.xml
+  tag_id: Name
+  tag_name: Object
+  tag_text:
+  - FullName
+  type: xml
+- path_en: _merges/options/english_localization/data/maps/r4m1/_object_names.xml
+  path_rus: data/maps/r4m1/object_names.xml
+  tag_id: Name
+  tag_name: Object
+  tag_text:
+  - FullName
+  type: xml
+  exclude_tag_ids:
+  - MrShlyapaAbs
+- path_en: _merges/options/english_localization/data/maps/r4m2/_object_names.xml
+  path_rus: data/maps/r4m2/object_names.xml
+  tag_id: Name
+  tag_name: Object
+  tag_text:
+  - FullName
+  type: xml
+- path_en: _merges/options/english_localization/data/maps/r1m1/_strings.xml
+  path_rus: data/maps/r1m1/strings.xml
+  tag_id: id
+  tag_name: string
+  tag_text:
+  - value
+  type: xml
+  exclude_tag_ids:
+  - "13"
+  - "5981"
+  - "5993"
+- path_en: _merges/options/english_localization/data/maps/r1m2/_strings.xml
+  path_rus: data/maps/r1m2/strings.xml
+  tag_id: id
+  tag_name: string
+  tag_text:
+  - value
+  type: xml
+  exclude_tag_ids:
+  - "5968"
+- path_en: _merges/options/english_localization/data/maps/r1m3/_strings.xml
+  path_rus: data/maps/r1m3/strings.xml
+  tag_id: id
+  tag_name: string
+  tag_text:
+  - value
+  type: xml
+- path_en: _merges/options/english_localization/data/maps/r1m4/_strings.xml
+  path_rus: data/maps/r1m4/strings.xml
+  tag_id: id
+  tag_name: string
+  tag_text:
+  - value
+  type: xml
+  exclude_tag_ids:
+  - "5971"
+- path_en: _merges/options/english_localization/data/maps/r1m5/_strings.xml
+  path_rus: data/maps/r1m5/strings.xml
+  tag_id: id
+  tag_name: string
+  tag_text:
+  - value
+  type: xml
+- path_en: _merges/options/english_localization/data/maps/r1m6/_strings.xml
+  path_rus: data/maps/r1m6/strings.xml
+  tag_id: id
+  tag_name: string
+  tag_text:
+  - value
+  type: xml
+- path_en: _merges/options/english_localization/data/maps/r1m7/_strings.xml
+  path_rus: data/maps/r1m7/strings.xml
+  tag_id: id
+  tag_name: string
+  tag_text:
+  - value
+  type: xml
+- path_en: _merges/options/english_localization/data/maps/r2m1_bossfight/_strings.xml
+  path_rus: data/maps/r2m1_bossfight/strings.xml
+  tag_id: id
+  tag_name: string
+  tag_text:
+  - value
+  type: xml
+- path_en: _merges/options/english_localization/data/maps/r2m1/_strings.xml
+  path_rus: data/maps/r2m1/strings.xml
+  tag_id: id
+  tag_name: string
+  tag_text:
+  - value
+  type: xml
+- path_en: _merges/options/english_localization/data/maps/r2m2/_strings.xml
+  path_rus: data/maps/r2m2/strings.xml
+  tag_id: id
+  tag_name: string
+  tag_text:
+  - value
+  type: xml
+- path_en: _merges/options/english_localization/data/maps/r3m1/_strings.xml
+  path_rus: data/maps/r3m1/strings.xml
+  tag_id: id
+  tag_name: string
+  tag_text:
+  - value
+  type: xml
+- path_en: _merges/options/english_localization/data/maps/r3m2/_strings.xml
+  path_rus: data/maps/r3m2/strings.xml
+  tag_id: id
+  tag_name: string
+  tag_text:
+  - value
+  type: xml
+- path_en: _merges/options/english_localization/data/maps/r4m1/_strings.xml
+  path_rus: data/maps/r4m1/strings.xml
+  tag_id: id
+  tag_name: string
+  tag_text:
+  - value
+  type: xml
+- path_en: _merges/options/english_localization/data/maps/r4m2/_strings.xml
+  path_rus: data/maps/r4m2/strings.xml
+  tag_id: id
+  tag_name: string
+  tag_text:
+  - value
+  type: xml
+- path_en: options/english_localization/data/scripts/improved_storyline/localization.lua
+  path_rus: data/scripts/improved_storyline/localization.lua
+  type: lua

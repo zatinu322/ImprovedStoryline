@@ -1,0 +1,495 @@
+<?xml version="1.0" encoding="windows-1251" standalone="yes" ?>
+
+<ObjectNames>
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="TheOlme"
+        FullName="OLME"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="TheOlme_Administration"
+        FullName="Administration"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="Olme_Bar"
+        FullName="Bar &quot;On the outskirts&quot;"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="Olme_Shop"
+        FullName="Marketplace"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="Olme_Workshop"
+        FullName="Workshop"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="Olme_Bar_Customer1"
+        FullName="Perchitto"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="MrShlyapa"
+        FullName="Mr. Hat"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="Olme_Bar_Customer2"
+        FullName="Galden"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="Bar_Gomer1"
+        FullName="Homer"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="Olme_Bar_Customer3"
+        FullName="Markeezytch"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="WorkGiver"
+        FullName="Farmer Dick"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="Olme_Bar_Barman"
+        FullName="Barman"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="FVOnOcean"
+        FullName="SALINIOM"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="FVOnOcean_Bar"
+        FullName="Seashore"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="FVOnOcean_Shop"
+        FullName="Marketplace"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="FVOnOcean_Workshop"
+        FullName="Workshop"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="FVOnOcean_Bar_Customer1"
+        FullName="Talion"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="FVOnOcean_Bar_Customer3"
+        FullName="Helm"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="FVOnOcean_Bar_Gomer"
+        FullName="Homer"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="FVOnOcean_Bar_Gomer1"
+        FullName="Homer"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="FVOnOcean_Bar_Barman"
+        FullName="Bartender"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="FVNearOlme"
+        FullName="LAUKA"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="FVNearOlme_Bar"
+        FullName="Selind"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="FVNearOlme_Shop"
+        FullName="Marketplace"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="FVNearOlme_Workshop"
+        FullName="Workshop"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="FVNearOlme_Bar_Customer2"
+        FullName="Paliness"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="FVNearOlme_Bar_Customer3"
+        FullName="Crystal"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="FVNearOlme_Bar_Barman"
+        FullName="Barman"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="FVCalis"
+        FullName="CALIS"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="FVCalis_Bar"
+        FullName="Gladiator"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="FVCalis_Shop"
+        FullName="Shop"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="FVCalis_Workshop"
+        FullName="Workshop"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="FVCalis_Bar_Customer3"
+        FullName="Eric"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="FVCalis_Bar_Customer1"
+        FullName="Jame"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="FVCalis_Bar_Barman"
+        FullName="Barman"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="FVCordan"
+        FullName="CORDAN"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="FVCordan_Bar"
+        FullName="Jaws"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="FVCordan_Shop"
+        FullName="Marketplace"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="FVCordan_Workshop"
+        FullName="Workshop"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="FVCordan_Bar_Customer2"
+        FullName="Matvey"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="FVCordan_Bar_Barman"
+        FullName="Cook Nyura"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="FVPerch"
+        FullName="PERCH"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="FVPerch_Bar"
+        FullName="Bar &quot;Gold vein&quot;"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="FVPerch_Shop"
+        FullName="Marketplace"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="FVPerch_Workshop"
+        FullName="Workshop"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="FVPerch_Bar_Customer2"
+        FullName="Darren"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="FVPerch_Bar_Barman"
+        FullName="Barman"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="FVBerko"
+        FullName="BERKO"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="FVBerko_Bar"
+        FullName="Bar &quot;Crouch end&quot;"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="FVBerko_Shop"
+        FullName="Marketplace"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="FVBerko_Workshop"
+        FullName="Workshop"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="FVBerko_Bar_Customer2"
+        FullName="Nail"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="FVBerko_Bar_Customer2_1"
+        FullName="Nail"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="FVBerko_Bar_Barman"
+        FullName="Barman"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="StorageVil"
+        FullName="STORAGE"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="StorageVilBar"
+        FullName="Warehouse"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="StorageVil_Shop"
+        FullName="Sellers’ booth"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="r1m4_Storage_Guard1"
+        FullName="Pulkonnen"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="StorageVil_enter"
+        FullName="STORAGE"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="TheOlme_enter"
+        FullName="OLME"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="FVPerch_enter"
+        FullName="PERCH"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="FVCalis_Bar_Husbent1"
+        FullName="Philemon"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="LookingWife1"
+        FullName="Wife Allushka"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="FVPerch_Houses"
+        FullName="Allushka's house"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="ToR1M3"
+        FullName="Road to Vaterland"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="ToR3M1"
+        FullName="Port to the Druid Grove"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="ToR1M6"
+        FullName="Tunnel to Lidencloud"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="bigboss1"
+        FullName="Claw"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="urod1"
+        FullName="Winnie"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="urod2"
+        FullName="Node"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="urod3"
+        FullName="Iuka"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="urod4"
+        FullName="Dais"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="urod5"
+        FullName="Gates"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="urod6"
+        FullName="Folko"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="urod7"
+        FullName="Botan"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="urod8"
+        FullName="Duke"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="urod9"
+        FullName="Red 13"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="Kartograph1"
+        FullName="Cartographer"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="AivenGo"
+        FullName="Ivan Go"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="AivenGo1"
+        FullName="Ivan Go"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="TikhomirInSorrow"
+        FullName="Tikhomir"/>
+
+    <Object
+        _Action="Modify"
+        _SelectorKeys="Name"
+        Name="TikhomirInSorrow1"
+        FullName="Tikhomir"/>
+</ObjectNames>

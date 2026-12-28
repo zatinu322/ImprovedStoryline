@@ -1,0 +1,729 @@
+<?xml version="1.0" encoding="windows-1251" standalone="yes" ?>
+
+<resource>
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="1"
+        value="Br-r-r, it's a lot colder than I thought it would be. Without these clothes, we'd freeze before we got out of the tunnel."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="2"
+        value="LISA|Well, at least the warehouse ordeal was worth your effort. But now we face another problem."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="3"
+        value="Apparently, the locals don't like visitors at all, since they built this wall. Do you have any explosives left?"/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="4"
+        value="LISA|No, we used up everything on those boulders."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="5"
+        value="Look, there's a small hole here, but my car won't pass through it for sure."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="6"
+        value="LISA|But mine will pass with ease."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="7"
+        value="Wait, you want to go alone? Into uncharted territory?"/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="8"
+        value="LISA|Well, yeah. I somehow did without you before we met in Librium. "/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="9"
+        value="Still, it's kind of risky."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="10"
+        value="LISA|We don't have any other options anyway. Let's do the following: I crawl into this hole, find the locals, explain the situation, and then in the best case scenario they give me the key, and I open this gate for you."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="11"
+        value="And what about worst case scenario?"/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="12"
+        value="LISA|I don't even want to think about it. Besides, we have no choice anyway. Turn the car's heating on full blast and wait for me here. I'll try not to be too long."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="13"
+        value="Oh, I don't like this at all."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="14"
+        value="LISA|Here comes the first fork. Well, time to try my luck. Let's say it's to the right."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="15"
+        value="LISA|Yeah, the village really looks like it was abandoned in just a few minutes. Such a mess."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="16"
+        value="LISA|Okay, that should be enough. I found the key, too."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="17"
+        value="SENTINEL|Pull over! Get out of the car and raise your hands! Or we'll start shooting!"/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="18"
+        value="LISA|Damn it! It's those Adepts. I could have escaped them if not for the rocket launchers - they are probably already aiming for my car."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="19"
+        value="SENTINEL|I count to three, and then we open fire! One! Two!"/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="20"
+        value="LISA|Don't shoot! I surrender..."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="21"
+        value="What's taking her so long?! And the weather is already starting to deteriorate, soon even the heating won't save me..."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="22"
+        value="MECHANIC NIKOLAY|Hello, is anyone there? Your friend Lisa sent us to open the gate for you."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="23"
+        value="Yes, I'm here! I could use some help, because I'm going to freeze to death here."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="24"
+        value="MECHANIC NIKOLAY|Get away from the gates, I'm going to blow the hinges."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="25"
+        value="Thank you for your help! Where is Lisa? Why didn't she come with you?"/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="26"
+        value="MECHANIC NIKOLAY|We'll explain everything to you, but first let's get to the village. It looks like a snowstorm is about to start."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="27"
+        value="||@FF000000AAAAAAAAAAAAAAAA.AAAAAA@FFFFFFFFA few hours later"/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="28"
+        value="ADEPT|I see you decided not to take the sin on your soul after all. You think your help will lead them to victory? Even if you kill all of us, the locals won't be safe. And yes, you can say goodbye to your girlfriend, you'll definitely never see her again."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="29"
+        value="On the way here I wondered whether to kill you all or spare half of you, but after what you said, I made the final decision. You won't have time to report back to base! Die!"/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="30"
+        value="SERAPHIMA|Thank you! Thank you! Thank you so much! If it weren't for you, I would have found my death there!"/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="31"
+        value="Seraphima, right?"/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="32"
+        value="SERAPHIMA|Yes, I am Seraphima. And who are you? I've never seen you before."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="33"
+        value="Your father sent me. It's a long story, I'll tell you on the way. Now let's get out of here before the Adepts figure out what happened."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="34"
+        value="SERAPHIMA|Wait! Let's go to my house first. I have something there that might be very useful to us."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="35"
+        value="All right, show me the way."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="36"
+        value="What is this place?"/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="37"
+        value="SERAPHIMA|An old abandoned station. There is a control panel inside, but the entrance is protected by some strange mechanism, which no one has been able to open so far..."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="38"
+        value="Sounds like the plot of a second-rate legend."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="39"
+        value="SERAPHIMA|That's probably true. I'm pretty sure there's nothing but junk inside. That's enough time to waste, let's move on."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="40"
+        value="SERAPHIMA|Here's my house. Or rather, what's left of it. Now we have to find my hiding place in this ruin. I don't think the adepts could find it."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="41"
+        value="Need help?"/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="42"
+        value="SERAPHIMA|No, I can do it myself. In the meantime, make sure no one gets near us. We're right next door to Moska."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="43"
+        value="What?! You couldn't tell me that before?!"/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="44"
+        value="SERAPHIMA|No. Otherwise you wouldn't have agreed to come here."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="45"
+        value="There's someone looming on the horizon. A small car, armed. It's coming this way."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="46"
+        value="SERAPHIMA|Don't shoot! It's a friend. He lives in Moska and leaks information to us about what's going on there. If he showed up here, he must have something new."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="47"
+        value="DIMITRY|Seraphima, you are not alone..."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="48"
+        value="SERAPHIMA|He's not the enemy, he saved my life, so you can talk in his presence."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="49"
+        value="DIMITRY|Okay. Recently, there was a prisoner in Moska, and not one of yours. I think her name is Lisa. She somehow managed to steal the keys from the guards without being seen. I want to help her escape."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="50"
+        value="Lisa, what a devil! Even from such a situation she could find a way out! Please help her! I won't remain indebted to you."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="51"
+        value="SERAPHIMA|I got it. Thank you, Dimitry, keep me informed. But you'd better hold off on escaping for now. I'll contact you later and explain more."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="52"
+        value="DIMITRY|Okay. Good luck to you."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="53"
+        value="What are you up to? Why shouldn't she run right away?"/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="54"
+        value="SERAPHIMA|I'll explain along the way. I found what I was looking for, now it is time to change vehicles."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="55"
+        value="What the hell is it?!"/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="56"
+        value="SERAPHIMA|The grader. Unarmed, but we'll fix that in Severka. You'll have to be my bodyguard one more time."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="57"
+        value="I don't think you'll need my services with all that armor."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="58"
+        value="SERAPHIMA|You never know what could go wrong. All right, no more wasting time. Let's go!"/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="59"
+        value="MECHANIC NIKOLAY|There you are! We've been doing a little recon. There are two ways to get close to Kateberg: either attack head-on, or try to attack from the factory. In both cases we risk a lot, but there's nowhere to retreat to."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="60"
+        value="What's the plan?"/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="61"
+        value="MECHANIC NIKOLAY|Our main task is to destroy the pillboxes and the outer guards of the city, the rest will be done by another group. You choose tactics, we will follow you. Good luck to all, and may the higher powers protect us!"/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="62"
+        value="I can't believe it! We did it! Kateberg is now ours!"/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="63"
+        value="MECHANIC NIKOLAY|Velimir has something important to tell you, he's already here in Kateberg. You'd better hurry!"/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="64"
+        value="GAVRILA|Thanks for chasing them away! They thought we had your friend, turned the place upside down!"/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="65"
+        value="Damn! That means Lisa's not here! I need to check the second village right away!"/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="66"
+        value="MECHANIC NIKOLAY|We did it! Yes! Moska has fallen!"/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="67"
+        value="What about engine parts?"/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="68"
+        value="MECHANIC NIKOLAY|The warehouse is unharmed, and all the engine parts are still there. The Adepts have left our land, but they'll be back with reinforcements soon, so we need to act quickly. Take the parts to Severka, that's the last thing we ask of you."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="69"
+        value="I'll do it."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="691"
+        value="MECHANIC NIKOLAY|In the meantime, we'll launch preemptive strikes against the ice wasteland. If we fire every missile we have here, it'll take a long, long time for the Adepts to get here again."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="70"
+        value="MECHANIC NIKOLAY|There you are. Let me tell you the plan of action. Velimir is already in place, but you'd better not disturb him, he wants to be alone right now. The operation will begin as soon as he moves."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="71"
+        value="I got it. I can't even imagine what it's like for Seraphima right now..."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="72"
+        value="MECHANIC NIKOLAY|She stayed in Kateberg. She says she can't watch it with her own eyes, but she respects her father's decision and is very proud of him. As soon as the detonator is triggered, we move out to finish off the rest of the adepts. Is everyone ready?"/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="73"
+        value="Ready!"/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="74"
+        value="MECHANIC NIKOLAY|Thank you for everything, stranger. Thanks to you, we have survived and can leave these troubled lands. Velimir would be proud of you."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="75"
+        value="SERAPHIMA|He did a truly heroic act. He sacrificed his own life to save everyone else's. Without him, we wouldn't have made it."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="76"
+        value="Where are you going?"/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="77"
+        value="SERAPHIMA|To the big ship anchored in Moska River. And then to Le Canada. Maybe it would be quieter there."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="78"
+        value="Le Canada? I've never heard of it. I hope you'll finally find peace there!"/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="79"
+        value="MECHANIC NIKOLAY|And yes, we've deactivated all the turrets on the bridge, so you can now enter the sage's lands unhindered. I hope you find what you came here for. Farewell. And thank you for your help!"/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="80"
+        value="I hope they have no trouble getting to dry land..."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="81"
+        value="LISA|While you were fighting in Kateberg, I helped them get their clothes and food on the ship, so you don't have to worry - they have everything they need for the journey."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="82"
+        value="That's good to hear. Well, now to the sage's lands."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="83"
+        value="I'm at the spot. I don't see any of the locals."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="84"
+        value="ADEPT|Well, it looks like they realized it was a trap. But that's okay, we know they all are in the Severka, they have nowhere else to hide."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="85"
+        value="Are you suggesting that I go alone to Severka and fight them?"/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="86"
+        value="ADEPT|Don't worry beforehand - they have two weak pillboxes and no weapons at all. You'll have no problem dealing with them."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="87"
+        value="Good to know. Over and out."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="88"
+        value="I'm in Severka. Destroyed two of their pillboxes, but I don't see anyone else here. Not a single native."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="89"
+        value="ADEPT|It's very strange. Are you sure you checked all the houses?"/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="90"
+        value="Absolutely. The village is empty."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="91"
+        value="ADEPT|Okay, that changes the whole thing. Go back to Kateberg and we'll discuss our future plans. Over and out."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="92"
+        value="ADEPT|Stay where you are! Who are you?!"/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="93"
+        value="I was sent by our leadership to conduct an interrogation."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="94"
+        value="ADEPT|The interrogation will have to wait. Look over there - I think they're going to take our prisoner away from us."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="95"
+        value="Let me deal with them!"/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="96"
+        value="ADEPT|We killed them, but they won't stop trying to take her away from us. Go to Moska: the locals won't reach it, and they'll interrogate her properly!"/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="97"
+        value="Sounds like a good idea."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="98"
+        value="Here comes the first village! Not a bad hiding place!"/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="99"
+        value="And here is their final hiding place! Just a little more, and I can make my way to the sage's lands!"/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="100"
+        value="ADEPT|Everybody get ready for the explosion! Three! Two! One!"/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="101"
+        value="All of those who resisted were killed, and the rest were captured. It is time to return to Moska."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="102"
+        value="The first village is destroyed! Now it's turn for the second!"/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="103"
+        value="You failed to protect Seraphima, and because of that the locals no longer want anything to do with you. Now you won't be able to save Lisa and clear the way to the sage's lands."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="104"
+        value="Wow, this station looks a lot more technologically advanced on the inside than it does on the outside. But what am I supposed to do with this key?"/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="105"
+        value="LISA|Look, there's some kind of control panel. It's messed up, but a few of the buttons seem to work. Maybe you need the key for it."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="106"
+        value="Let's check it out."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="107"
+        value="It's strange, nothing happened. Wait, I hear something, though. I think it's coming from outside."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="108"
+        value="LISA|Let me check."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="109"
+        value="LISA|What the hell is that?! Come here, you've got to see this for sure!"/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="110"
+        value="LISA|I can't believe it... It's a working train, constructed back in the Old World! But how is that possible?!"/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="111"
+        value="These are very strange places, Lisa. The impossible things are not impossible here."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="112"
+        value="What do you mean?"/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="113"
+        value="I'll tell you about it later. In the meantime, we have to figure out what to do with this thing."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="114"
+        value="The door to the cabin is open... Yep, there's some kind of book in here! &quot;Operator's Manual,&quot; whatever that means... It's supposed to tell us how to drive this thing, I guess."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="115"
+        value="Reversing handle, throttle handle and locomotive brake. Seems simple enough. We'll have to leave the car here, but I think the pillboxes can protect it. Well, onward into the unknown!"/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="116"
+        value="I don't know where this road leads, so I'll stay here."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="117"
+        value="||@FF000000AAAAAA AAAAAAAAAAAAAAA.AAAAA@FFFFFFFFA few hours later"/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="8801"
+        value="Do you wish to leave this area?"/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="8803"
+        value="Password for the bonus ending: *********u*****|For more information, read the mod's manual on GitHub."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="9999"
+        value="Improved Storyline||This save is incompatible with the current version of Improved Storyline.||Please start a new game.|"/>
+</resource>

@@ -1,0 +1,13 @@
+[project]
+name = "improved-storyline"
+version = "2.0.0"
+description = "Improved Storyline files validation tools."
+readme = "README.md"
+authors = [
+    { name = "zatinu322", email = "68562524+zatinu322@users.noreply.github.com" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "pydantic>=2.14.4",
+    "pyyaml>=6.0.5",
+]

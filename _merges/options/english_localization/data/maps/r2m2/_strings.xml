@@ -1,0 +1,333 @@
+<?xml version="1.0" encoding="windows-1251" standalone="yes" ?>
+
+<resource>
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="1"
+        value="RADIO|Not far from you is an almost defenseless village. If you attack now, the enemy will have to draw forces away from more important targets."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="2"
+        value="RADIO|Then we'll strike another place. Remember, your job is to hold for as long as possible, not burn down the village. Do it."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="3"
+        value="RADIO|Retreat. You've done your job."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="4"
+        value="BANDIT FELIX|Well-well, our paths have crossed. I told you we'd meet again. Now I'm ready for the fight, and you won't get out of here alive!"/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="8810"
+        value="BANDIT FELIX|Well-well, our paths have crossed again..."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="5"
+        value="You stand between me and my goal. I will not hesitate to destroy you."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="6"
+        value="BANDIT FELIX|You are... really stronger than me..."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="7"
+        value="RADIO|You proved your loyalty to the common cause. On the corpse of one traitor we found a note saying that he was supposed to meet with CIT agents."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="8"
+        value="RADIO|You'll meet him in place of the rebel and find out all you can. Act based on the circumstances. The meeting is in the Toskana's bar. Password is &quot;The night is long&quot;, recall: &quot;But the dawn is near&quot;."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="9"
+        value="I got it. Our victory is close."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="10"
+        value="The enemies are defeated! Without their leaders, they cannot stand against us! You have brought the glorious hour of victory closer and will be generously rewarded. Zeon, the secret city of Axel, awaits you."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="11"
+        value="AXEL|Stop, don't shoot! What do you want from me? You're not even from around here."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="15"
+        value="AXEL|Lisa? Pretty girl with a fast car and dangerous connections?"/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="16"
+        value="Yeah. You described her fairly accurately."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="25"
+        value="AXEL|Stop, don't shoot! What do you want from me? You don't look like an ordinary CIT soldier."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="26"
+        value="How insightful! I admit I don't care much for your local squabbles. I just want to get to Lisa!"/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="27"
+        value="AXEL|Ha-ha-ha! You can get in line! So she's managed to mess with you, too. What a hellcat!"/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="28"
+        value="What are you talking about?"/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="29"
+        value="AXEL|She came to me seeking protection from her enemies, so she said. I took her into my home, and she stole from me and fled. She used my resources and my people for her own purposes. And I almost loved her..."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="30"
+        value="Goddamn it! So I came all this way for nothing?! Wait, I know for a fact that Lisa is around here somewhere! I followed her to the borders of this region."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="31"
+        value="AXEL|I also got a report that she had returned to our territory... She was last seen near the monastery. I was about to pay her a visit when you interrupted me so unceremoniously."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="32"
+        value="Well, now the villain won't escape me! To the monastery! And let no one stand in my way!"/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="33"
+        value="I will spare you. But your reign is over. Let the people decide for themselves how to live their lives."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="50"
+        value="Wow! Curious natural phenomenon. I think scientists in Midgard would be interested in it!"/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="51"
+        value="Now you're going to die!"/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="52"
+        value="Who are you? I was told that Axel would meet me here!"/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="53"
+        value="CD's EXECUTIONER|Ha-ha-ha, and you seriously expected to see Axel here? You know, that rebel you brought in told me a lot of interesting things about you during the interrogation!"/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="54"
+        value="And you believed him? He's a dirty traitor, he was willing to say anything to get you to let him go!"/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="55"
+        value="CD's EXECUTIONER|Yeah, that's what we thought, too. Then one of the sergeants remembered where he'd seen you. You were at the battle of Fraternite, and not on our side."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="56"
+        value="Who cares what happened before?! I'm on your side now! You see, I suddenly realized that my interests in this war are somewhat different from the plans of my former allies."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="57"
+        value="CD's EXECUTIONER|Well, the CIT code of honor may allow for betrayal and defection, but we don't respect such things here. Any disloyalty is punishable by death. Under wartime law, the sentence will be carried out immediately!"/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="58"
+        value="Barely made it... I have to get out of these lands before they start a full-fledged hunt for me!"/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="59"
+        value="HERETIC|Damn it! We're too late..."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="60"
+        value="It's impossible to save everyone..."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="61"
+        value="HERETIC|Their nonexistent God knows, I meant well! I was going to pull off the overthrow of their clergy asses without bloodshed, but since holy men are no strangers to such methods, I'm not going to either!"/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="62"
+        value="What are you going to do?"/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="63"
+        value="HERETIC|To signal to my supporters that it is time to act. The popes have no idea what force they're up against. I'll take his car, and you alert my men in Saraevo and Astria. You tell them it's time to start. They know what to do."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="64"
+        value="RECRUITER HOOKS|Pursue them! Catch them and bring them back!"/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="67"
+        value="I was sent from..."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="68"
+        value="HERETIC|It wasn't easy this time... The damned monks somehow found out where I was hiding and came to take me out. But I will repay them a hundredfold!"/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="69"
+        value="Out of the frying pan into the fire, huh? Well, all the better for me!"/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="70"
+        value="HERETIC|I don't care where you're from! The main thing is that we are pursuing the same goals. And now we must hurry, if I was attacked, my companion is also in trouble! My car won't start, so we'll take yours. Come on, hop behind the wheel, and I'll show you where to steer!"/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="71"
+        value="CD's EXECUTIONER|Yeah, that's what we thought, too. Then one of the sergeants remembered where he'd seen you. You recently came to our city and helped this bunch of opposition rats escape!"/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="72"
+        value="CD's EXECUTIONER|Well, the anti-militarist code of honor may allow for betrayal and defection, but we don't respect such things here. Any disloyalty is punishable by death. Under wartime law, the sentence will be carried out immediately!"/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="8800"
+        value="Do you want to leave Argen for Vahat?"/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="8801"
+        value="Do you wish to travel to another region?"/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="8803"
+        value="It's a strange place. I'd better stay away from here."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="8804"
+        value="Your attempted double play failed, and your allies no longer attempted to infiltrate enemy territory. The war dragged on, and in the turmoil you would never find Lisa again."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="8807"
+        value="Well, I must drive along the shore and right into the ravine. Why am I even doing all this?"/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="8808"
+        value="Wow, who on earth thought to build a truck out of cobblestones here? It looks good, but why is this strange man showing me all this?"/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="8809"
+        value="Password for the bonus ending: ***********a***|For more information, read the mod's manual on GitHub."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="8812"
+        value="Password for the bonus ending: ************T**|For more information, read the mod's manual on GitHub."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="8813"
+        value="You failed to protect the Heretic, and now no one can help you overthrow Axel and the Church of Enlightenment. Your mission is deadlocked, and no more anti-militarists have tried to enter enemy territory. The war dragged on, and in the turmoil you would never find Lisa again."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="8811"
+        value="Damn, I see the church thugs got here first! I have to protect him, or I'll never overthrow Axel."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="9999"
+        value="Improved Storyline||This save is incompatible with the current version of Improved Storyline.||Please start a new game.|"/>
+</resource>

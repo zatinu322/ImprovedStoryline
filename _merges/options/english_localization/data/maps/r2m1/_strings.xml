@@ -1,0 +1,573 @@
+<?xml version="1.0" encoding="windows-1251" standalone="yes" ?>
+
+<resource>
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="7"
+        value="I guess I'll try to get there after all. Since you don't know anything, I'll look for someone who can help me."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="8"
+        value="STRANGER|Wait, who are you anyway? How did you get through the tunnel?"/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="9"
+        value="Why would you give a damn about that? I'm a free wanderer: I go wherever I want!"/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="10"
+        value="STRANGER|I protect my country from people like you: spies and instigators!"/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="11"
+        value="STRANGER|You're a tough guy, I see. If you need a job, go to Marezzia, we have headquarters there."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="12"
+        value="Not in this life."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="13"
+        value="RADIO|Soldier! The enemy is attacking the village and your car is the closest to the attack site. Protect the villagers until reinforcements arrive!"/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="14"
+        value="I hate this bandit scum so much!"/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="15"
+        value="Here come the reinforcements! Over here, guys! Give them hell."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="16"
+        value="CIT SOLDIER|You did a good job. Go back to the base. You'll be rewarded and given a new assignment."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="17"
+        value="Humanitarian aid will help people in this village."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="18"
+        value="These people are suffering. I can feel that my actions help them."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="19"
+        value="I will cleanse this land of bandits!"/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="20"
+        value="Now not only bandits can go through the tunnel, but all free people! I'll go back to headquarters with a report. Now they'll send their people to set up the place in a new way."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="2012"
+        value="RADIO|You are a true hero, and our leaders want to entrust you with a critical mission that even I know nothing about. Go straight to Helvetia. Transmitting coordinates. Over."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="21"
+        value="CIT SOLDIER|We'll deal with the guards, and you'll capture CD General. He rides in a personal vehicle, you'll recognize him right away."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="22"
+        value="The general is in our hands! They'll make him spill everything he knows about Axel!"/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="23"
+        value="Now Lisa won't run away from me! All that remains is to find out where her hiding place is from the locals."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="24"
+        value="Hi! Do you know a girl named Lisa? Would you tell me where to find her?"/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="25"
+        value="STRANGER|Who doesn't know Lisa! But it's going to be pretty hard to get to her. She's friends with Axel, our commander."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="26"
+        value="Then I'm going to have a face-to-face talk with him."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="27"
+        value="STRANGER|Ha-ha-ha! That's funny! There's no chance for you to evern see him! Only those who perform a feat can get a reward from his hands. But that's clearly not something that can happen to you."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="29"
+        value="Lisa! I got you, you grifter! Now I won't let you go so easily! You'll answer for everything!"/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="30"
+        value="LISA|You're so stubborn. It looks like I'll have to teach you a lesson to get you off my back."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="39"
+        value="LISA|Many have tried to find him, but no one has succeeded. For years I searched for clues, until just recently I managed to get information about Ivan's old friend. Then I went to Sowth to find him..."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="40"
+        value="But you didn't know exactly where to look. And you put on this charade so I'd show you all the local villages!"/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="41"
+        value="LISA|Yes. But I was late..."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="42"
+        value="To kill the last witness, someone destroyed an entire village. My village! What kind of man would do such a thing?! Ivan must have discovered something very important, and now someone is trying to cover up all traces. I must find out who's standing behind all of this!"/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="45"
+        value="LISA|We must. I can see that you are as close to the goal as anyone. Please let me go with you to see the completion of my efforts."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="48"
+        value="It's decided, let's go on a search together!"/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="50"
+        value="LISA|There's an underground passage that leads to Oracle island. Except it appears to be guarded."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="53"
+        value="LISA|You win! I surrender..."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="54"
+        value="Give me back what you stole!"/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="55"
+        value="LISA|You don't understand! You won't be able to use it properly..."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="56"
+        value="Don't test my patience! Give me back the disks and the amulet. Now!"/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="57"
+        value="LISA|All right, take it. You're in charge now... But listen to me! I'm not the villain you think I am! I just really need to find Ivan!"/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="58"
+        value="My father? Why would you want to do that?"/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="59"
+        value="LISA|I really want to do something significant, something really important for me and for those around me. And your father is a symbol! Whoever finds him, even his body, will be a hero and will be able to unite this chaotic world. "/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="61"
+        value="Great, so we won't have to go around. Show me the way!"/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="60"
+        value="The job is done! The caravan is stopped. I may return to the base."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="100"
+        value="Who are you and why are you hiding here when my people are suffering?"/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="101"
+        value="NJERI|We are Njeri, guests from distant worlds. By the will of fate, our eternal path crossed the trajectory of your planet. And it has brought only sorrow to all of us."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="102"
+        value="One of your mechanisms is poisoning this planet, and I want to know why it's happening!"/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="103"
+        value="NJERI|A cargo transport was hit by a weapon from Earth and crashed to the planet's surface. While we were planning a rescue operation, a device designed to operate in open space away from living matter was turned on by Earthlings."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="104"
+        value="What kind of device was it? What were the consequences of its operation?"/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="105"
+        value="NJERI|The technical details won't tell you anything. The consequences are devastating for all living creatures. Only the most resilient organisms, including humans, managed to adapt and, having changed, survive in the new conditions."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="106"
+        value="I admit that both of our races are to blame for what happened... But you knew what was happening and you did nothing!"/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="107"
+        value="NJERI|We have been here for many years to correct the evil caused by our technology. Alas, our progress so far has been very poor. The fact is that the device that caused the catastrophe is designed for autonomous operation and cannot be turned off."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="108"
+        value="It's all just words! What prevents you from destroying the emitter?"/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="109"
+        value="NJERI|It can not be predicted what effect the sudden change in the information field will have on the survivors. It could be the last straw and kill everyone. But humanity's resource is not limitless, and after a while even the most resilient among you will no longer be able to exist."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="110"
+        value="There must be some way out! After all these years you've already found a solution, tell me what needs to be done!"/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="111"
+        value="NJERI|We were able to develop a device that will slowly reduce emission levels while we investigate the changes that are happening to people."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="1111"
+        value="NJERI|It needs to be positioned near the shot down ship, but neither we nor our equipment can get within the right distance."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="112"
+        value="Everything is clear. I was there before, and nothing happened to me. So I can deliver your blocker."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="113"
+        value="NJERI|We hoped for your help. You are mankind's last hope."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="114"
+        value="I don't believe a word you say! And now when you have revealed yourself, I will disrupt your plans!"/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="135"
+        value="CARAVANNER|Thank you, without your help they would have destroyed me."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="136"
+        value="I represent the anti-militarist resistance movement, and I want you to know that we are always ready to help! Your generals didn't bother to do a reconnaissance before sending you out, which almost got you killed."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="137"
+        value="CARAVANNER|The anti-militarists? I'll remember. And I will be sure to tell everyone I can about you."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="138"
+        value="RADIO|This is HQ. Report on the success of the operation."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="139"
+        value="The CD forces have been successfully destroyed. Awaiting further instructions."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="140"
+        value="RADIO|You will have to make another raid into Argen. It is reported that the CDs have found the location of one of our men and are going to torture him. There's no way that can happen. Right now, he's hiding at the old gas station."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="141"
+        value="Go to Argen and wrest your man from the clutches of the CD. I get it."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="142"
+        value="RADIO|Take him to our main base, our leader will meet you there. You'll get 13000 coins for the job. I'm passing the coordinates. Over."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="143"
+        value="RADIO|Nice work. According to the latest intel, the CIT Senator is holding the fort in Egalite, and all of our troops are already moving there. Your presence there is also very desirable. We pay 100000 coins for the success of the operation."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="144"
+        value="It's time to end the war."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="147"
+        value="ODETTE|What is this car? Why isn't it armed? My gun is jammed, shoot her!"/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="148"
+        value="GILBERT|Don't let it get too close! Fire!"/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="149"
+        value="ODETTE|Goddamn it! Shoot it!"/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="150"
+        value="GILBERT|Everybody, Odette's hurt! Does anyone have anything to stop the bleeding?"/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="151"
+        value="Yes, take it. This should help!"/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="152"
+        value="GILBERT|What luck! Thank you so much! Now her chances of survival have increased many times over!"/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="153"
+        value="Is there anything else I can do to help?"/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="154"
+        value="GILBERT|No, we'll take it from here. And you go to Helvetia, the way there is now free. Good luck!"/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="156"
+        value="GILBERT|She will die if she is not treated immediately! We must get her to Sybilla as soon as possible!"/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="157"
+        value="Is there anything I can do to help?"/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="158"
+        value="GILBERT|No, we've got it covered. Thank you for your help, but we'll take it from here. And you go to Helvetia, the way there is now free."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="159"
+        value="This is the last battle! Everything will be resolved here and now!"/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="160"
+        value="GILBERT|Hold it right there! One wrong move and we start shooting!"/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="161"
+        value="Take it easy, guys, I didn't come here to fight."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="162"
+        value="GILBERT|I don't recognize the logo on your car. Who are you? CIT? CD?"/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="163"
+        value="I don't know what you're talking about! I came here through the tunnel to find the one who stole my family jewel! I was not and will not be a part of your war!"/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="164"
+        value="GILBERT|Now that's interesting. All right, come into town, and we'll talk in a quieter atmosphere."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="165"
+        value="GILBERT|You did a good job! Thanks to you, these people will not perish in this senseless meat grinder. Now go to Marezzia."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="166"
+        value="GILBERT|Just be careful: they say they treat outsiders with much more suspicion, and you can no longer hide behind your fake ID."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="167"
+        value="I'll do my best."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="70"
+        value="I have the jewelry box now."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="8801"
+        value="Do you wish to leave this area?"/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="8802"
+        value="I don't know where this road leads, so I'll stay here."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="8803"
+        value="It's a strange place. I'd better stay away from here."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="8804"
+        value="You failed to protect the CIT humanitarian caravan, and now you will never be given a serious assignment again. Now you will not be able to find Lisa and learn the truth about your real father."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="8805"
+        value="Password for the bonus ending: **********m****|For more information, read the mod's manual on GitHub."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="8807"
+        value="I will not let them starve innocent people!"/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="8809"
+        value="ParisBoss: there was an unexpected error (the crane probably drove away).| |Please restart the game and try again.|"/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="9999"
+        value="Improved Storyline||This save is incompatible with the current version of Improved Storyline.||Please start a new game.|"/>
+</resource>

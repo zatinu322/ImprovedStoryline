@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="windows-1251" standalone="yes" ?>
+
+<resource>
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="r1_book_new_world_diz"
+        value=" Attempts made to analyze the Catastrophe and its causes lead me to a sole conclusion: an unknown force caused an evolutionary leap. I am afraid to even imagine what we could have become if we had been willing to accept this gift. Whoever gave us this power, did so much too early…| The process of change under the mask is almost complete, only a conscious impulse is needed for the complete transformation of man. But people have become far too attached to the altered world and to their fear of the unknown to let themselves free. So they prefer to live and die as children of the earth. And there are fewer and fewer of them.| Those who remain have clung to their former lives ever more tightly. Despite the fact that their memory retained only the most general notions of what it is to be human. It was not easy to lead an ordinary life on earth without knowing why and how to do it. Semblances of cities and governments were recreated. People continued to engage in the simplest and most archaic activities: trade and warfare.|…| Feeling their immateriality, people constantly surround themselves with objects that remind them of their former identity. Hence their fondness for cars, an object that is always with you, that helps you not only to get around, but also to remain yourself. Thus, a truck for the modern man is everything! It is a home, a way of self-expression and a weapon. That's why the whole economy is geared towards producing, maintaining, fuelling trucks and their weapons. Money is spent only on improving the vehicle. The truck has become a fetish for the new humanity. It has channelled all its aspirations into caring for a meaningless heap of steel on wheels… Of course, people have retained the same emotions, or rather the memory of them.|…| This simulacrum of life has to stop.|…|…|Everything will be resolved at the iron bird that fell from heaven on the swamps…"/>
+
+    <string
+        _Action="Add"
+        _SelectorKeys="id"
+        id="r1_ananaga_recipe"
+        value="Ananaga recipe"/>
+
+    <string
+        _Action="Add"
+        _SelectorKeys="id"
+        id="r1_ananaga_recipe_diz"
+        value="Ingredients: ||Vodka ||Sugar ||Water ||Vanilla stick ||Ripe or canned pineapple ||Cane sugar ||Table wine || |I. Preparation stage.|| |Vanilla essence||Cut the vanilla bean (the pod must be hard, but flexible) into small pieces. For 100 ml of vodka this amount is more than enough. In the resulting mixture, you can add 2 tsp. of granulated sugar and infuse it for 8 weeks in a darkened glass container. || |Pineapple essence||For 0.5 bottle of vodka take 50-70 grams of pineapple, cut into small pieces and fill with vodka or moonshine, then infuse for 6-8 weeks in a place protected from sunlight.|| |Ananaga essence||Add 50 ml of water to 200 g of cane sugar and heat the mixture on the stove until it is clear and small bubbles appear. Let the syrup cool, then pour in 1 or 2 tablespoons of table wine.|| |II. Manufacturing||1. Melt a glass of cane sugar over low heat until a syrup is obtained.||2. Mix the finished and cooled syrup with the vodka and blend thoroughly, closing the bottle tightly and shaking it.||3. Infuse the ready-made mixture for 30 days.||4. Stir 2 bottles of vodka with vanilla, pineapple and ananaga essence.||5. Shake the resulting mixture and pour into a large container of darkened glass.||6. After 30 days, mix the syrup and the mixture of essences.||The resulting ananaga will have an alcohol strength of 40% vol.|| |It is recommended to use in its pure form. Mixing with brown water is acceptable."/>
+
+    <string
+        _Action="Add"
+        _SelectorKeys="id"
+        id="r1_ananaga_technology"
+        value="The nuances of making ananaga"/>
+
+    <string
+        _Action="Add"
+        _SelectorKeys="id"
+        id="r1_ananaga_technology_diz"
+        value="Because you can make your own ananaga without much effort, many fans of analogues of expensive alcoholic drinks do not particularly bother and do not even withstand the necessary time to infuse the liquor. This is a huge mistake, because ananaga cooked in this way will not have a refined taste and flavor. Don't forget about the filtration process of the alcoholic beverage in the production. Manufacturers use charcoal filters for this purpose. At home you may also use a simple piece of gauze, which should be folded in several layers. This stage of production gives transparency to the final drink, which is an important criterion for the quality of ananaga. There is no unified standard for making ananaga, even by the leading manufacturers. The strength of ready made alcohol varies from 35 to 85 degrees and its color qualities are from dark brown to transparent. Despite this, it is necessary to follow the clear proportions and given recommendations for the preparation of ananaga, otherwise the resulting drink may not meet the expectations of the manufacturer."/>
+
+    <string
+        _Action="Add"
+        _SelectorKeys="id"
+        id="r5_book_mashin_tutor"
+        value="Operator's Manual"/>
+
+    <string
+        _Action="Add"
+        _SelectorKeys="id"
+        id="r5_book_mashin_tutor_diz"
+        value="Study the illustration above carefully. The numbers 1, 2 and 3 indicate the reversing handle, throttle handle and locomotive brake, respectively. Before starting to move, switch to manual mode by pressing the yellow button to the left of the throttle handle 2. Then release the locomotive brake 3 and move the reversing handle 1 to the &quot;forward&quot; position. Then slowly add throttle with lever 2. In order to stop the train, move lever 2 to the initial position and reduce the speed slowly with locomotive brake 3. After a complete stop, move brake 3 to the maximum position and move reversing lever 1 to the &quot;neutral&quot; position."/>
+
+    <string
+        _Action="Add"
+        _SelectorKeys="id"
+        id="r5_book_mudrec_history"
+        value="The Story of Our Rapture"/>
+
+    <string
+        _Action="Add"
+        _SelectorKeys="id"
+        id="r5_book_mudrec_history_diz"
+        value="Before the catastrophe, our region had never been considered prosperous. Rather harsh climatic conditions, a huge, mostly unpopulated territory, low standard of living of the people. In the Old World, no one considered us. We were wild, backward, even weak. But the Great Catastrophe put everything in its place. Most of our land became completely uninhabitable, but the land that we had left was a place of concentration of &quot;Grace&quot;. We don't know exactly what it is: a mysterious magical force or just a natural anomaly - but we don't need to. &quot;Grace&quot; helped us to become what we are now, to become the Great. The Chosen Ones. It is impossible to describe in words our current state, it must be felt. All who come to our lands feel this &quot;grace&quot;. So strongly that they want to stay. Forever.||But we must admit that many of those who stay here become unreasonably cruel, both toward other people and toward themselves. We try to drive such people out, and then they turn into hermits. They attack anyone they meet on their way, but they pose little danger, as all the cities of the region are well protected.||Much less fortunate were our neighbors in Lidencloud. Their lands have also been irrevocably changed by the Great Catastrophe, but, unlike us, the &quot;grace&quot; has bypassed them. It has been a long time since we sent a chronicler to their lands, but we can say with certainty that all is hardly well there.||We should not remain silent about another caste: the so-called Special Ones. These are people on whom &quot;grace&quot; has no effect; their goals and purpose are unclear even to the greatest among us, but one thing is sure - destiny has prepared great acts for such people."/>
+
+    <string
+        _Action="Add"
+        _SelectorKeys="id"
+        id="r1_book_rapid_evolution"
+        value="Confirmation of the instant evolution theory"/>
+
+    <string
+        _Action="Add"
+        _SelectorKeys="id"
+        id="r1_book_rapid_evolution_diz"
+        value="...In the course of my research, I was able to find definitive and credible arguments in favor of the theory of evolutionary leapfrogging, however paradoxical it might be. Most people really could not accept this gift, permanently settled in cities, and still desperately grasping for the crumbs of their former lives.||But there are exceptions. They, who also don't understand what they are up against, try to behave like the most ordinary people, but there is great potential in them themselves. They are the ones who manage to break the shackles of the daily routine, leave their homes, and travel the world.||At first everything seems normal to them, but the more they observe the world from the outside, the stronger their sense of unreality, of the artificiality of what is happening. Then they begin to search for answers, and this search leads them to the Overlord, who takes them for himself forever.||However, the author of this theory was wrong about one thing. No living human could die, no matter what happened to him. After the activation of the device inside the Overlord (as the Madmen call him), time itself stopped existing on this planet, and, therefore, the concept of death underwent strong changes.||Of course, because people still hold the old conceptions of death, a person who dies in front of their eyes will be considered dead by them, but he himself will not die, but, instantly forgetting his death, will continue to do what he was doing before. It is just that other people will stop noticing him.||It is the same with physiological needs. The new people are not hungry, thirsty, hot, cold, suffering from any disease or injury. Yes, they can still freeze from the cold, sweat from the heat and die from supposedly deadly diseases, but it all happens only in their heads according to the same algorithm I described above.||With emotions it is much more complicated. As I was able to find out, the mental state of new people is directly affected by the downed ship. In its immediate surroundings (Vahat and Zarmek), people are excessively aggressive, their minds are clouded, and their thinking is confused. In my opinion, this is explained by the Overlord's defense mechanism, whose main purpose is to protect himself by preventing intruders from entering Zarmek.||On the other side of the fallen ship lies Sage Mountains, with a radically different situation. Whereas in the Desert, the locals force strangers away from the crash site, the peaceful snowy landscapes themselves dispose anyone in the region to abandon all their goals and stay there forever. Very few are able to resist the strange energy of this place, which the locals call the &quot;Grace&quot;. It is, as we see it, a very different mechanism for protecting the Overlord from strangers.||The mind of people in other regions is almost completely unaffected by the Overlord. The reason for this behavior is unknown - either the inhabitants of distant lands pose no danger to it, or it simply cannot influence such long distances.||It is also extremely important to mention the two sides of the conflict surrounding the Overlord. On one side is the Njeri race, to which the Overlord directly belongs. On the other side is an artificial intelligence calling itself the Oracle. Njeri pursue the goal of keeping humanity in check, preventing the final accomplishment of the evolutionary leap mentioned earlier. The Oracle's goal is the complete destruction of the Overlord, which will do more harm than good.||But how can we, ordinary people, get out of this difficult situation? There is only one way out: waiting. Waiting for someone who, having learned the whole truth, will not go crazy, will realize his otherness and break free from the shackles of a familiar, but now non-existent life.||Author: [unreadable], better known in the new world as Ivan Go."/>
+</resource>

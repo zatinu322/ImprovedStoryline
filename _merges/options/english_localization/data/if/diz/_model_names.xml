@@ -1,0 +1,723 @@
+<?xml version="1.0" encoding="windows-1251" standalone="yes" ?>
+
+<ModelNames>
+    <Item
+        _Action="Modify"
+        _SelectorKeys="id,locForm"
+        id="additional_stability"
+        locForm="0"
+        value="Fuel system isolation"/>
+
+    <Item
+        _Action="Add"
+        _SelectorKeys="id,locForm"
+        id="additional_durability3"
+        locForm="0"
+        value="Armor plates of an unknown superalloy"/>
+
+    <Item
+        _Action="Add"
+        _SelectorKeys="id,locForm"
+        id="add_stability_and_speed2"
+        locForm="0"
+        value="&quot;Sagitta 2.0&quot; system"/>
+
+    <Item
+        _Action="Add"
+        _SelectorKeys="id,locForm"
+        id="quest_crimson_medal"
+        locForm="0"
+        value="Medal for Combat Service"/>
+
+    <Item
+        _Action="Add"
+        _SelectorKeys="id,locForm"
+        id="quest_thief_package"
+        locForm="0"
+        value="Boxes from the stash"/>
+
+    <Item
+        _Action="Add"
+        _SelectorKeys="id,locForm"
+        id="quest_babka_package"
+        locForm="0"
+        value="Package for Grandma Paula"/>
+
+    <Item
+        _Action="Add"
+        _SelectorKeys="id,locForm"
+        id="quest_ananaga_bottle"
+        locForm="0"
+        value="&quot;Frozen&quot; ananaga bottle"/>
+
+    <Item
+        _Action="Add"
+        _SelectorKeys="id,locForm"
+        id="quest_bratislav_component1"
+        locForm="0"
+        value="The first part"/>
+
+    <Item
+        _Action="Add"
+        _SelectorKeys="id,locForm"
+        id="quest_bratislav_component2"
+        locForm="0"
+        value="The second part"/>
+
+    <Item
+        _Action="Add"
+        _SelectorKeys="id,locForm"
+        id="quest_bratislav_component3"
+        locForm="0"
+        value="The third part"/>
+
+    <Item
+        _Action="Add"
+        _SelectorKeys="id,locForm"
+        id="quest_chehly_box"
+        locForm="0"
+        value="Box with covers"/>
+
+    <Item
+        _Action="Modify"
+        _SelectorKeys="id,locForm"
+        id="quest_komp_splav"
+        locForm="0"
+        value="Composite"/>
+
+    <Item
+        _Action="Modify"
+        _SelectorKeys="id,locForm"
+        id="quest_key_for_submarine"
+        locForm="0"
+        value="The Sea Gate key"/>
+
+    <Item
+        _Action="Add"
+        _SelectorKeys="id,locForm"
+        id="quest_key_for_submarine1"
+        locForm="0"
+        value="The Sea Gate key duplicate"/>
+
+    <Item
+        _Action="Add"
+        _SelectorKeys="id,locForm"
+        id="quest_magic_thing3"
+        locForm="0"
+        value="Old board"/>
+
+    <Item
+        _Action="Add"
+        _SelectorKeys="id,locForm"
+        id="quest_magic_thing4"
+        locForm="0"
+        value="Unknown mechanism"/>
+
+    <Item
+        _Action="Add"
+        _SelectorKeys="id,locForm"
+        id="uralCab06"
+        locForm="0"
+        value="@ff27B41FPrince"/>
+
+    <Item
+        _Action="Add"
+        _SelectorKeys="id,locForm"
+        id="uralCargo06"
+        locForm="0"
+        value="@ff27B41FCruiser 2.0"/>
+
+    <Item
+        _Action="Modify"
+        _SelectorKeys="id,locForm"
+        id="hammer01"
+        locForm="0"
+        value="Thor's Hammer"/>
+
+    <Item
+        _Action="Add"
+        _SelectorKeys="id,locForm"
+        id="SeraFighter01"
+        locForm="0"
+        value="Seraphima"/>
+
+    <Item
+        _Action="Add"
+        _SelectorKeys="id,locForm"
+        id="MolokovozChehol"
+        locForm="0"
+        value="Marauder"/>
+
+    <Item
+        _Action="Add"
+        _SelectorKeys="id,locForm"
+        id="BelazTSPP"
+        locForm="0"
+        value="Robber"/>
+
+    <Item
+        _Action="Add"
+        _SelectorKeys="id,locForm"
+        id="SeraTraktor01"
+        locForm="0"
+        value="Seraphima"/>
+
+    <Item
+        _Action="Add"
+        _SelectorKeys="id,locForm"
+        id="Bug02"
+        locForm="0"
+        value="Van"/>
+
+    <Item
+        _Action="Add"
+        _SelectorKeys="id,locForm"
+        id="BelazTSP"
+        locForm="0"
+        value="Commander"/>
+
+    <Item
+        _Action="Add"
+        _SelectorKeys="id,locForm"
+        id="TSPFighter"
+        locForm="0"
+        value="Soldier"/>
+
+    <Item
+        _Action="Add"
+        _SelectorKeys="id,locForm"
+        id="tspfighter2"
+        locForm="0"
+        value="Soldier"/>
+
+    <Item
+        _Action="Add"
+        _SelectorKeys="id,locForm"
+        id="BrigadaCruiser"
+        locForm="0"
+        value="Bandit"/>
+
+    <Item
+        _Action="Add"
+        _SelectorKeys="id,locForm"
+        id="BrigadaVoz"
+        locForm="0"
+        value="Bandit"/>
+
+    <Item
+        _Action="Add"
+        _SelectorKeys="id,locForm"
+        id="VelimirMolok"
+        locForm="0"
+        value="Velimir"/>
+
+    <Item
+        _Action="Add"
+        _SelectorKeys="id,locForm"
+        id="UralMikolka"
+        locForm="0"
+        value="Nikolay"/>
+
+    <Item
+        _Action="Add"
+        _SelectorKeys="id,locForm"
+        id="AivenJrPlate01"
+        locForm="0"
+        value=" "/>
+
+    <Item
+        _Action="Add"
+        _SelectorKeys="id,locForm"
+        id="SmlOilRunner"
+        locForm="0"
+        value="Oilman"/>
+
+    <Item
+        _Action="Add"
+        _SelectorKeys="id,locForm"
+        id="MirotvorecShot1"
+        locForm="0"
+        value="F.G."/>
+
+    <Item
+        _Action="Add"
+        _SelectorKeys="id,locForm"
+        id="Mirotvorec"
+        locForm="0"
+        value="Mirotvorec"/>
+
+    <Item
+        _Action="Add"
+        _SelectorKeys="id,locForm"
+        id="staticAutoGun02_spec"
+        locForm="0"
+        value="Turret"/>
+
+    <Item
+        _Action="Add"
+        _SelectorKeys="id,locForm"
+        id="staticAutoGun03_spec"
+        locForm="0"
+        value="Turret"/>
+
+    <Item
+        _Action="Add"
+        _SelectorKeys="id,locForm"
+        id="staticAutoGun04_spec"
+        locForm="0"
+        value="Turret"/>
+
+    <Item
+        _Action="Add"
+        _SelectorKeys="id,locForm"
+        id="heavy_dot4_octopus"
+        locForm="0"
+        value="Turret"/>
+
+    <Item
+        _Action="Add"
+        _SelectorKeys="id,locForm"
+        id="heavy_dot4_octopus_spec"
+        locForm="0"
+        value="Turret"/>
+
+    <Item
+        _Action="Add"
+        _SelectorKeys="id,locForm"
+        id="heavy_dot4_big_hurricane"
+        locForm="0"
+        value="Turret"/>
+
+    <Item
+        _Action="Add"
+        _SelectorKeys="id,locForm"
+        id="heavy_dot4_big_rainmetal"
+        locForm="0"
+        value="Turret"/>
+
+    <Item
+        _Action="Add"
+        _SelectorKeys="id,locForm"
+        id="heavy_dot4_big_hunterLauncher"
+        locForm="0"
+        value="Turret"/>
+
+    <Item
+        _Action="Add"
+        _SelectorKeys="id,locForm"
+        id="heavy_dot3_rainmetal"
+        locForm="0"
+        value="Turret"/>
+
+    <Item
+        _Action="Add"
+        _SelectorKeys="id,locForm"
+        id="heavy_dot4_rapier"
+        locForm="0"
+        value="Turret"/>
+
+    <Item
+        _Action="Add"
+        _SelectorKeys="id,locForm"
+        id="r2m1_CaravanMolokovoz03"
+        locForm="0"
+        value="Caravan"/>
+
+    <Item
+        _Action="Modify"
+        _SelectorKeys="id,locForm"
+        id="DemoShot1"
+        locForm="0"
+        value="Ural"/>
+
+    <Item
+        _Action="Modify"
+        _SelectorKeys="id,locForm"
+        id="FelixVehicle2"
+        locForm="0"
+        value="Professor"/>
+
+    <Item
+        _Action="Add"
+        _SelectorKeys="id,locForm"
+        id="CruiserFelix"
+        locForm="0"
+        value="Felix"/>
+
+    <Item
+        _Action="Add"
+        _SelectorKeys="id,locForm"
+        id="CruiserBased"
+        locForm="0"
+        value="Cruiser"/>
+
+    <Item
+        _Action="Add"
+        _SelectorKeys="id,locForm"
+        id="r1m3_hunter03"
+        locForm="0"
+        value="Heretic"/>
+
+    <Item
+        _Action="Add"
+        _SelectorKeys="id,locForm"
+        id="MolokovozKolizey"
+        locForm="0"
+        value="Gladiator"/>
+
+    <Item
+        _Action="Add"
+        _SelectorKeys="id,locForm"
+        id="r1m3_bug01"
+        locForm="0"
+        value="Guard"/>
+
+    <Item
+        _Action="Add"
+        _SelectorKeys="id,locForm"
+        id="r1m3_molokovoz01"
+        locForm="0"
+        value="Guard"/>
+
+    <Item
+        _Action="Modify"
+        _SelectorKeys="id,locForm"
+        id="Bug"
+        locForm="0"
+        value="Van"/>
+
+    <Item
+        _Action="Add"
+        _SelectorKeys="id,locForm"
+        id="Ural"
+        locForm="0"
+        value="Ural"/>
+
+    <Item
+        _Action="Add"
+        _SelectorKeys="id,locForm"
+        id="bandit_base_defense_2"
+        locForm="0"
+        value="Turret"/>
+
+    <Item
+        _Action="Add"
+        _SelectorKeys="id,locForm"
+        id="molokovozBandos"
+        locForm="0"
+        value="Robber"/>
+
+    <Item
+        _Action="Add"
+        _SelectorKeys="id,locForm"
+        id="PetroBug"
+        locForm="0"
+        value="Militiaman"/>
+
+    <Item
+        _Action="Add"
+        _SelectorKeys="id,locForm"
+        id="NazarBug"
+        locForm="0"
+        value="Militiaman"/>
+
+    <Item
+        _Action="Add"
+        _SelectorKeys="id,locForm"
+        id="Dozer02"
+        locForm="0"
+        value="Nikolay"/>
+
+    <Item
+        _Action="Add"
+        _SelectorKeys="id,locForm"
+        id="UralTikhomir"
+        locForm="0"
+        value="Tikhomir"/>
+
+    <Item
+        _Action="Add"
+        _SelectorKeys="id,locForm"
+        id="OL_Ural"
+        locForm="0"
+        value="Ural"/>
+
+    <Item
+        _Action="Add"
+        _SelectorKeys="id,locForm"
+        id="OL_Belaz"
+        locForm="0"
+        value="Belaz"/>
+
+    <Item
+        _Action="Add"
+        _SelectorKeys="id,locForm"
+        id="AKF_Belaz1"
+        locForm="0"
+        value="Belaz"/>
+
+    <Item
+        _Action="Add"
+        _SelectorKeys="id,locForm"
+        id="AKF_Cruiser1"
+        locForm="0"
+        value="Cruiser"/>
+
+    <Item
+        _Action="Add"
+        _SelectorKeys="id,locForm"
+        id="AKF_Cruiser2"
+        locForm="0"
+        value="Cruiser"/>
+
+    <Item
+        _Action="Add"
+        _SelectorKeys="id,locForm"
+        id="AKF_Belaz2"
+        locForm="0"
+        value="Belaz"/>
+
+    <Item
+        _Action="Add"
+        _SelectorKeys="id,locForm"
+        id="FarmerDik_P"
+        locForm="0"
+        value="Farmer Dick"/>
+
+    <Item
+        _Action="Add"
+        _SelectorKeys="id,locForm"
+        id="ArchProrab_P"
+        locForm="0"
+        value="Chief of Archaeologists"/>
+
+    <Item
+        _Action="Add"
+        _SelectorKeys="id,locForm"
+        id="OilBandit_P"
+        locForm="0"
+        value="Bandit from the oil derrick"/>
+
+    <Item
+        _Action="Add"
+        _SelectorKeys="id,locForm"
+        id="Brigada_P"
+        locForm="0"
+        value="The Oil Brigade"/>
+
+    <Item
+        _Action="Add"
+        _SelectorKeys="id,locForm"
+        id="Filimon_P"
+        locForm="0"
+        value="Philemon"/>
+
+    <Item
+        _Action="Add"
+        _SelectorKeys="id,locForm"
+        id="ExtLeader_P"
+        locForm="0"
+        value="Fishermen's Leader"/>
+
+    <Item
+        _Action="Add"
+        _SelectorKeys="id,locForm"
+        id="SNGSpy_P"
+        locForm="0"
+        value="Refugee from CD"/>
+
+    <Item
+        _Action="Add"
+        _SelectorKeys="id,locForm"
+        id="ARGeneral_P"
+        locForm="0"
+        value="CD General"/>
+
+    <Item
+        _Action="Add"
+        _SelectorKeys="id,locForm"
+        id="Heretik_P"
+        locForm="0"
+        value="Heretic"/>
+
+    <Item
+        _Action="Add"
+        _SelectorKeys="id,locForm"
+        id="Lisa_P"
+        locForm="0"
+        value="Lisa"/>
+
+    <Item
+        _Action="Add"
+        _SelectorKeys="id,locForm"
+        id="Rybak_P"
+        locForm="0"
+        value="Fisherman"/>
+
+    <Item
+        _Action="Add"
+        _SelectorKeys="id,locForm"
+        id="Vasily_P"
+        locForm="0"
+        value="Vasily"/>
+
+    <Item
+        _Action="Add"
+        _SelectorKeys="id,locForm"
+        id="quest_blokirator"
+        locForm="0"
+        value="Njeri Blocker"/>
+
+    <Item
+        _Action="Add"
+        _SelectorKeys="id,locForm"
+        id="quest_druid_package"
+        locForm="0"
+        value="Package for druid"/>
+
+    <Item
+        _Action="Add"
+        _SelectorKeys="id,locForm"
+        id="StarDod_P"
+        locForm="0"
+        value="Old Man Dod"/>
+
+    <Item
+        _Action="Add"
+        _SelectorKeys="id,locForm"
+        id="KonniBlade_P"
+        locForm="0"
+        value="Connie and Blyde"/>
+
+    <Item
+        _Action="Add"
+        _SelectorKeys="id,locForm"
+        id="quest_Valeriy_package"
+        locForm="0"
+        value="Package for Valery"/>
+
+    <Item
+        _Action="Add"
+        _SelectorKeys="id,locForm"
+        id="Mudr_Belaz"
+        locForm="0"
+        value="Woman Warrior"/>
+
+    <Item
+        _Action="Add"
+        _SelectorKeys="id,locForm"
+        id="Mudr_Cruiser2"
+        locForm="0"
+        value="Woman Warrior"/>
+
+    <Item
+        _Action="Add"
+        _SelectorKeys="id,locForm"
+        id="LabirintUral"
+        locForm="0"
+        value="Ural"/>
+
+    <Item
+        _Action="Add"
+        _SelectorKeys="id,locForm"
+        id="quest_boat_digital"
+        locForm="0"
+        value="Boat engines"/>
+
+    <Item
+        _Action="Add"
+        _SelectorKeys="id,locForm"
+        id="quest_labelle_scrap"
+        locForm="0"
+        value="Metal from La Belle"/>
+
+    <Item
+        _Action="Add"
+        _SelectorKeys="id,locForm"
+        id="heavy_dot3_vulcan"
+        locForm="0"
+        value="Turret"/>
+
+    <Item
+        _Action="Add"
+        _SelectorKeys="id,locForm"
+        id="Dobroslava_P"
+        locForm="0"
+        value="Dobroslava"/>
+
+    <Item
+        _Action="Add"
+        _SelectorKeys="id,locForm"
+        id="heavy_dot2_rainmetal"
+        locForm="0"
+        value="Turret"/>
+
+    <Item
+        _Action="Add"
+        _SelectorKeys="id,locForm"
+        id="quest_key_for_station"
+        locForm="0"
+        value="Supreme Sage key"/>
+
+    <Item
+        _Action="Add"
+        _SelectorKeys="id,locForm"
+        id="AivenGo_P"
+        locForm="0"
+        value="Ivan Go"/>
+
+    <Item
+        _Action="Add"
+        _SelectorKeys="id,locForm"
+        id="quest_lisa_narcotik"
+        locForm="0"
+        value="Medications for Lisa"/>
+
+    <Item
+        _Action="Add"
+        _SelectorKeys="id,locForm"
+        id="Odett_hunter"
+        locForm="0"
+        value="Odette"/>
+
+    <Item
+        _Action="Add"
+        _SelectorKeys="id,locForm"
+        id="Belaz"
+        locForm="0"
+        value="Belaz"/>
+
+    <Item
+        _Action="Add"
+        _SelectorKeys="id,locForm"
+        id="Homer_P"
+        locForm="0"
+        value="Homer"/>
+
+    <Item
+        _Action="Add"
+        _SelectorKeys="id,locForm"
+        id="CruiserZhrec"
+        locForm="0"
+        value="Priest"/>
+
+    <Item
+        _Action="Add"
+        _SelectorKeys="id,locForm"
+        id="TuzzEscapist_P"
+        locForm="0"
+        value="Refugees from Tuzz"/>
+
+    <Item
+        _Action="Add"
+        _SelectorKeys="id,locForm"
+        id="MarezziaEscapist_P"
+        locForm="0"
+        value="Oppositionists from Marezzia"/>
+
+    <Item
+        _Action="Remove"
+        _SelectorKeys="*"
+        id="Bug_02"
+        locForm="0"/>
+</ModelNames>

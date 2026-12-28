@@ -1,0 +1,555 @@
+<?xml version="1.0" encoding="windows-1251" standalone="yes" ?>
+
+<resource>
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="1"
+        value="The bridge is blown up. The bandits won't be able to travel this way for a long time. It's time to go back."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="4"
+        value="There's a lot of strange things here... And everything is smashed. My name is carved on this board... It's a stash, and there's some kind of amulet inside. Сurious thing. I'll keep it. "/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="401"
+        value="RADIO|Hey! I think it's working! This is Ben, over. I've set up the radio transmitter. How's the search going?"/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="402"
+        value="Radio communication at this distance? You're an actual wizard! The search turned up nothing, unfortunately. There's nothing here but junk. But I did find an amusing amulet with buttons and the inscription: &quot;UB-627 Red access&quot;."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="403"
+        value="RADIO|Just like in the old manuscripts! It's the key to the Sea Gate! But where did your father get it? It doesn't matter. Listen carefully..."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="404"
+        value="RADIO|It is said that an Oracle lives on an island lost in the ocean. Whoever passes all the challenges on the way to his dwelling will get an answer to any question he may have. Naturally, all of this is fiction. However, there are reasons to believe that this legend has an entirely scientific basis."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="4044"
+        value="RADIO|And the key that you are now wearing around your neck is clear evidence of this."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="405"
+        value="It would be nice to find out from this Oracle what happened to Ivan. In any case, it was for a reason that such a rare thing ended up in his stash."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="406"
+        value="RADIO|I have read ancient documents which said, or rather one could read between the lines, that there was some sort of major and very classified construction on one island."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="407"
+        value="RADIO|Drive all the way north. Somewhere at the very edge of the land are the Sea Gates. You'll know it when you see it. I don't know any more than that myself. It looks like my radio is completely broken..."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="408"
+        value="The signal's lost... But I understood what Ben was talking about. I'll get the details in Minin."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="5"
+        value="So how do I open these enormous gates? The barman is not as simple as I thought. If I go back, he's gonna charge a hell of a price for the key... Maybe I should come up with another plan?"/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="6"
+        value="Since I'm already here, this is where I'll wait! Somebody's gotta show up. All I have to do is find an inconspicuous place to hide."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="7"
+        value="This is where I'm going to hide. It's a great place for an ambush."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="8"
+        value="Someone is coming out of the tunnel! I could attack right away. Or is it better to follow him and try to obtain the key peacefully?"/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="9"
+        value="I'm sorry it had to end this way. But I need that key."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="10"
+        value="Right, he went to a bar to have some fun. I should definitely follow him."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="16"
+        value="I think the mayor is in that car! Where, I wonder, is he going in such a hurry? I'd better follow..."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="17"
+        value="Look at all that stuff crammed into this stash! So the mayor really is a thief! If I report this to the people at Minin, he will be kicked out of his seat for sure. If not worse. And the workers may be willing to do the job!"/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="18"
+        value="Well, following him didn't work out..."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="19"
+        value="I've failed to follow the mayor to the destination..."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="20"
+        value="Well, the oil rig has been secured! The last enemy is fleeing. He can lead me to the bandit base. But do I need it?"/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="30"
+        value="What happened here? The wall panels have been removed! There was a secret stash behind them, but now it's open... And empty. Somebody did a thorough job here!"/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="31"
+        value="The enemy is defeated! I have the disc! Time to go to the Oracle!"/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="32"
+        value="Lisa, you?! It's not often you see a familiar face in a far away land. How have you been?"/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="33"
+        value="LISA|It's all right, thank you. You've matured since the last time I saw you. If I'd known who you were right away, it would have saved me a lot of time. It's not that bad, though."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="34"
+        value="What are you doing? Stop! That's mine! Thief, I'll get you! She stole the disc, and without it, I won't be able to learn anything from the Oracle!"/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="3412"
+        value="What the hell is that?!"/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="35"
+        value="ORACLE|Human! You have arrived on time."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="36"
+        value="Oracle? You've transformed. How lucky we have met! I have to talk to you."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="361"
+        value="ORACLE|First hear me out. I trust you completely and I want to reveal one secret to you. It is very important. Many years ago, alien invaders irradiated our planet with death rays, resulting in a drastic reduction in the planet's biomass."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="3610"
+        value="ORACLE|Being in hibernation mode, I analyzed the data and prepared a counterattack. I almost managed to locate the source of the emissions, but I need more accurate data."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="362"
+        value="It is in the desert! I found a terrible place in the middle of the dunes, that kills everyone who comes near! It is the source of the contagion that has poisoned the planet and killed so many people! The devil's machine must be stopped to cleanse our world!"/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="363"
+        value="ORACLE|Your information is invaluable. These coordinates coincide with my calculations. I, like you, see only one way - the complete destruction of the alien element."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="364"
+        value="We just need to find a weapon powerful enough, and I will indicate the coordinates of the target. Surely our ancestors must have had a stockpile of weapons. Try to remember!"/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="365"
+        value="ORACLE|Indeed, humans have accumulated an enormous number of deadly devices. Right now there are dozens of satellites loaded with atomic warheads circling in the sky above us. Orbital bombardment is the best way to attack in this situation."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="366"
+        value="Then what are you waiting for?!"/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="367"
+        value="ORACLE|The powerful interference source blocking most of my signals is in Librium. My guess is that it's powered by the Seil power plant. Deactivate it, and my control over the entirety of the ancients' technology will be complete."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="368"
+        value="I am glad to have such an ally as you, Oracle."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="369"
+        value="ORACLE|Soon the planet will be saved!"/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="370"
+        value="There's something you both aren't telling me, and you want to use me for your own ends! I have no intention of interfering in your conflict!"/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="371"
+        value="BUKHARIAN'S ELDER|There you are! We've been looking all over for you!"/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="372"
+        value="Oh, it's you! I'm glad you made it safely to our peaceful land. What do you need me for?"/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="373"
+        value="BUKHARIAN'S ELDER|We're running out of time - here, take this sacred scripture. Perhaps only you will be able to understand what is written here."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="374"
+        value="The new man||Attempts made to analyse the catastrophe and its causes lead me to a sole conclusion: an unknown force caused an evolutionary leap. I am afraid to even imagine what we could have become if we had been willing to accept this gift. Whoever gave us this power was in a hurry...|The process of change under the mask is almost complete, only a conscious impulse is needed for the complete transformation of a person. But people are now far too attached to the altered world and to their fear of the unknown to let themselves free. So they prefer to live and die as children of the earth. And there are fewer and fewer of them.|Those who remain have clung to their former lives ever more tightly. Despite the fact that their memory retained only the most general notions of what it is to be human. It was not easy to lead an ordinary life on earth without knowing why and how to do it. Semblances of cities and governments were recreated. People continued to engage in the simplest and most archaic activities: trade and warfare.|..."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="375"
+        value="The new man||Feeling their immateriality, people constantly surround themselves with objects that remind them of their former identity. Hence their fondness for cars, an object that is always with you, that helps you not only to get around, but also to remain yourself. Thus, a truck for the modern man is everything! It is a home, a way of self-expression and a weapon. That's why the whole economy is geared towards producing, maintaining, fuelling trucks and their weapons. Money is spent only on improving the machine. The truck has become a fetish for the new humanity. It has channelled all its aspirations into caring for a meaningless heap of steel on wheels..... Of course, people have retained the same emotions, or rather the memory of them.|...|This simulacrum of life has to stop.|...|...|Everything will be resolved at the iron bird that fell from heaven on the swamps..."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="376"
+        value="Where did you get this book?"/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="377"
+        value="BUKHARIAN'S ELDER|It was left for us by the man you asked about. I had completely forgotten about it when we first spoke to you. He said to give it to someone who would follow in his footsteps."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="378"
+        value="It says about some place at the end... An iron bird on the swamps... I think I saw something like that out of the corner of my eye when I drove to the Sea Gate. Thanks for the information!"/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="379"
+        value="Well, here's the caravan. Only brought two sacks of potatoes... Not enough. Very few, in fact."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="380"
+        value="IVAN GO|He's leaving. Let's see what they have in the warehouse."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="381"
+        value="No way! There's enough provisions for ten cities! There's not even enough room in the warehouse! Don't they notice all this?"/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="382"
+        value="IVAN GO|That's right. Their worldview is fixed on a lack of food, and even if you unloaded those bags right in the middle of town, they would just silently put them back in the warehouse and continue to &quot;starve&quot;."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="383"
+        value="But why do you and I see it all?"/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="384"
+        value="IVAN GO|Once you doubt the reality of what's happening, you can't start acting as if nothing terrible is happening again. A frightening secret was revealed to you, as it was to me. There is no going back."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="385"
+        value="What's next?"/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="386"
+        value="IVAN GO|You haven't fully believed me yet. Some part of your mind is still clinging to your old life. You still believe in death, don't you?"/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="387"
+        value="Yes. I do."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="388"
+        value="IVAN GO|Well, let me prove to you that it's impossible to die in this world. What example would you like to see?"/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="389"
+        value="Let's go to Glukhoe!"/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="390"
+        value="IVAN GO|Are you sure?"/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="391"
+        value="Yes. If there's any place to deconstruct my faith in death, it's in the place where it all began!"/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="392"
+        value="I wonder how that old man from Minin, whom I took to the ruins, is doing. Maybe I should check on him?"/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="37"
+        value="Now I'll have to look for workers in another village."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="38"
+        value="Now I'll have no clue where the bandit base is."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="39"
+        value="The pillboxes have been destroyed! Now it's time to go deeper and storm the base."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="3002"
+        value="ORACLE|Human, you helped me regain my former power, but now you are interfering with matters beyond your understanding."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="3004"
+        value="ORACLE|I am seeking means to destroy the source of the emissions."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="3005"
+        value="Why destroy? There are plenty of people around! There is always another way. We just need to use this device and..."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="3006"
+        value="ORACLE|Fool! I know who gave you this. Once you turn on your device, life on Earth will cease. This is the last part of their plan to take over the planet! Step back!"/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="3007"
+        value="You're insane! I intend to save all of you, and no one can stop me!"/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="3008"
+        value="ORACLE|Cooperation with the enemy is unacceptable. The traitor must be destroyed."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="3009"
+        value="Then I'll have to fight you!"/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="8801"
+        value="Do you wish to travel to another region?"/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="8802"
+        value="I don't know where this road leads, so I'll stay here."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="8803"
+        value="It's a strange place. I'd better stay away from here."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="8804"
+        value="Do you wish to cross the bridge?"/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="8805"
+        value="Do you wish to cross the bridge?|The passage fee is 1500 coins."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="8806"
+        value="SQUAD LEADER|There you are! The plan is as follows: we act in a well-coordinated manner. First we demolish the Brigade's turrets near the bridge, then we move deeper, knocking out all the enemy vehicles that we meet along the way. Our main objective is to destroy the base's defenses. Is that clear?"/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="8807"
+        value="Yes, sir! Attack!"/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="8808"
+        value="And from afar the ruins seemed much smaller than they really are... How am I supposed to find out where the merchant hid the covers? Well, I guess I have to look."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="8809"
+        value="There's the box! Without those bandits, it would have taken me a long time to find it. Now that I have the covers, it's time to go back to Midgard!"/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="8810"
+        value="Damn it, the Oracle isn't inside. It seems to be just one of it's remote modules. I need to get the blocker to the Overlord as soon as possible! I'll better sail through Argen, it'll be much faster."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="8811"
+        value="SQUAD LEADER|There you are! The plan is as follows: we act accurately and coherently. The standard blitz attack - we attack suddenly and in a bunch, and, taking advantage of the confusion of the enemy, quickly destroy them. Is that clear?"/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="8812"
+        value="Now the main artery of northern trade is open again! I hope that prosperity will return to this region."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="8813"
+        value="Damn it, she slipped away! There's no other way out of here, so she must have gone through Pesht. I'll try my luck there."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="6006"
+        value="You must pay 1500 coins to cross the bridge. You do not have that much money."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="5963"
+        value="After you killed the Minin mayor, the North Path Traders declared you an enemy, and now you will never know the way to the Oracle."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="5964"
+        value="Without detailed information from the traders, you had to find your way to the north yourself. You got lost, you ran out of fuel, and the bandits hiding in an ambush easily destroyed you."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="5966"
+        value="Password for the bonus ending: ****X**********|For more information, read the mod's manual on GitHub."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="5967"
+        value="Password for the bonus ending: *****c*********|For more information, read the mod's manual on GitHub."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="9999"
+        value="Improved Storyline||This save is incompatible with the current version of Improved Storyline.||Please start a new game.|"/>
+</resource>

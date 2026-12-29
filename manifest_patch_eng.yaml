@@ -46,6 +46,8 @@ data_dirs:
 
 merge_instructions:
   - "_merges/merge_base.yaml"
+  - "_merges/merge_english_localisation_base.yaml"
+  - "_merges/merge_english_localisation_sd.yaml"
 
 options_base_dir: options
  
@@ -74,7 +76,7 @@ optional_content:
     display_name: Kraycity
     description: Modification from OverLine (Rock) that adds five new villages to Krai map.
     default_option: skip
-  - name: english_localization
+  - name: english_localization_merge
     display_name: English Localization
     forced_option: True
     description: Full text-only localization of Improved Storyline.

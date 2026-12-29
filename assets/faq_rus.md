@@ -6,9 +6,15 @@
 - [https://github.com/zatinu322/ImprovedStoryline/wiki](https://github.com/zatinu322/ImprovedStoryline/wiki)
 - [https://github.com/zatinu322/ImprovedStoryline/wiki](https://github.com/zatinu322/ImprovedStoryline/wiki)
 
-## v2.0.0-INDEV
+## v2.0.0-INDEV build 261229a
 
-- TODO
+- Отключен триггер `GAMER_FUN` в Краю.
+- Перевод английской локализации в мердж-команды.
+
+## v2.0.0-INDEV build 261215a
+
+- Перевод части файлов в мердж-команды
+- Адаптации под retruxx
 
 ## v1.2.2
 

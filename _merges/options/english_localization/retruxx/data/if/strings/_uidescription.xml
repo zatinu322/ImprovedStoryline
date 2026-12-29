@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="windows-1251" standalone="yes" ?>
+
+<resource>
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="scrap_metal_diz"
+        value="Sometimes you can make good truck spare parts out of the scraps of rusty metal. Some people also say that someone has learned how to melt rusty metal into steel ingots.||@FF2F5F00It can be used to repair your vehicle’s structure by 25 and its armor by 4 (up to, but not exceeding, the maximum).|Hold down [Ctrl] + left-click on the item."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="fuel_diz"
+        value="High-octane fuel is very rare and comes at a considerable premium.||@FF00385FIt can be used as fuel to fill up your car by 20 (without exceeding the maximum).|Hold down [Ctrl] + left-click on the item."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="machinery_diz"
+        value="Sometimes miners manage to dig up entire aggregates that look like they could be operational. With proper skill, they can be used to create truly valuable machinery.||@FF2F5F00It can be used to repair your vehicle’s structure (up to 125) and armor (up to 8)—without exceeding these maximum values.|Hold down [Ctrl] + left-click on the item."/>
+
+    <string
+        _Action="Modify"
+        _SelectorKeys="id"
+        id="electronics_diz"
+        value="The most advanced models of machines need delicate high-tech components. It's scary to think what will happen when the deposits of electronics run out.||@FF2F5F00It can be used to repair your vehicle’s structure by 400 points and its armor by 16 points (up to, but not exceeding, the maximum).|Hold down [Ctrl] + left-click on the item."/>
+</resource>

@@ -88,4 +88,4 @@ optional_content:
     display_name: retruxx compatibility layer
     description: retruxx compatibility layer
     merge_instructions:
-      - _merges/merge_retruxx.yaml
+      - _merges/merge_retruxx_base.yaml

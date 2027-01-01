@@ -95,6 +95,7 @@ _Improved Storyline_ - сюжетная модификация к игре _Ex M
 
 |Версия мода|Поддерживаемая версия игры|Локализация|Ссылка|
 |-|-|-|-|
+|v2.0.0-INDEV|retruxx v2.0.0|RUS, EN|[Ссылка](https://github.com/zatinu322/ImprovedStoryline/releases/tag/v2.0.0-INDEV)|
 |v1.2.1|Community Remaster v1.14.1<br>Community Patch v1.14.1|RUS, EN|[Ссылка](https://github.com/zatinu322/ImprovedStoryline/releases/tag/v1.2.1-build241222a)|
 |v1.0.6|Steam v1.02|RUS|[Ссылка](https://github.com/zatinu322/ImprovedStoryline/releases/tag/v1.0.6)|
 |v1.2|Community Remaster v1.14.1<br>Community Patch v1.14.1|RUS, EN|[Ссылка](https://github.com/zatinu322/ImprovedStoryline/releases/tag/v1.2-build-240412a)|
@@ -167,6 +168,7 @@ More information about all changes and innovations can be found in the mod's [we
 
 |Mod version|Supported game version|Localisation|Download link|
 |-|-|-|-|
+|v2.0.0-INDEV|retruxx v2.0.0|RUS, EN|[Download](https://github.com/zatinu322/ImprovedStoryline/releases/tag/v2.0.0-INDEV)|
 |v1.2.1|Community Remaster v1.14.1<br>Community Patch v1.14.1|RUS, EN|[Download](https://github.com/zatinu322/ImprovedStoryline/releases/tag/v1.2.1-build241222a)|
 |v1.0.6|Steam v1.02|RUS|[Download](https://github.com/zatinu322/ImprovedStoryline/releases/tag/v1.0.6)|
 |v1.2|Community Remaster v1.14.1<br>Community Patch v1.14.1|RUS, EN|[Download](https://github.com/zatinu322/ImprovedStoryline/releases/tag/v1.2-build-240412a)|
